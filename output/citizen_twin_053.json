@@ -1,0 +1,134 @@
+{
+  "user_id": "053",
+  "total_gps_points": 336,
+  "active_days": 7,
+  "date_range": [
+    "2008-04-29 08:21:34",
+    "2008-05-07 12:10:18"
+  ],
+  "total_stay_points": 22,
+  "unique_locations": 12,
+  "top_pois": {
+    "🌳 Parco": 6,
+    "❓ Sconosciuto": 4,
+    "📍 Common": 4,
+    "🏟️ Stadio": 3,
+    "📍 Subway": 3,
+    "💈 Parrucchiere": 1,
+    "🅿️ Parcheggio": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.9246333333333,
+      "lon": 119.222533333333,
+      "visits": 1,
+      "total_hours": 76.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9615083333333,
+      "lon": 116.354266666667,
+      "visits": 3,
+      "total_hours": 33.6,
+      "poi": "🏟️ Stadio",
+      "name": "—"
+    },
+    {
+      "lat": 39.97581666666667,
+      "lon": 116.33024999999999,
+      "visits": 1,
+      "total_hours": 29.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97552499999999,
+      "lon": 116.33209444444434,
+      "visits": 2,
+      "total_hours": 22.3,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.81853630952381,
+      "lon": 119.48096249999998,
+      "visits": 4,
+      "total_hours": 17.9,
+      "poi": "📍 Common",
+      "name": "—"
+    },
+    {
+      "lat": 39.814187500000024,
+      "lon": 119.47784583333325,
+      "visits": 5,
+      "total_hours": 4.7,
+      "poi": "🌳 Parco",
+      "name": "平水桥公园"
+    },
+    {
+      "lat": 39.962538888888865,
+      "lon": 116.35173333333368,
+      "visits": 1,
+      "total_hours": 1.7,
+      "poi": "💈 Parrucchiere",
+      "name": "—"
+    },
+    {
+      "lat": 39.81275277777778,
+      "lon": 119.48367222222215,
+      "visits": 1,
+      "total_hours": 1.6,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.82539166666666,
+      "lon": 119.50103541666675,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96623333333333,
+      "lon": 116.35417916666674,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "📍 Subway",
+      "name": "北京地铁12号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 8,
+      "☀️ Pomeriggio (12-18)": 3,
+      "🌙 Notte (0-6)": 11
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 4,
+      "Wednesday": 3,
+      "Thursday": 4,
+      "Friday": 10,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "9": 2,
+      "13": 1,
+      "14": 2,
+      "8": 2,
+      "0": 3,
+      "1": 2,
+      "4": 1,
+      "11": 1,
+      "5": 2,
+      "3": 3,
+      "6": 1,
+      "10": 1,
+      "7": 1
+    },
+    "total_visits": 22
+  }
+}

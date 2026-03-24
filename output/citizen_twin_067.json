@@ -1,0 +1,149 @@
+{
+  "user_id": "067",
+  "total_gps_points": 394329,
+  "active_days": 86,
+  "date_range": [
+    "2010-08-12 14:52:00",
+    "2011-06-26 06:59:46"
+  ],
+  "total_stay_points": 291,
+  "unique_locations": 128,
+  "top_pois": {
+    "❓ Sconosciuto": 182,
+    "🚉 Banchina": 29,
+    "🌳 Parco": 10,
+    "📍 Subway": 9,
+    "🏟️ Stadio": 7,
+    "🅿️ Parcheggio": 4,
+    "📍 Subway Entrance": 4,
+    "🍽️ Ristorante": 4,
+    "🎡 Attrazione": 4,
+    "🚏 Fermata": 4
+  },
+  "top_locations": [
+    {
+      "lat": 39.97769171472663,
+      "lon": 116.33206384646962,
+      "visits": 84,
+      "total_hours": 3983.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.977037212713185,
+      "lon": 116.33627562329457,
+      "visits": 2,
+      "total_hours": 909.7,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 30.790594,
+      "lon": 120.80587,
+      "visits": 1,
+      "total_hours": 834.0,
+      "poi": "📍 Rail",
+      "name": "沪昆线"
+    },
+    {
+      "lat": 39.978694913812554,
+      "lon": 116.30473426707556,
+      "visits": 32,
+      "total_hours": 315.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.84233,
+      "lon": 117.24903602564112,
+      "visits": 3,
+      "total_hours": 217.9,
+      "poi": "📍 Yes",
+      "name": "科西水果店"
+    },
+    {
+      "lat": 23.013364464826576,
+      "lon": 113.72250488483147,
+      "visits": 6,
+      "total_hours": 180.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.88321631880744,
+      "lon": 116.45716352973665,
+      "visits": 2,
+      "total_hours": 162.7,
+      "poi": "📍 Subway Entrance",
+      "name": "—"
+    },
+    {
+      "lat": 39.9079649375,
+      "lon": 116.42835746875,
+      "visits": 1,
+      "total_hours": 132.2,
+      "poi": "🌳 Parco",
+      "name": "建国门健身乐园"
+    },
+    {
+      "lat": 39.960000263157895,
+      "lon": 116.45058252631578,
+      "visits": 3,
+      "total_hours": 122.0,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.956598129251695,
+      "lon": 116.43366156462582,
+      "visits": 1,
+      "total_hours": 117.0,
+      "poi": "🚉 Banchina",
+      "name": "柳芳北里"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 101,
+      "🌆 Sera (18-24)": 36,
+      "🌅 Mattina (6-12)": 72,
+      "🌙 Notte (0-6)": 77
+    },
+    "day_of_week": {
+      "Monday": 23,
+      "Tuesday": 29,
+      "Wednesday": 22,
+      "Thursday": 20,
+      "Friday": 40,
+      "Saturday": 108,
+      "Sunday": 44
+    },
+    "hour_distribution": {
+      "14": 27,
+      "15": 14,
+      "16": 12,
+      "19": 13,
+      "9": 11,
+      "0": 7,
+      "10": 14,
+      "12": 19,
+      "13": 19,
+      "21": 5,
+      "20": 2,
+      "6": 12,
+      "23": 6,
+      "8": 13,
+      "17": 10,
+      "5": 14,
+      "11": 13,
+      "3": 18,
+      "1": 13,
+      "2": 12,
+      "7": 9,
+      "4": 13,
+      "18": 8,
+      "22": 2
+    },
+    "total_visits": 286
+  }
+}

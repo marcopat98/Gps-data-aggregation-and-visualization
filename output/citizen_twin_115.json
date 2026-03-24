@@ -1,0 +1,149 @@
+{
+  "user_id": "115",
+  "total_gps_points": 148411,
+  "active_days": 123,
+  "date_range": [
+    "2007-05-09 10:27:01",
+    "2008-09-27 02:57:48"
+  ],
+  "total_stay_points": 236,
+  "unique_locations": 63,
+  "top_pois": {
+    "❓ Sconosciuto": 201,
+    "🏛️ Ufficio Governativo": 5,
+    "🚏 Fermata": 5,
+    "☕ Caffè": 3,
+    "🎓 Università": 2,
+    "📍 Parking Entrance": 2,
+    "📍 Subway": 2,
+    "🏫 Scuola": 2,
+    "🏛️ Museo": 2,
+    "🅿️ Parcheggio": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.97554973636363,
+      "lon": 116.33187604285715,
+      "visits": 87,
+      "total_hours": 7775.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 27.1035416666667,
+      "lon": 100.2525916666665,
+      "visits": 1,
+      "total_hours": 1946.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.912784274131944,
+      "lon": 116.61333394666657,
+      "visits": 60,
+      "total_hours": 1190.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.072016146672624,
+      "lon": 116.32146421679786,
+      "visits": 8,
+      "total_hours": 231.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 34.22422897610237,
+      "lon": 108.92989069602362,
+      "visits": 2,
+      "total_hours": 171.8,
+      "poi": "🎓 Università",
+      "name": "西安交通大学继续教育学院-行政院区"
+    },
+    {
+      "lat": 39.9852166666667,
+      "lon": 116.3344833333335,
+      "visits": 1,
+      "total_hours": 85.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975709949999995,
+      "lon": 116.32755552222233,
+      "visits": 4,
+      "total_hours": 69.3,
+      "poi": "🏛️ Ufficio Governativo",
+      "name": "中关村海关辑私分局"
+    },
+    {
+      "lat": 26.902352777777768,
+      "lon": 100.22096249999991,
+      "visits": 2,
+      "total_hours": 50.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.91420555555553,
+      "lon": 116.56455555555533,
+      "visits": 1,
+      "total_hours": 48.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.91043494226191,
+      "lon": 116.58738074166672,
+      "visits": 2,
+      "total_hours": 46.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 84,
+      "🌆 Sera (18-24)": 37,
+      "☀️ Pomeriggio (12-18)": 45,
+      "🌅 Mattina (6-12)": 68
+    },
+    "day_of_week": {
+      "Monday": 32,
+      "Tuesday": 42,
+      "Wednesday": 46,
+      "Thursday": 34,
+      "Friday": 33,
+      "Saturday": 29,
+      "Sunday": 18
+    },
+    "hour_distribution": {
+      "1": 13,
+      "2": 15,
+      "18": 4,
+      "0": 31,
+      "14": 16,
+      "16": 6,
+      "8": 7,
+      "9": 6,
+      "11": 31,
+      "23": 15,
+      "10": 11,
+      "5": 8,
+      "3": 8,
+      "7": 6,
+      "19": 3,
+      "20": 3,
+      "4": 9,
+      "15": 5,
+      "13": 7,
+      "12": 8,
+      "22": 1,
+      "21": 11,
+      "17": 3,
+      "6": 7
+    },
+    "total_visits": 234
+  }
+}

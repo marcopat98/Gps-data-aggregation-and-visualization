@@ -1,0 +1,132 @@
+{
+  "user_id": "097",
+  "total_gps_points": 1554,
+  "active_days": 21,
+  "date_range": [
+    "2007-04-12 13:46:21",
+    "2007-06-25 13:29:16"
+  ],
+  "total_stay_points": 53,
+  "unique_locations": 12,
+  "top_pois": {
+    "🚉 Banchina": 31,
+    "❓ Sconosciuto": 16,
+    "🏨 Hotel": 2,
+    "🏪 Minimarket": 1,
+    "🚏 Fermata": 1,
+    "📍 Bicycle Parking": 1,
+    "🌺 Giardino": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97538888888889,
+      "lon": 116.32987424242441,
+      "visits": 24,
+      "total_hours": 1454.1,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 39.9687619047619,
+      "lon": 116.31314047619044,
+      "visits": 7,
+      "total_hours": 83.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9678333333333,
+      "lon": 116.31048333333351,
+      "visits": 1,
+      "total_hours": 72.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97473333333334,
+      "lon": 116.32219523809529,
+      "visits": 5,
+      "total_hours": 55.0,
+      "poi": "🚉 Banchina",
+      "name": "知春里东站"
+    },
+    {
+      "lat": 39.97490280172415,
+      "lon": 116.33314310344824,
+      "visits": 2,
+      "total_hours": 40.4,
+      "poi": "🏨 Hotel",
+      "name": "厦门商务会馆"
+    },
+    {
+      "lat": 39.974508333333326,
+      "lon": 116.3186166666665,
+      "visits": 1,
+      "total_hours": 38.8,
+      "poi": "🏪 Minimarket",
+      "name": "烟酒商行"
+    },
+    {
+      "lat": 39.97505833333335,
+      "lon": 116.3259083333335,
+      "visits": 1,
+      "total_hours": 10.3,
+      "poi": "🚏 Fermata",
+      "name": "知春里东站"
+    },
+    {
+      "lat": 39.9815212121212,
+      "lon": 116.32526555555552,
+      "visits": 7,
+      "total_hours": 8.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96855,
+      "lon": 116.317266666667,
+      "visits": 1,
+      "total_hours": 5.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97777888486313,
+      "lon": 116.32701710950073,
+      "visits": 2,
+      "total_hours": 0.9,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵北"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 18,
+      "🌙 Notte (0-6)": 23,
+      "🌅 Mattina (6-12)": 12
+    },
+    "day_of_week": {
+      "Monday": 8,
+      "Tuesday": 7,
+      "Wednesday": 4,
+      "Thursday": 9,
+      "Friday": 10,
+      "Saturday": 7,
+      "Sunday": 8
+    },
+    "hour_distribution": {
+      "13": 4,
+      "0": 5,
+      "3": 11,
+      "10": 5,
+      "9": 6,
+      "1": 5,
+      "12": 2,
+      "4": 2,
+      "15": 6,
+      "14": 6,
+      "8": 1
+    },
+    "total_visits": 53
+  }
+}

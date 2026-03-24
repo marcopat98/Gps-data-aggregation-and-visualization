@@ -1,0 +1,140 @@
+{
+  "user_id": "019",
+  "total_gps_points": 47824,
+  "active_days": 29,
+  "date_range": [
+    "2008-11-07 08:53:45",
+    "2008-12-14 09:59:23"
+  ],
+  "total_stay_points": 107,
+  "unique_locations": 65,
+  "top_pois": {
+    "❓ Sconosciuto": 62,
+    "🌳 Parco": 5,
+    "📍 Subway Entrance": 5,
+    "🚉 Banchina": 5,
+    "🅿️ Parcheggio": 3,
+    "🏫 Scuola": 3,
+    "📍 Subway": 3,
+    "🚏 Fermata": 2,
+    "🏨 Hotel": 2,
+    "🏦 Banca": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.86531605555556,
+      "lon": 116.38611977894739,
+      "visits": 25,
+      "total_hours": 345.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90300009696357,
+      "lon": 116.4220043992915,
+      "visits": 2,
+      "total_hours": 214.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.8639017597729,
+      "lon": 116.38267662962963,
+      "visits": 6,
+      "total_hours": 46.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90832357272728,
+      "lon": 116.36999117272727,
+      "visits": 1,
+      "total_hours": 28.1,
+      "poi": "📍 Department Store",
+      "name": "汉光百货"
+    },
+    {
+      "lat": 39.85776635,
+      "lon": 116.38451383333334,
+      "visits": 1,
+      "total_hours": 23.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90415260666666,
+      "lon": 116.36920661999999,
+      "visits": 1,
+      "total_hours": 21.7,
+      "poi": "🚏 Fermata",
+      "name": "西单路口南"
+    },
+    {
+      "lat": 39.9127483,
+      "lon": 116.587065,
+      "visits": 1,
+      "total_hours": 17.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.75149027,
+      "lon": 116.3932286,
+      "visits": 1,
+      "total_hours": 17.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.969893275000004,
+      "lon": 116.40409328749999,
+      "visits": 1,
+      "total_hours": 17.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9237338892029,
+      "lon": 116.46938354601451,
+      "visits": 2,
+      "total_hours": 16.9,
+      "poi": "🌳 Parco",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 58,
+      "🌙 Notte (0-6)": 39,
+      "☀️ Pomeriggio (12-18)": 9,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 13,
+      "Tuesday": 12,
+      "Wednesday": 11,
+      "Thursday": 19,
+      "Friday": 12,
+      "Saturday": 24,
+      "Sunday": 16
+    },
+    "hour_distribution": {
+      "9": 11,
+      "2": 5,
+      "3": 9,
+      "10": 12,
+      "13": 4,
+      "11": 6,
+      "1": 5,
+      "8": 8,
+      "12": 5,
+      "6": 11,
+      "5": 10,
+      "23": 1,
+      "7": 10,
+      "0": 3,
+      "4": 7
+    },
+    "total_visits": 107
+  }
+}

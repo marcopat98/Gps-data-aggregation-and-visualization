@@ -1,0 +1,146 @@
+{
+  "user_id": "040",
+  "total_gps_points": 56013,
+  "active_days": 27,
+  "date_range": [
+    "2009-02-09 04:34:06",
+    "2009-05-16 10:17:21"
+  ],
+  "total_stay_points": 85,
+  "unique_locations": 24,
+  "top_pois": {
+    "❓ Sconosciuto": 35,
+    "🚉 Banchina": 20,
+    "📍 Copyshop": 13,
+    "🛒 Supermercato": 9,
+    "📍 Subway": 3,
+    "🚌 Stazione Bus": 2,
+    "🏥 Ospedale": 1,
+    "🏫 Scuola": 1,
+    "🍽️ Ristorante": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97396341346153,
+      "lon": 116.33337834615385,
+      "visits": 16,
+      "total_hours": 963.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96903850574712,
+      "lon": 116.31191614583334,
+      "visits": 13,
+      "total_hours": 576.6,
+      "poi": "📍 Copyshop",
+      "name": "打印店"
+    },
+    {
+      "lat": 39.951203786372005,
+      "lon": 116.36183971452421,
+      "visits": 19,
+      "total_hours": 316.4,
+      "poi": "🚉 Banchina",
+      "name": "志强北园"
+    },
+    {
+      "lat": 39.88361466386554,
+      "lon": 116.33149059663864,
+      "visits": 1,
+      "total_hours": 186.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97817824632354,
+      "lon": 116.32773752916665,
+      "visits": 8,
+      "total_hours": 138.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97194914285715,
+      "lon": 116.39855707142858,
+      "visits": 1,
+      "total_hours": 42.8,
+      "poi": "🏥 Ospedale",
+      "name": "首都医科大学附属北京安贞医院"
+    },
+    {
+      "lat": 39.97149674074074,
+      "lon": 116.31513351851852,
+      "visits": 1,
+      "total_hours": 22.0,
+      "poi": "🏫 Scuola",
+      "name": "中关村中学（双榆树校区）"
+    },
+    {
+      "lat": 39.96844130594901,
+      "lon": 116.30255374252873,
+      "visits": 7,
+      "total_hours": 5.8,
+      "poi": "🛒 Supermercato",
+      "name": "品园商店"
+    },
+    {
+      "lat": 40.12554866666667,
+      "lon": 116.48595800000002,
+      "visits": 1,
+      "total_hours": 4.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.910458090909096,
+      "lon": 116.36786090909088,
+      "visits": 1,
+      "total_hours": 3.1,
+      "poi": "🚉 Banchina",
+      "name": "西单商场"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 37,
+      "🌙 Notte (0-6)": 19,
+      "🌆 Sera (18-24)": 6,
+      "☀️ Pomeriggio (12-18)": 23
+    },
+    "day_of_week": {
+      "Monday": 14,
+      "Tuesday": 22,
+      "Wednesday": 8,
+      "Thursday": 5,
+      "Friday": 11,
+      "Saturday": 13,
+      "Sunday": 12
+    },
+    "hour_distribution": {
+      "6": 6,
+      "0": 4,
+      "1": 1,
+      "23": 2,
+      "3": 3,
+      "4": 4,
+      "7": 2,
+      "8": 10,
+      "10": 7,
+      "5": 6,
+      "14": 5,
+      "12": 7,
+      "9": 7,
+      "11": 5,
+      "15": 1,
+      "13": 8,
+      "16": 2,
+      "19": 1,
+      "21": 1,
+      "20": 1,
+      "22": 1,
+      "2": 1
+    },
+    "total_visits": 85
+  }
+}

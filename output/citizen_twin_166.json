@@ -1,0 +1,83 @@
+{
+  "user_id": "166",
+  "total_gps_points": 1360,
+  "active_days": 4,
+  "date_range": [
+    "2008-05-26 08:16:08",
+    "2008-06-01 12:26:27"
+  ],
+  "total_stay_points": 6,
+  "unique_locations": 5,
+  "top_pois": {
+    "📍 Subway": 2,
+    "🏟️ Centro Sportivo": 1,
+    "🏪 Minimarket": 1,
+    "🛒 Supermercato": 1,
+    "🌳 Parco": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.96738827142857,
+      "lon": 116.34308995714285,
+      "visits": 1,
+      "total_hours": 67.1,
+      "poi": "🏟️ Centro Sportivo",
+      "name": "北京大学生体育馆"
+    },
+    {
+      "lat": 39.977462665217395,
+      "lon": 116.33177445652174,
+      "visits": 1,
+      "total_hours": 66.0,
+      "poi": "🏪 Minimarket",
+      "name": "7-Eleven"
+    },
+    {
+      "lat": 39.97546189678572,
+      "lon": 116.33116284249999,
+      "visits": 2,
+      "total_hours": 11.3,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.99237669147287,
+      "lon": 116.3307328007752,
+      "visits": 1,
+      "total_hours": 1.6,
+      "poi": "🛒 Supermercato",
+      "name": "便利超市"
+    },
+    {
+      "lat": 39.991396796739124,
+      "lon": 116.3323492173913,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "🌳 Parco",
+      "name": "京张铁路遗址公园"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 3,
+      "🌅 Mattina (6-12)": 3
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 2,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "14": 1,
+      "13": 2,
+      "8": 1,
+      "7": 1,
+      "10": 1
+    },
+    "total_visits": 6
+  }
+}

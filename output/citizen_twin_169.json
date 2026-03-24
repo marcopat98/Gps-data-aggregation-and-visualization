@@ -1,0 +1,127 @@
+{
+  "user_id": "169",
+  "total_gps_points": 48321,
+  "active_days": 24,
+  "date_range": [
+    "2010-05-10 10:49:28",
+    "2010-06-04 02:05:45"
+  ],
+  "total_stay_points": 41,
+  "unique_locations": 10,
+  "top_pois": {
+    "❓ Sconosciuto": 37,
+    "🏟️ Stadio": 1,
+    "🅿️ Parcheggio": 1,
+    "📍 Subway": 1,
+    "🍽️ Ristorante": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.0515216,
+      "lon": 116.39880826984128,
+      "visits": 18,
+      "total_hours": 349.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97545495,
+      "lon": 116.33096984848484,
+      "visits": 11,
+      "total_hours": 125.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97212536111111,
+      "lon": 116.37665362499999,
+      "visits": 4,
+      "total_hours": 32.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.01632854545455,
+      "lon": 116.44426763636362,
+      "visits": 1,
+      "total_hours": 18.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.94686864252874,
+      "lon": 116.46736011264369,
+      "visits": 2,
+      "total_hours": 15.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00562676470589,
+      "lon": 116.4670150882353,
+      "visits": 1,
+      "total_hours": 12.9,
+      "poi": "🏟️ Stadio",
+      "name": "—"
+    },
+    {
+      "lat": 39.97675309090909,
+      "lon": 116.33552054545454,
+      "visits": 1,
+      "total_hours": 8.6,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.9321425,
+      "lon": 116.4294559375,
+      "visits": 1,
+      "total_hours": 1.1,
+      "poi": "📍 Subway",
+      "name": "北京地铁3号线"
+    },
+    {
+      "lat": 39.931417411764706,
+      "lon": 116.38990435294117,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "🍽️ Ristorante",
+      "name": "—"
+    },
+    {
+      "lat": 39.93811642857143,
+      "lon": 116.42551557142853,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 24,
+      "☀️ Pomeriggio (12-18)": 3,
+      "🌙 Notte (0-6)": 14
+    },
+    "day_of_week": {
+      "Monday": 7,
+      "Tuesday": 7,
+      "Wednesday": 6,
+      "Thursday": 7,
+      "Friday": 6,
+      "Saturday": 3,
+      "Sunday": 5
+    },
+    "hour_distribution": {
+      "11": 16,
+      "12": 3,
+      "10": 5,
+      "1": 12,
+      "2": 2,
+      "9": 1,
+      "8": 1,
+      "7": 1
+    },
+    "total_visits": 41
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "user_id": "003",
+  "total_gps_points": 485226,
+  "active_days": 239,
+  "date_range": [
+    "2008-10-23 17:58:54",
+    "2009-07-05 07:45:15"
+  ],
+  "total_stay_points": 1283,
+  "unique_locations": 189,
+  "top_pois": {
+    "❓ Sconosciuto": 1096,
+    "🚉 Banchina": 37,
+    "🅿️ Parcheggio": 19,
+    "📍 Subway": 13,
+    "🏟️ Centro Sportivo": 9,
+    "🏨 Hotel": 8,
+    "🏫 Scuola": 8,
+    "📍 Parking Space": 8,
+    "🚏 Fermata": 8,
+    "🌺 Giardino": 7
+  },
+  "top_locations": [
+    {
+      "lat": 40.001153208333335,
+      "lon": 116.32608660000001,
+      "visits": 765,
+      "total_hours": 3837.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99145734294872,
+      "lon": 116.32733385987905,
+      "visits": 122,
+      "total_hours": 337.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99880980664335,
+      "lon": 116.33847733566432,
+      "visits": 28,
+      "total_hours": 233.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.999567106896553,
+      "lon": 120.84252243589745,
+      "visits": 13,
+      "total_hours": 175.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 32.05623843604651,
+      "lon": 121.27156437366003,
+      "visits": 11,
+      "total_hours": 119.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.95725738050314,
+      "lon": 116.3096925220126,
+      "visits": 7,
+      "total_hours": 88.1,
+      "poi": "🏟️ Centro Sportivo",
+      "name": "—"
+    },
+    {
+      "lat": 31.296393056818182,
+      "lon": 121.54672244290084,
+      "visits": 4,
+      "total_hours": 47.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.995265475778915,
+      "lon": 116.32811138566038,
+      "visits": 14,
+      "total_hours": 44.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.93580488361957,
+      "lon": 116.3222389436948,
+      "visits": 12,
+      "total_hours": 44.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.972630059375,
+      "lon": 116.32787865625002,
+      "visits": 2,
+      "total_hours": 42.3,
+      "poi": "🏨 Hotel",
+      "name": "如家酒店"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 88,
+      "🌙 Notte (0-6)": 397,
+      "🌅 Mattina (6-12)": 571,
+      "☀️ Pomeriggio (12-18)": 224
+    },
+    "day_of_week": {
+      "Monday": 188,
+      "Tuesday": 203,
+      "Wednesday": 172,
+      "Thursday": 182,
+      "Friday": 194,
+      "Saturday": 174,
+      "Sunday": 167
+    },
+    "hour_distribution": {
+      "18": 31,
+      "2": 53,
+      "3": 63,
+      "5": 80,
+      "7": 60,
+      "10": 164,
+      "12": 51,
+      "19": 14,
+      "4": 112,
+      "11": 94,
+      "13": 60,
+      "6": 73,
+      "14": 43,
+      "9": 114,
+      "17": 31,
+      "0": 26,
+      "1": 63,
+      "8": 66,
+      "21": 7,
+      "20": 8,
+      "16": 19,
+      "22": 19,
+      "23": 9,
+      "15": 20
+    },
+    "total_visits": 1280
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "user_id": "044",
+  "total_gps_points": 76846,
+  "active_days": 55,
+  "date_range": [
+    "2009-02-03 10:49:38",
+    "2009-07-14 10:33:19"
+  ],
+  "total_stay_points": 170,
+  "unique_locations": 51,
+  "top_pois": {
+    "❓ Sconosciuto": 110,
+    "🌳 Parco": 7,
+    "🚉 Banchina": 6,
+    "🏬 Centro Commerciale": 6,
+    "🅿️ Parcheggio": 5,
+    "🏧 ATM": 4,
+    "📍 Subway": 4,
+    "📍 Bicycle Parking": 3,
+    "🏫 Scuola": 3,
+    "🛒 Supermercato": 3
+  },
+  "top_locations": [
+    {
+      "lat": 39.977562,
+      "lon": 116.3339925,
+      "visits": 3,
+      "total_hours": 1898.3,
+      "poi": "🌳 Parco",
+      "name": "京张铁路遗址公园"
+    },
+    {
+      "lat": 40.07917116034555,
+      "lon": 116.32599730370171,
+      "visits": 30,
+      "total_hours": 520.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9732569710145,
+      "lon": 116.33339421359224,
+      "visits": 65,
+      "total_hours": 476.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.978220307692304,
+      "lon": 116.32785930769231,
+      "visits": 3,
+      "total_hours": 261.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97349182022472,
+      "lon": 116.19796283333334,
+      "visits": 3,
+      "total_hours": 210.0,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 40.007528692307694,
+      "lon": 116.32398176923077,
+      "visits": 1,
+      "total_hours": 81.8,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 40.01054741452991,
+      "lon": 116.32204601125703,
+      "visits": 4,
+      "total_hours": 46.5,
+      "poi": "🏧 ATM",
+      "name": "中国工商银行"
+    },
+    {
+      "lat": 39.979232555555555,
+      "lon": 116.32605233333334,
+      "visits": 1,
+      "total_hours": 39.9,
+      "poi": "🏨 Hotel",
+      "name": "骏马大酒店"
+    },
+    {
+      "lat": 40.0696276797619,
+      "lon": 116.32945922344322,
+      "visits": 6,
+      "total_hours": 28.7,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.97296471428571,
+      "lon": 116.29056299999999,
+      "visits": 1,
+      "total_hours": 24.2,
+      "poi": "🌳 Parco",
+      "name": "巴沟公园"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 59,
+      "☀️ Pomeriggio (12-18)": 34,
+      "🌆 Sera (18-24)": 13,
+      "🌙 Notte (0-6)": 64
+    },
+    "day_of_week": {
+      "Monday": 31,
+      "Tuesday": 29,
+      "Wednesday": 31,
+      "Thursday": 34,
+      "Friday": 18,
+      "Saturday": 9,
+      "Sunday": 18
+    },
+    "hour_distribution": {
+      "9": 7,
+      "14": 7,
+      "10": 11,
+      "11": 12,
+      "7": 8,
+      "13": 11,
+      "22": 1,
+      "23": 12,
+      "12": 13,
+      "15": 2,
+      "0": 13,
+      "5": 13,
+      "6": 12,
+      "8": 9,
+      "1": 14,
+      "2": 7,
+      "3": 8,
+      "4": 9,
+      "16": 1
+    },
+    "total_visits": 170
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "user_id": "047",
+  "total_gps_points": 790,
+  "active_days": 9,
+  "date_range": [
+    "2007-08-01 00:47:19",
+    "2007-08-09 00:46:20"
+  ],
+  "total_stay_points": 21,
+  "unique_locations": 11,
+  "top_pois": {
+    "❓ Sconosciuto": 16,
+    "🚉 Banchina": 2,
+    "📍 Subway": 1,
+    "📍 Rail": 1,
+    "👗 Abbigliamento": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97698750000002,
+      "lon": 116.33085130952387,
+      "visits": 6,
+      "total_hours": 74.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97802064102564,
+      "lon": 116.32885217948724,
+      "visits": 2,
+      "total_hours": 30.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.148541666666645,
+      "lon": 117.14183541666667,
+      "visits": 2,
+      "total_hours": 20.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.14213055555556,
+      "lon": 117.15547222222233,
+      "visits": 1,
+      "total_hours": 20.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.149899999999995,
+      "lon": 117.14496999999992,
+      "visits": 1,
+      "total_hours": 14.8,
+      "poi": "📍 Subway",
+      "name": "天津地铁6号线"
+    },
+    {
+      "lat": 39.98008888888888,
+      "lon": 116.32857777777798,
+      "visits": 1,
+      "total_hours": 14.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98174761904761,
+      "lon": 116.33003809523797,
+      "visits": 2,
+      "total_hours": 6.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.15716583333332,
+      "lon": 117.1583908333333,
+      "visits": 2,
+      "total_hours": 4.3,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.900822222222196,
+      "lon": 116.42151111111134,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "📍 Rail",
+      "name": "京沪线"
+    },
+    {
+      "lat": 39.154093518518536,
+      "lon": 117.14576160130724,
+      "visits": 2,
+      "total_hours": 0.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 8,
+      "🌅 Mattina (6-12)": 8,
+      "☀️ Pomeriggio (12-18)": 5
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 1,
+      "Wednesday": 3,
+      "Thursday": 3,
+      "Friday": 5,
+      "Saturday": 4,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "0": 1,
+      "10": 3,
+      "1": 4,
+      "4": 3,
+      "11": 2,
+      "7": 1,
+      "12": 2,
+      "16": 1,
+      "6": 2,
+      "14": 1,
+      "13": 1
+    },
+    "total_visits": 21
+  }
+}

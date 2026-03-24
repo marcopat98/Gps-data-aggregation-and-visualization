@@ -1,0 +1,52 @@
+{
+  "user_id": "137",
+  "total_gps_points": 14245,
+  "active_days": 2,
+  "date_range": [
+    "2011-01-27 21:53:30",
+    "2011-01-28 19:16:40"
+  ],
+  "total_stay_points": 2,
+  "unique_locations": 2,
+  "top_pois": {
+    "❓ Sconosciuto": 1,
+    "📍 Rail": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.972307885906034,
+      "lon": 116.30063758053693,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.89342777405857,
+      "lon": 116.31384354811715,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "📍 Rail",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 2
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 2,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "21": 1,
+      "23": 1
+    },
+    "total_visits": 2
+  }
+}

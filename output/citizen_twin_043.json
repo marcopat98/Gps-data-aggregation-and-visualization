@@ -1,0 +1,147 @@
+{
+  "user_id": "043",
+  "total_gps_points": 96246,
+  "active_days": 39,
+  "date_range": [
+    "2009-02-07 02:17:54",
+    "2009-06-24 07:24:23"
+  ],
+  "total_stay_points": 127,
+  "unique_locations": 43,
+  "top_pois": {
+    "❓ Sconosciuto": 82,
+    "📍 Subway": 17,
+    "☕ Caffè": 6,
+    "🚏 Fermata": 4,
+    "🌳 Parco": 3,
+    "📍 Beauty": 3,
+    "🍽️ Ristorante": 2,
+    "🏥 Ospedale": 2,
+    "🏢 Azienda": 2,
+    "📍 Community Centre": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97115503448276,
+      "lon": 116.30450938666668,
+      "visits": 13,
+      "total_hours": 1521.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.94962730932204,
+      "lon": 116.3140674985207,
+      "visits": 27,
+      "total_hours": 306.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98680025,
+      "lon": 116.3427525,
+      "visits": 1,
+      "total_hours": 263.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98806600318659,
+      "lon": 116.33285803142465,
+      "visits": 4,
+      "total_hours": 197.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.88738948372141,
+      "lon": 116.67934914456706,
+      "visits": 10,
+      "total_hours": 176.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9735162699115,
+      "lon": 116.33387231666666,
+      "visits": 11,
+      "total_hours": 131.7,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.930227742857134,
+      "lon": 116.31501331428574,
+      "visits": 1,
+      "total_hours": 131.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.80678366366031,
+      "lon": 116.54171302440022,
+      "visits": 4,
+      "total_hours": 106.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99094053007465,
+      "lon": 116.33069723436694,
+      "visits": 6,
+      "total_hours": 100.9,
+      "poi": "☕ Caffè",
+      "name": "兰熊酸奶"
+    },
+    {
+      "lat": 39.971831,
+      "lon": 116.325262,
+      "visits": 1,
+      "total_hours": 78.0,
+      "poi": "📍 Community Centre",
+      "name": "白塔庵社区居委会"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 40,
+      "🌙 Notte (0-6)": 56,
+      "🌆 Sera (18-24)": 7,
+      "☀️ Pomeriggio (12-18)": 24
+    },
+    "day_of_week": {
+      "Monday": 9,
+      "Tuesday": 22,
+      "Wednesday": 33,
+      "Thursday": 10,
+      "Friday": 11,
+      "Saturday": 26,
+      "Sunday": 16
+    },
+    "hour_distribution": {
+      "11": 8,
+      "0": 6,
+      "18": 3,
+      "15": 5,
+      "7": 8,
+      "16": 2,
+      "13": 7,
+      "8": 2,
+      "6": 8,
+      "3": 10,
+      "4": 13,
+      "10": 9,
+      "5": 6,
+      "12": 4,
+      "2": 10,
+      "1": 11,
+      "17": 1,
+      "14": 5,
+      "9": 5,
+      "22": 1,
+      "21": 1,
+      "23": 2
+    },
+    "total_visits": 127
+  }
+}

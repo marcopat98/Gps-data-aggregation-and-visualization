@@ -1,0 +1,149 @@
+{
+  "user_id": "153",
+  "total_gps_points": 2156994,
+  "active_days": 1273,
+  "date_range": [
+    "2007-07-21 05:07:08",
+    "2012-06-17 16:51:05"
+  ],
+  "total_stay_points": 3583,
+  "unique_locations": 778,
+  "top_pois": {
+    "❓ Sconosciuto": 2049,
+    "🚏 Fermata": 468,
+    "🏫 Scuola": 214,
+    "🚉 Banchina": 112,
+    "📍 Subway": 103,
+    "🏨 Hotel": 63,
+    "🅿️ Parcheggio": 59,
+    "🍽️ Ristorante": 55,
+    "🌳 Parco": 38,
+    "📍 Bicycle Parking": 36
+  },
+  "top_locations": [
+    {
+      "lat": 39.98662816666666,
+      "lon": 116.44905957317073,
+      "visits": 706,
+      "total_hours": 10840.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.92750076383764,
+      "lon": 116.47189461363637,
+      "visits": 421,
+      "total_hours": 7394.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96924,
+      "lon": 116.332,
+      "visits": 1,
+      "total_hours": 6023.8,
+      "poi": "⛪ Luogo di culto",
+      "name": "大钟寺"
+    },
+    {
+      "lat": 39.97207804576624,
+      "lon": 116.44183482882883,
+      "visits": 366,
+      "total_hours": 4411.1,
+      "poi": "🚏 Fermata",
+      "name": "地铁太阳宫站"
+    },
+    {
+      "lat": 39.975436014987245,
+      "lon": 116.33108832633562,
+      "visits": 106,
+      "total_hours": 2046.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.908120965596495,
+      "lon": 116.47168166752967,
+      "visits": 190,
+      "total_hours": 1694.7,
+      "poi": "🏫 Scuola",
+      "name": "北京市中央商务区实验学校（小学部）"
+    },
+    {
+      "lat": 30.276518430170732,
+      "lon": 120.17590570950001,
+      "visits": 31,
+      "total_hours": 591.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0310720187258,
+      "lon": 116.42141580106951,
+      "visits": 59,
+      "total_hours": 493.8,
+      "poi": "🚏 Fermata",
+      "name": "北卫新园"
+    },
+    {
+      "lat": 40.00893064535542,
+      "lon": 116.46208783473097,
+      "visits": 18,
+      "total_hours": 468.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.91542010833333,
+      "lon": 116.45495010515872,
+      "visits": 50,
+      "total_hours": 455.5,
+      "poi": "🚉 Banchina",
+      "name": "呼家楼南"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 1355,
+      "🌙 Notte (0-6)": 1036,
+      "🌆 Sera (18-24)": 422,
+      "☀️ Pomeriggio (12-18)": 752
+    },
+    "day_of_week": {
+      "Monday": 508,
+      "Tuesday": 484,
+      "Wednesday": 480,
+      "Thursday": 513,
+      "Friday": 519,
+      "Saturday": 579,
+      "Sunday": 482
+    },
+    "hour_distribution": {
+      "9": 228,
+      "3": 104,
+      "6": 127,
+      "7": 156,
+      "2": 106,
+      "1": 82,
+      "4": 152,
+      "0": 470,
+      "10": 391,
+      "8": 231,
+      "23": 169,
+      "5": 122,
+      "11": 222,
+      "12": 190,
+      "13": 206,
+      "14": 146,
+      "15": 78,
+      "16": 63,
+      "17": 69,
+      "19": 47,
+      "20": 36,
+      "21": 36,
+      "18": 105,
+      "22": 29
+    },
+    "total_visits": 3565
+  }
+}

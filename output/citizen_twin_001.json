@@ -1,0 +1,142 @@
+{
+  "user_id": "001",
+  "total_gps_points": 108607,
+  "active_days": 45,
+  "date_range": [
+    "2008-10-23 05:53:05",
+    "2008-12-15 00:31:18"
+  ],
+  "total_stay_points": 161,
+  "unique_locations": 34,
+  "top_pois": {
+    "❓ Sconosciuto": 83,
+    "🌳 Parco": 41,
+    "☕ Caffè": 6,
+    "🏦 Banca": 5,
+    "🅿️ Parcheggio": 5,
+    "🏨 Hotel": 3,
+    "🏟️ Stadio": 3,
+    "📍 Pitch": 2,
+    "📍 Subway": 2,
+    "📍 Subway Entrance": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.97830604545454,
+      "lon": 116.32720864227642,
+      "visits": 65,
+      "total_hours": 631.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.01379107924528,
+      "lon": 116.30643722285714,
+      "visits": 41,
+      "total_hours": 474.6,
+      "poi": "🌳 Parco",
+      "name": "二河开21号艺术区"
+    },
+    {
+      "lat": 40.003369,
+      "lon": 116.32158500000001,
+      "visits": 1,
+      "total_hours": 12.3,
+      "poi": "🌺 Giardino",
+      "name": "清华大学研究生共青园"
+    },
+    {
+      "lat": 39.992023935897436,
+      "lon": 116.3287703589743,
+      "visits": 1,
+      "total_hours": 11.7,
+      "poi": "🏨 Hotel",
+      "name": "清华园宾馆"
+    },
+    {
+      "lat": 40.07455061333334,
+      "lon": 116.34172284693877,
+      "visits": 3,
+      "total_hours": 8.2,
+      "poi": "🏟️ Stadio",
+      "name": "—"
+    },
+    {
+      "lat": 39.981390234706765,
+      "lon": 116.30966835721077,
+      "visits": 6,
+      "total_hours": 5.4,
+      "poi": "☕ Caffè",
+      "name": "Grid Coffee"
+    },
+    {
+      "lat": 39.950798146458425,
+      "lon": 116.33179681779248,
+      "visits": 2,
+      "total_hours": 5.0,
+      "poi": "📍 Pitch",
+      "name": "西操场"
+    },
+    {
+      "lat": 39.998259809644665,
+      "lon": 116.32525851965065,
+      "visits": 5,
+      "total_hours": 4.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97527678640777,
+      "lon": 116.31356413970586,
+      "visits": 5,
+      "total_hours": 3.9,
+      "poi": "🏦 Banca",
+      "name": "北京银行"
+    },
+    {
+      "lat": 39.93670986792453,
+      "lon": 116.33303805660378,
+      "visits": 1,
+      "total_hours": 3.4,
+      "poi": "🚏 Fermata",
+      "name": "动物园"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 52,
+      "🌙 Notte (0-6)": 70,
+      "☀️ Pomeriggio (12-18)": 39
+    },
+    "day_of_week": {
+      "Monday": 17,
+      "Tuesday": 26,
+      "Wednesday": 19,
+      "Thursday": 24,
+      "Friday": 27,
+      "Saturday": 26,
+      "Sunday": 22
+    },
+    "hour_distribution": {
+      "6": 10,
+      "0": 27,
+      "3": 10,
+      "7": 8,
+      "4": 9,
+      "10": 10,
+      "8": 8,
+      "12": 10,
+      "5": 12,
+      "14": 12,
+      "1": 8,
+      "2": 4,
+      "13": 13,
+      "11": 14,
+      "17": 1,
+      "9": 2,
+      "15": 2,
+      "16": 1
+    },
+    "total_visits": 161
+  }
+}

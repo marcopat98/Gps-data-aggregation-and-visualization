@@ -1,0 +1,62 @@
+{
+  "user_id": "072",
+  "total_gps_points": 81,
+  "active_days": 2,
+  "date_range": [
+    "2007-07-20 06:49:48",
+    "2007-07-21 03:52:23"
+  ],
+  "total_stay_points": 3,
+  "unique_locations": 3,
+  "top_pois": {
+    "❓ Sconosciuto": 2,
+    "🚏 Fermata": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97731666666667,
+      "lon": 116.33200555555567,
+      "visits": 1,
+      "total_hours": 12.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9762166666667,
+      "lon": 116.330283333333,
+      "visits": 1,
+      "total_hours": 3.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99292222222223,
+      "lon": 116.32583888888867,
+      "visits": 1,
+      "total_hours": 2.5,
+      "poi": "🚏 Fermata",
+      "name": "Airport Shuttle (Boarding)"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 1,
+      "🌅 Mattina (6-12)": 2
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 3,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "14": 1,
+      "6": 1,
+      "11": 1
+    },
+    "total_visits": 3
+  }
+}

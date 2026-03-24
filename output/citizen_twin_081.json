@@ -1,0 +1,141 @@
+{
+  "user_id": "081",
+  "total_gps_points": 44252,
+  "active_days": 28,
+  "date_range": [
+    "2008-05-09 08:12:31",
+    "2008-07-30 10:01:18"
+  ],
+  "total_stay_points": 56,
+  "unique_locations": 27,
+  "top_pois": {
+    "❓ Sconosciuto": 25,
+    "🏧 ATM": 10,
+    "📍 Bicycle Parking": 8,
+    "🍽️ Ristorante": 3,
+    "🏛️ Museo": 2,
+    "🚉 Stazione": 2,
+    "🅿️ Parcheggio": 1,
+    "🌳 Parco": 1,
+    "🍔 Fast Food": 1,
+    "📍 Subway": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.976573064285716,
+      "lon": 116.33097304504513,
+      "visits": 10,
+      "total_hours": 1137.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0070912150482,
+      "lon": 116.3224543135198,
+      "visits": 8,
+      "total_hours": 362.6,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 40.009375759635574,
+      "lon": 116.3208271185031,
+      "visits": 10,
+      "total_hours": 150.0,
+      "poi": "🏧 ATM",
+      "name": "中国银行"
+    },
+    {
+      "lat": 39.90840985714285,
+      "lon": 116.44861399999999,
+      "visits": 1,
+      "total_hours": 128.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.991802625,
+      "lon": 116.381584875,
+      "visits": 1,
+      "total_hours": 29.7,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.90824939774774,
+      "lon": 116.36777252552552,
+      "visits": 2,
+      "total_hours": 28.2,
+      "poi": "🏛️ Museo",
+      "name": "北京市蒙藏学校旧址"
+    },
+    {
+      "lat": 39.953849999999996,
+      "lon": 116.45500555555554,
+      "visits": 1,
+      "total_hours": 22.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.005066388888885,
+      "lon": 116.32135258333331,
+      "visits": 2,
+      "total_hours": 14.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.922140314685315,
+      "lon": 116.42512845454543,
+      "visits": 1,
+      "total_hours": 14.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97475687096774,
+      "lon": 116.3185147096774,
+      "visits": 1,
+      "total_hours": 14.3,
+      "poi": "🍽️ Ristorante",
+      "name": "伊京轩牛肉面"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 20,
+      "🌙 Notte (0-6)": 23,
+      "☀️ Pomeriggio (12-18)": 13
+    },
+    "day_of_week": {
+      "Monday": 6,
+      "Tuesday": 6,
+      "Wednesday": 0,
+      "Thursday": 7,
+      "Friday": 15,
+      "Saturday": 15,
+      "Sunday": 7
+    },
+    "hour_distribution": {
+      "8": 2,
+      "0": 4,
+      "7": 4,
+      "13": 4,
+      "5": 5,
+      "4": 5,
+      "1": 1,
+      "6": 3,
+      "14": 3,
+      "2": 3,
+      "15": 3,
+      "3": 5,
+      "9": 4,
+      "16": 1,
+      "11": 3,
+      "10": 4,
+      "12": 2
+    },
+    "total_visits": 56
+  }
+}

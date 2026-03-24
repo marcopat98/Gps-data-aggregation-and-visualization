@@ -1,0 +1,140 @@
+{
+  "user_id": "165",
+  "total_gps_points": 130890,
+  "active_days": 18,
+  "date_range": [
+    "2011-10-18 04:15:34",
+    "2011-11-21 01:45:00"
+  ],
+  "total_stay_points": 54,
+  "unique_locations": 21,
+  "top_pois": {
+    "❓ Sconosciuto": 31,
+    "🚉 Banchina": 6,
+    "🚏 Fermata": 4,
+    "🍽️ Ristorante": 3,
+    "🌳 Parco": 2,
+    "📍 Subway Entrance": 2,
+    "🅿️ Parcheggio": 2,
+    "📍 Subway": 1,
+    "📍 Post Box": 1,
+    "💈 Parrucchiere": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.978718250678064,
+      "lon": 116.30459487254905,
+      "visits": 20,
+      "total_hours": 484.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97786051008304,
+      "lon": 116.33230733333333,
+      "visits": 7,
+      "total_hours": 178.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.991494697220176,
+      "lon": 116.32817954444445,
+      "visits": 3,
+      "total_hours": 66.1,
+      "poi": "🍽️ Ristorante",
+      "name": "水平有限"
+    },
+    {
+      "lat": 39.97889785714285,
+      "lon": 116.32964335317459,
+      "visits": 2,
+      "total_hours": 17.9,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.948540574712645,
+      "lon": 116.33584787878789,
+      "visits": 1,
+      "total_hours": 16.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.91396856269113,
+      "lon": 116.36733474006117,
+      "visits": 1,
+      "total_hours": 12.0,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.97672520202021,
+      "lon": 116.30489368686871,
+      "visits": 1,
+      "total_hours": 4.5,
+      "poi": "📍 Post Box",
+      "name": "—"
+    },
+    {
+      "lat": 39.97515956512855,
+      "lon": 116.33804656417038,
+      "visits": 2,
+      "total_hours": 3.9,
+      "poi": "🚏 Fermata",
+      "name": "知春路"
+    },
+    {
+      "lat": 39.940518225391166,
+      "lon": 116.34700608072147,
+      "visits": 2,
+      "total_hours": 3.3,
+      "poi": "🚉 Banchina",
+      "name": "西直门到达站台"
+    },
+    {
+      "lat": 39.991428767891065,
+      "lon": 116.3317832049278,
+      "visits": 2,
+      "total_hours": 1.4,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 27,
+      "🌅 Mattina (6-12)": 19,
+      "☀️ Pomeriggio (12-18)": 8
+    },
+    "day_of_week": {
+      "Monday": 11,
+      "Tuesday": 8,
+      "Wednesday": 0,
+      "Thursday": 4,
+      "Friday": 7,
+      "Saturday": 11,
+      "Sunday": 13
+    },
+    "hour_distribution": {
+      "4": 1,
+      "10": 5,
+      "1": 12,
+      "5": 3,
+      "11": 2,
+      "9": 3,
+      "2": 4,
+      "3": 3,
+      "8": 4,
+      "15": 3,
+      "14": 3,
+      "7": 3,
+      "16": 1,
+      "13": 1,
+      "6": 2,
+      "0": 4
+    },
+    "total_visits": 54
+  }
+}

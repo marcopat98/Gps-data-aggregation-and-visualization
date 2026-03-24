@@ -1,0 +1,149 @@
+{
+  "user_id": "004",
+  "total_gps_points": 439397,
+  "active_days": 263,
+  "date_range": [
+    "2008-10-23 17:58:52",
+    "2009-07-29 06:16:11"
+  ],
+  "total_stay_points": 1554,
+  "unique_locations": 200,
+  "top_pois": {
+    "❓ Sconosciuto": 1210,
+    "🚉 Banchina": 83,
+    "🌺 Giardino": 38,
+    "🏫 Scuola": 35,
+    "📍 Subway": 33,
+    "🏪 Minimarket": 28,
+    "📍 Parking Space": 19,
+    "🚏 Fermata": 13,
+    "🅿️ Parcheggio": 12,
+    "🎓 Università": 12
+  },
+  "top_locations": [
+    {
+      "lat": 40.000224647058815,
+      "lon": 116.32653213333333,
+      "visits": 1037,
+      "total_hours": 4739.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 38.92902328571428,
+      "lon": 121.52915275,
+      "visits": 29,
+      "total_hours": 339.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.009724857142864,
+      "lon": 116.31539811904761,
+      "visits": 29,
+      "total_hours": 181.8,
+      "poi": "🏫 Scuola",
+      "name": "清华大学附属中学"
+    },
+    {
+      "lat": 39.96588842932729,
+      "lon": 116.30157356602004,
+      "visits": 50,
+      "total_hours": 63.7,
+      "poi": "🚉 Banchina",
+      "name": "万泉庄"
+    },
+    {
+      "lat": 39.762773555555555,
+      "lon": 116.29765998214283,
+      "visits": 19,
+      "total_hours": 61.5,
+      "poi": "📍 Parking Space",
+      "name": "—"
+    },
+    {
+      "lat": 40.005218203125,
+      "lon": 116.31730018181818,
+      "visits": 35,
+      "total_hours": 35.8,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 38.88549870238096,
+      "lon": 121.55543033004926,
+      "visits": 6,
+      "total_hours": 31.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.95157792975207,
+      "lon": 116.80144638842975,
+      "visits": 3,
+      "total_hours": 29.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99138442268042,
+      "lon": 116.33285230434784,
+      "visits": 17,
+      "total_hours": 29.2,
+      "poi": "🚉 Banchina",
+      "name": "地铁五道口站"
+    },
+    {
+      "lat": 38.934869,
+      "lon": 121.530776,
+      "visits": 1,
+      "total_hours": 22.2,
+      "poi": "📍 Subway",
+      "name": "大连地铁2号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 123,
+      "🌙 Notte (0-6)": 463,
+      "🌅 Mattina (6-12)": 674,
+      "☀️ Pomeriggio (12-18)": 290
+    },
+    "day_of_week": {
+      "Monday": 210,
+      "Tuesday": 216,
+      "Wednesday": 227,
+      "Thursday": 216,
+      "Friday": 243,
+      "Saturday": 223,
+      "Sunday": 215
+    },
+    "hour_distribution": {
+      "18": 46,
+      "2": 64,
+      "9": 150,
+      "10": 179,
+      "11": 98,
+      "12": 76,
+      "16": 29,
+      "7": 88,
+      "8": 78,
+      "14": 43,
+      "5": 90,
+      "19": 25,
+      "20": 19,
+      "13": 58,
+      "1": 58,
+      "4": 132,
+      "6": 81,
+      "3": 84,
+      "17": 57,
+      "0": 35,
+      "22": 21,
+      "23": 10,
+      "15": 27,
+      "21": 2
+    },
+    "total_visits": 1550
+  }
+}

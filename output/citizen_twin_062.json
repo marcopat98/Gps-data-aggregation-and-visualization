@@ -1,0 +1,146 @@
+{
+  "user_id": "062",
+  "total_gps_points": 330302,
+  "active_days": 174,
+  "date_range": [
+    "2007-12-07 10:20:24",
+    "2008-12-15 04:13:13"
+  ],
+  "total_stay_points": 634,
+  "unique_locations": 239,
+  "top_pois": {
+    "🌺 Giardino": 273,
+    "❓ Sconosciuto": 165,
+    "📍 Subway": 33,
+    "🅿️ Parcheggio": 29,
+    "🚉 Banchina": 16,
+    "🏬 Centro Commerciale": 16,
+    "📍 Rail": 14,
+    "🚏 Fermata": 13,
+    "🎡 Attrazione": 11,
+    "🌳 Parco": 10
+  },
+  "top_locations": [
+    {
+      "lat": 39.987066802739726,
+      "lon": 116.3030831852941,
+      "visits": 271,
+      "total_hours": 5825.7,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.955110117789594,
+      "lon": 116.45208847371593,
+      "visits": 4,
+      "total_hours": 398.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.59206135594086,
+      "lon": 120.30753215244536,
+      "visits": 12,
+      "total_hours": 250.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.938507893669,
+      "lon": 116.44944007899636,
+      "visits": 2,
+      "total_hours": 173.3,
+      "poi": "🏫 Scuola",
+      "name": "DayStar Academy"
+    },
+    {
+      "lat": 30.6605828440127,
+      "lon": 104.09186069782126,
+      "visits": 4,
+      "total_hours": 79.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.58368900121212,
+      "lon": 120.30072872776515,
+      "visits": 4,
+      "total_hours": 76.7,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.97677527571428,
+      "lon": 116.31030730149084,
+      "visits": 14,
+      "total_hours": 76.5,
+      "poi": "🏬 Centro Commerciale",
+      "name": "新中关购物中心"
+    },
+    {
+      "lat": 40.21116493045977,
+      "lon": 116.22318843581058,
+      "visits": 4,
+      "total_hours": 75.8,
+      "poi": "🚉 Banchina",
+      "name": "花样年华小区"
+    },
+    {
+      "lat": 39.988770246323526,
+      "lon": 116.39369165834484,
+      "visits": 10,
+      "total_hours": 67.3,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.98199391785714,
+      "lon": 116.31030072251839,
+      "visits": 8,
+      "total_hours": 56.1,
+      "poi": "📍 Subway",
+      "name": "北京地铁4号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 302,
+      "🌙 Notte (0-6)": 231,
+      "☀️ Pomeriggio (12-18)": 82,
+      "🌆 Sera (18-24)": 15
+    },
+    "day_of_week": {
+      "Monday": 81,
+      "Tuesday": 82,
+      "Wednesday": 89,
+      "Thursday": 111,
+      "Friday": 82,
+      "Saturday": 88,
+      "Sunday": 97
+    },
+    "hour_distribution": {
+      "10": 74,
+      "2": 36,
+      "3": 42,
+      "9": 61,
+      "5": 39,
+      "7": 39,
+      "11": 52,
+      "1": 48,
+      "12": 51,
+      "14": 9,
+      "4": 39,
+      "6": 29,
+      "13": 14,
+      "8": 47,
+      "15": 4,
+      "0": 27,
+      "23": 6,
+      "21": 8,
+      "18": 1,
+      "17": 1,
+      "16": 3
+    },
+    "total_visits": 630
+  }
+}

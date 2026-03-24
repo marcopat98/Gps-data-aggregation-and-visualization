@@ -1,0 +1,136 @@
+{
+  "user_id": "129",
+  "total_gps_points": 16338,
+  "active_days": 9,
+  "date_range": [
+    "2008-05-01 23:24:53",
+    "2008-06-27 06:00:35"
+  ],
+  "total_stay_points": 29,
+  "unique_locations": 21,
+  "top_pois": {
+    "❓ Sconosciuto": 20,
+    "🎡 Attrazione": 2,
+    "🍽️ Ristorante": 2,
+    "🌳 Parco": 2,
+    "🚉 Banchina": 1,
+    "📍 Gift": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.00645416666667,
+      "lon": 116.32014199999999,
+      "visits": 5,
+      "total_hours": 1244.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.75775,
+      "lon": 117.87605,
+      "visits": 1,
+      "total_hours": 44.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9348333333333,
+      "lon": 119.6391,
+      "visits": 1,
+      "total_hours": 22.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9819083333333,
+      "lon": 116.3078416666665,
+      "visits": 1,
+      "total_hours": 4.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.91809243641456,
+      "lon": 116.3002841734997,
+      "visits": 2,
+      "total_hours": 4.2,
+      "poi": "🎡 Attrazione",
+      "name": "中央电视塔"
+    },
+    {
+      "lat": 39.902733333333344,
+      "lon": 116.42009375,
+      "visits": 1,
+      "total_hours": 4.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98619893313953,
+      "lon": 116.4182311860465,
+      "visits": 1,
+      "total_hours": 3.6,
+      "poi": "🍽️ Ristorante",
+      "name": "又一湘"
+    },
+    {
+      "lat": 39.997375,
+      "lon": 116.3002666666665,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9571,
+      "lon": 119.585016666667,
+      "visits": 1,
+      "total_hours": 1.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00892222222224,
+      "lon": 119.75382800925928,
+      "visits": 2,
+      "total_hours": 1.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 16,
+      "☀️ Pomeriggio (12-18)": 6,
+      "🌙 Notte (0-6)": 5,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 7,
+      "Wednesday": 1,
+      "Thursday": 1,
+      "Friday": 14,
+      "Saturday": 4,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "10": 6,
+      "8": 3,
+      "14": 1,
+      "15": 1,
+      "13": 3,
+      "11": 3,
+      "5": 2,
+      "23": 1,
+      "2": 1,
+      "6": 1,
+      "7": 1,
+      "3": 1,
+      "9": 2,
+      "4": 1,
+      "12": 1
+    },
+    "total_visits": 28
+  }
+}

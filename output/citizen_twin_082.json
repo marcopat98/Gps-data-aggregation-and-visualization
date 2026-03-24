@@ -1,0 +1,149 @@
+{
+  "user_id": "082",
+  "total_gps_points": 172547,
+  "active_days": 78,
+  "date_range": [
+    "2007-05-24 10:39:37",
+    "2009-05-16 05:29:26"
+  ],
+  "total_stay_points": 218,
+  "unique_locations": 55,
+  "top_pois": {
+    "❓ Sconosciuto": 164,
+    "📍 Escape Game": 17,
+    "📍 Subway": 4,
+    "🌳 Parco": 4,
+    "🅿️ Parcheggio": 4,
+    "📍 Outdoor Seating": 3,
+    "🎡 Attrazione": 3,
+    "🍽️ Ristorante": 2,
+    "🏨 Hotel": 2,
+    "🍔 Fast Food": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.97556739473684,
+      "lon": 116.33145399999998,
+      "visits": 47,
+      "total_hours": 10971.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.6305843446602,
+      "lon": -122.13727031216929,
+      "visits": 17,
+      "total_hours": 5047.5,
+      "poi": "📍 Escape Game",
+      "name": "FLEE Ultimate VR Arena & Escape Rooms"
+    },
+    {
+      "lat": 40.05236875681342,
+      "lon": 116.40050551648352,
+      "visits": 81,
+      "total_hours": 622.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.980812499999985,
+      "lon": 116.32805347222242,
+      "visits": 6,
+      "total_hours": 128.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 35.01356979166667,
+      "lon": 135.7492593749999,
+      "visits": 1,
+      "total_hours": 93.0,
+      "poi": "🌺 Giardino",
+      "name": "Horai-jima"
+    },
+    {
+      "lat": 47.653050481927714,
+      "lon": -122.13502397260275,
+      "visits": 5,
+      "total_hours": 79.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.050638875,
+      "lon": 116.40692562499999,
+      "visits": 1,
+      "total_hours": 46.7,
+      "poi": "📍 Subway",
+      "name": "地铁13号线"
+    },
+    {
+      "lat": 40.053741322432586,
+      "lon": 116.40430408921401,
+      "visits": 2,
+      "total_hours": 28.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.63542761797752,
+      "lon": -122.13015882142857,
+      "visits": 3,
+      "total_hours": 28.7,
+      "poi": "📍 Outdoor Seating",
+      "name": "—"
+    },
+    {
+      "lat": 39.97246255555556,
+      "lon": 116.33220816666666,
+      "visits": 1,
+      "total_hours": 23.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 34,
+      "☀️ Pomeriggio (12-18)": 89,
+      "🌙 Notte (0-6)": 56,
+      "🌆 Sera (18-24)": 37
+    },
+    "day_of_week": {
+      "Monday": 36,
+      "Tuesday": 16,
+      "Wednesday": 44,
+      "Thursday": 25,
+      "Friday": 40,
+      "Saturday": 37,
+      "Sunday": 18
+    },
+    "hour_distribution": {
+      "10": 5,
+      "11": 6,
+      "14": 27,
+      "0": 7,
+      "1": 31,
+      "12": 11,
+      "18": 8,
+      "8": 3,
+      "13": 14,
+      "6": 9,
+      "20": 11,
+      "19": 9,
+      "2": 3,
+      "3": 8,
+      "4": 3,
+      "5": 4,
+      "15": 13,
+      "16": 11,
+      "17": 13,
+      "21": 4,
+      "23": 4,
+      "22": 1,
+      "9": 7,
+      "7": 4
+    },
+    "total_visits": 216
+  }
+}

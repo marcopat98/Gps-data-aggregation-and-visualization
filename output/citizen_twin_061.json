@@ -1,0 +1,132 @@
+{
+  "user_id": "061",
+  "total_gps_points": 2800,
+  "active_days": 11,
+  "date_range": [
+    "2007-07-31 11:45:49",
+    "2007-08-10 00:56:52"
+  ],
+  "total_stay_points": 29,
+  "unique_locations": 15,
+  "top_pois": {
+    "❓ Sconosciuto": 15,
+    "🌳 Parco": 11,
+    "📍 Subway": 2,
+    "⛽ Distributore": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.979453333333346,
+      "lon": 116.32949777777782,
+      "visits": 7,
+      "total_hours": 68.1,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.92088214285715,
+      "lon": 116.27998916666667,
+      "visits": 6,
+      "total_hours": 63.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9225833333333,
+      "lon": 116.29165,
+      "visits": 1,
+      "total_hours": 23.9,
+      "poi": "📍 Subway",
+      "name": "北京地铁10号线"
+    },
+    {
+      "lat": 39.83901507936508,
+      "lon": 119.50221567460312,
+      "visits": 2,
+      "total_hours": 20.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.76205,
+      "lon": 117.324483333333,
+      "visits": 1,
+      "total_hours": 14.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.62064583333333,
+      "lon": 119.29747083333336,
+      "visits": 1,
+      "total_hours": 6.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.822445238095234,
+      "lon": 119.52792619047615,
+      "visits": 1,
+      "total_hours": 5.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9858333333333,
+      "lon": 116.361783333333,
+      "visits": 1,
+      "total_hours": 2.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.82036904761903,
+      "lon": 119.53011904761908,
+      "visits": 3,
+      "total_hours": 1.7,
+      "poi": "🌳 Parco",
+      "name": "碧螺塔海上酒吧公园"
+    },
+    {
+      "lat": 39.823733333333344,
+      "lon": 119.50130654761904,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 12,
+      "☀️ Pomeriggio (12-18)": 11,
+      "🌆 Sera (18-24)": 1,
+      "🌅 Mattina (6-12)": 5
+    },
+    "day_of_week": {
+      "Monday": 2,
+      "Tuesday": 5,
+      "Wednesday": 2,
+      "Thursday": 6,
+      "Friday": 3,
+      "Saturday": 6,
+      "Sunday": 5
+    },
+    "hour_distribution": {
+      "0": 6,
+      "4": 1,
+      "13": 6,
+      "12": 3,
+      "23": 1,
+      "15": 1,
+      "14": 1,
+      "9": 1,
+      "3": 2,
+      "11": 3,
+      "1": 1,
+      "2": 2,
+      "10": 1
+    },
+    "total_visits": 29
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "user_id": "045",
+  "total_gps_points": 9743,
+  "active_days": 7,
+  "date_range": [
+    "2010-06-26 06:17:02",
+    "2010-10-08 23:22:20"
+  ],
+  "total_stay_points": 17,
+  "unique_locations": 9,
+  "top_pois": {
+    "❓ Sconosciuto": 5,
+    "🏪 Minimarket": 3,
+    "🏥 Ospedale": 2,
+    "📍 Cosmetics": 2,
+    "🌳 Parco": 2,
+    "📍 Subway": 1,
+    "🎓 Università": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97557366666667,
+      "lon": 116.33153499999999,
+      "visits": 1,
+      "total_hours": 1271.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97753897674418,
+      "lon": 116.33191619767443,
+      "visits": 3,
+      "total_hours": 1125.4,
+      "poi": "🏪 Minimarket",
+      "name": "7-Eleven"
+    },
+    {
+      "lat": 31.84301335,
+      "lon": 117.26754206666666,
+      "visits": 2,
+      "total_hours": 61.8,
+      "poi": "🏥 Ospedale",
+      "name": "安徽省第二人民医院（黄山路院区）"
+    },
+    {
+      "lat": 31.859161067961164,
+      "lon": 117.2839744761905,
+      "visits": 3,
+      "total_hours": 34.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.832800055555555,
+      "lon": 117.25850591666666,
+      "visits": 1,
+      "total_hours": 2.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.833913166666665,
+      "lon": 117.22738133333335,
+      "visits": 1,
+      "total_hours": 1.8,
+      "poi": "📍 Subway",
+      "name": "合肥轨道交通6号线"
+    },
+    {
+      "lat": 39.89434402807369,
+      "lon": 116.38943681029235,
+      "visits": 2,
+      "total_hours": 1.4,
+      "poi": "📍 Cosmetics",
+      "name": "—"
+    },
+    {
+      "lat": 39.89819932857142,
+      "lon": 116.39269605000001,
+      "visits": 2,
+      "total_hours": 0.8,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.99095690909091,
+      "lon": 116.30926650000002,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🎓 Università",
+      "name": "北京大学"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 6,
+      "🌆 Sera (18-24)": 7,
+      "🌅 Mattina (6-12)": 3
+    },
+    "day_of_week": {
+      "Monday": 2,
+      "Tuesday": 2,
+      "Wednesday": 3,
+      "Thursday": 1,
+      "Friday": 0,
+      "Saturday": 6,
+      "Sunday": 2
+    },
+    "hour_distribution": {
+      "15": 2,
+      "12": 1,
+      "20": 1,
+      "22": 2,
+      "16": 1,
+      "21": 2,
+      "13": 1,
+      "17": 1,
+      "10": 2,
+      "18": 1,
+      "11": 1,
+      "19": 1
+    },
+    "total_visits": 16
+  }
+}

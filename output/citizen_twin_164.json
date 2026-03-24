@@ -1,0 +1,135 @@
+{
+  "user_id": "164",
+  "total_gps_points": 286,
+  "active_days": 7,
+  "date_range": [
+    "2007-11-30 07:55:08",
+    "2007-12-09 13:28:15"
+  ],
+  "total_stay_points": 20,
+  "unique_locations": 14,
+  "top_pois": {
+    "❓ Sconosciuto": 7,
+    "🅿️ Parcheggio": 2,
+    "🚏 Fermata": 2,
+    "📍 Subway": 2,
+    "📍 Pitch": 2,
+    "🎓 Università": 1,
+    "🌺 Giardino": 1,
+    "📍 Fountain": 1,
+    "⛽ Distributore": 1,
+    "🌳 Parco": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.970150000000004,
+      "lon": 116.31304166666649,
+      "visits": 1,
+      "total_hours": 79.9,
+      "poi": "🎓 Università",
+      "name": "中国人民大学"
+    },
+    {
+      "lat": 39.97058999999998,
+      "lon": 116.30486666666661,
+      "visits": 3,
+      "total_hours": 79.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00180277777778,
+      "lon": 116.32373888888884,
+      "visits": 2,
+      "total_hours": 22.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9723666666667,
+      "lon": 116.302483333333,
+      "visits": 1,
+      "total_hours": 14.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 40.00367083333333,
+      "lon": 116.32207916666675,
+      "visits": 1,
+      "total_hours": 6.0,
+      "poi": "🌺 Giardino",
+      "name": "清华大学研究生共青园"
+    },
+    {
+      "lat": 39.968828333333306,
+      "lon": 116.31377416666669,
+      "visits": 2,
+      "total_hours": 5.5,
+      "poi": "🚏 Fermata",
+      "name": "人民大学"
+    },
+    {
+      "lat": 39.99374074074076,
+      "lon": 116.32420925925933,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "📍 Fountain",
+      "name": "—"
+    },
+    {
+      "lat": 39.97578939393939,
+      "lon": 116.32993030303018,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "⛽ Distributore",
+      "name": "—"
+    },
+    {
+      "lat": 39.978977777777764,
+      "lon": 116.30960555555566,
+      "visits": 1,
+      "total_hours": 1.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97762916666666,
+      "lon": 116.30040092592603,
+      "visits": 2,
+      "total_hours": 1.4,
+      "poi": "📍 Subway",
+      "name": "北京地铁16号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 10,
+      "☀️ Pomeriggio (12-18)": 3,
+      "🌅 Mattina (6-12)": 7
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 3,
+      "Thursday": 0,
+      "Friday": 7,
+      "Saturday": 7,
+      "Sunday": 3
+    },
+    "hour_distribution": {
+      "1": 3,
+      "13": 1,
+      "12": 2,
+      "3": 2,
+      "2": 2,
+      "5": 1,
+      "11": 1,
+      "4": 2,
+      "7": 2,
+      "9": 2,
+      "10": 2
+    },
+    "total_visits": 20
+  }
+}

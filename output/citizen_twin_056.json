@@ -1,0 +1,133 @@
+{
+  "user_id": "056",
+  "total_gps_points": 4004,
+  "active_days": 23,
+  "date_range": [
+    "2007-10-10 15:23:32",
+    "2008-05-16 10:21:41"
+  ],
+  "total_stay_points": 38,
+  "unique_locations": 11,
+  "top_pois": {
+    "❓ Sconosciuto": 22,
+    "📍 Subway": 12,
+    "🌳 Parco": 2,
+    "📍 Razed": 1,
+    "🏫 Scuola": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97535208333333,
+      "lon": 116.33052916666675,
+      "visits": 17,
+      "total_hours": 4930.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96646666666665,
+      "lon": 116.3239214285713,
+      "visits": 11,
+      "total_hours": 239.8,
+      "poi": "📍 Subway",
+      "name": "北京地铁12号线"
+    },
+    {
+      "lat": 39.96784509803922,
+      "lon": 116.34098235294132,
+      "visits": 2,
+      "total_hours": 43.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.966408333333305,
+      "lon": 116.327233333333,
+      "visits": 1,
+      "total_hours": 10.1,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.975753333333344,
+      "lon": 116.3339566666668,
+      "visits": 1,
+      "total_hours": 5.1,
+      "poi": "📍 Razed",
+      "name": "京包线"
+    },
+    {
+      "lat": 39.9669899,
+      "lon": 116.2066,
+      "visits": 1,
+      "total_hours": 4.0,
+      "poi": "🏫 Scuola",
+      "name": "尚丽外国语学校"
+    },
+    {
+      "lat": 39.9886781375,
+      "lon": 116.197964275,
+      "visits": 1,
+      "total_hours": 3.5,
+      "poi": "🌳 Parco",
+      "name": "香山红色大本营"
+    },
+    {
+      "lat": 39.991950980392154,
+      "lon": 116.19772156862747,
+      "visits": 1,
+      "total_hours": 1.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96579166666665,
+      "lon": 116.3413333333335,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "📍 Subway",
+      "name": "北京地铁12号线"
+    },
+    {
+      "lat": 39.99010036231884,
+      "lon": 116.17266557971016,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 14,
+      "🌅 Mattina (6-12)": 8,
+      "☀️ Pomeriggio (12-18)": 15,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 5,
+      "Tuesday": 5,
+      "Wednesday": 7,
+      "Thursday": 6,
+      "Friday": 11,
+      "Saturday": 3,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "1": 9,
+      "0": 2,
+      "11": 2,
+      "5": 2,
+      "2": 1,
+      "13": 2,
+      "18": 1,
+      "15": 11,
+      "14": 2,
+      "7": 2,
+      "10": 1,
+      "6": 2,
+      "9": 1
+    },
+    "total_visits": 38
+  }
+}

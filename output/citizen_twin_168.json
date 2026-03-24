@@ -1,0 +1,146 @@
+{
+  "user_id": "168",
+  "total_gps_points": 253022,
+  "active_days": 69,
+  "date_range": [
+    "2009-09-29 01:14:28",
+    "2011-08-24 23:48:54"
+  ],
+  "total_stay_points": 159,
+  "unique_locations": 53,
+  "top_pois": {
+    "❓ Sconosciuto": 116,
+    "🏟️ Centro Sportivo": 9,
+    "🍽️ Ristorante": 7,
+    "🏨 Hotel": 5,
+    "🌳 Parco": 4,
+    "🅿️ Parcheggio": 2,
+    "📍 Subway": 2,
+    "📍 Railway Crossing": 1,
+    "🏬 Centro Commerciale": 1,
+    "📍 Rail": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.06946013333333,
+      "lon": 116.35592633333331,
+      "visits": 1,
+      "total_hours": 14222.7,
+      "poi": "📍 Railway Crossing",
+      "name": "—"
+    },
+    {
+      "lat": 39.97974496590909,
+      "lon": 116.30336696911765,
+      "visits": 38,
+      "total_hours": 987.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.064057636363636,
+      "lon": 116.40523043478262,
+      "visits": 45,
+      "total_hours": 763.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 27.772775151020408,
+      "lon": 111.71840640816326,
+      "visits": 1,
+      "total_hours": 153.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9756563,
+      "lon": 116.3309984,
+      "visits": 3,
+      "total_hours": 81.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99835917222222,
+      "lon": 116.39042219166667,
+      "visits": 4,
+      "total_hours": 40.7,
+      "poi": "🍽️ Ristorante",
+      "name": "东方饺子王"
+    },
+    {
+      "lat": 39.96665008695653,
+      "lon": 116.3378182173913,
+      "visits": 1,
+      "total_hours": 39.8,
+      "poi": "🏬 Centro Commerciale",
+      "name": "蓝景丽家 大钟寺家居广场"
+    },
+    {
+      "lat": 39.9670128032787,
+      "lon": 116.3425422580645,
+      "visits": 9,
+      "total_hours": 37.2,
+      "poi": "🏟️ Centro Sportivo",
+      "name": "北京大学生体育馆"
+    },
+    {
+      "lat": 27.037096166666668,
+      "lon": 112.80871783333333,
+      "visits": 1,
+      "total_hours": 31.3,
+      "poi": "📍 Rail",
+      "name": "京广线"
+    },
+    {
+      "lat": 34.27083968369091,
+      "lon": 108.92712240450311,
+      "visits": 4,
+      "total_hours": 28.3,
+      "poi": "🏨 Hotel",
+      "name": "古都新世界大酒店"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 32,
+      "🌆 Sera (18-24)": 37,
+      "🌅 Mattina (6-12)": 49,
+      "☀️ Pomeriggio (12-18)": 39
+    },
+    "day_of_week": {
+      "Monday": 24,
+      "Tuesday": 27,
+      "Wednesday": 27,
+      "Thursday": 17,
+      "Friday": 12,
+      "Saturday": 23,
+      "Sunday": 27
+    },
+    "hour_distribution": {
+      "0": 8,
+      "23": 29,
+      "4": 5,
+      "22": 6,
+      "2": 8,
+      "1": 3,
+      "10": 7,
+      "12": 11,
+      "14": 13,
+      "11": 25,
+      "13": 9,
+      "15": 3,
+      "9": 9,
+      "16": 2,
+      "19": 1,
+      "20": 1,
+      "6": 4,
+      "7": 4,
+      "5": 3,
+      "17": 1,
+      "3": 5
+    },
+    "total_visits": 157
+  }
+}

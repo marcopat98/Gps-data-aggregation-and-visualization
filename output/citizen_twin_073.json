@@ -1,0 +1,144 @@
+{
+  "user_id": "073",
+  "total_gps_points": 43135,
+  "active_days": 70,
+  "date_range": [
+    "2008-05-19 03:07:03",
+    "2008-09-01 15:37:59"
+  ],
+  "total_stay_points": 128,
+  "unique_locations": 33,
+  "top_pois": {
+    "❓ Sconosciuto": 114,
+    "🅿️ Parcheggio": 4,
+    "📍 Research Institute": 2,
+    "📍 Pitch": 2,
+    "🏥 Ospedale": 1,
+    "🏫 Scuola": 1,
+    "🏨 Hotel": 1,
+    "📍 Subway": 1,
+    "🌳 Parco": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.975795629,
+      "lon": 116.33034197398374,
+      "visits": 53,
+      "total_hours": 1567.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.972211553676466,
+      "lon": 116.3254313125,
+      "visits": 31,
+      "total_hours": 518.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.0417366,
+      "lon": 117.0722033,
+      "visits": 1,
+      "total_hours": 88.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.979881875509264,
+      "lon": 116.32619014236111,
+      "visits": 2,
+      "total_hours": 77.3,
+      "poi": "📍 Research Institute",
+      "name": "中国科学院物理研究所"
+    },
+    {
+      "lat": 39.97994344166666,
+      "lon": 116.32881326333333,
+      "visits": 2,
+      "total_hours": 74.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.8832339616279,
+      "lon": 116.46199348720923,
+      "visits": 1,
+      "total_hours": 73.6,
+      "poi": "🏥 Ospedale",
+      "name": "北京按摩医院朝阳院区"
+    },
+    {
+      "lat": 39.97473245,
+      "lon": 116.33770702500001,
+      "visits": 1,
+      "total_hours": 20.1,
+      "poi": "📍 Pitch",
+      "name": "知春路大球场"
+    },
+    {
+      "lat": 39.96986663333333,
+      "lon": 116.32668826666666,
+      "visits": 1,
+      "total_hours": 14.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9793055,
+      "lon": 116.36573553333334,
+      "visits": 1,
+      "total_hours": 11.9,
+      "poi": "📍 Pitch",
+      "name": "—"
+    },
+    {
+      "lat": 39.96204045,
+      "lon": 116.32483095,
+      "visits": 1,
+      "total_hours": 10.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 47,
+      "☀️ Pomeriggio (12-18)": 49,
+      "🌆 Sera (18-24)": 1,
+      "🌅 Mattina (6-12)": 31
+    },
+    "day_of_week": {
+      "Monday": 10,
+      "Tuesday": 15,
+      "Wednesday": 18,
+      "Thursday": 17,
+      "Friday": 25,
+      "Saturday": 27,
+      "Sunday": 16
+    },
+    "hour_distribution": {
+      "3": 3,
+      "16": 14,
+      "2": 25,
+      "1": 6,
+      "4": 5,
+      "12": 3,
+      "23": 1,
+      "11": 6,
+      "17": 6,
+      "7": 4,
+      "13": 7,
+      "14": 5,
+      "5": 7,
+      "8": 3,
+      "6": 5,
+      "15": 14,
+      "10": 7,
+      "9": 6,
+      "0": 1
+    },
+    "total_visits": 128
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "user_id": "138",
+  "total_gps_points": 2351,
+  "active_days": 15,
+  "date_range": [
+    "2007-05-23 01:48:40",
+    "2007-06-27 14:02:17"
+  ],
+  "total_stay_points": 34,
+  "unique_locations": 19,
+  "top_pois": {
+    "❓ Sconosciuto": 13,
+    "🚉 Banchina": 7,
+    "📍 Subway": 4,
+    "📍 Bicycle Parking": 4,
+    "🚉 Stazione": 2,
+    "🏧 ATM": 1,
+    "📍 Childcare": 1,
+    "🎓 Università": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97545277777777,
+      "lon": 116.3303625,
+      "visits": 7,
+      "total_hours": 230.0,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 39.990750000000006,
+      "lon": 116.4012166666665,
+      "visits": 1,
+      "total_hours": 203.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.06977222222221,
+      "lon": 116.31353611111133,
+      "visits": 3,
+      "total_hours": 106.9,
+      "poi": "📍 Subway",
+      "name": "北京地铁13号线"
+    },
+    {
+      "lat": 39.982083333333335,
+      "lon": 116.31748888888899,
+      "visits": 1,
+      "total_hours": 95.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.004385714285704,
+      "lon": 116.32195583333332,
+      "visits": 3,
+      "total_hours": 74.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00667277777778,
+      "lon": 116.3233833333333,
+      "visits": 4,
+      "total_hours": 55.9,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 39.99611944444445,
+      "lon": 116.32631666666668,
+      "visits": 1,
+      "total_hours": 35.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90711666666665,
+      "lon": 116.40928333333301,
+      "visits": 1,
+      "total_hours": 20.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.987479166666674,
+      "lon": 116.32709166666649,
+      "visits": 1,
+      "total_hours": 8.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99770666666668,
+      "lon": 116.3181933333334,
+      "visits": 1,
+      "total_hours": 1.7,
+      "poi": "🏧 ATM",
+      "name": "中国建设银行"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 12,
+      "🌙 Notte (0-6)": 10,
+      "🌆 Sera (18-24)": 1,
+      "☀️ Pomeriggio (12-18)": 10
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 4,
+      "Wednesday": 8,
+      "Thursday": 6,
+      "Friday": 6,
+      "Saturday": 5,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "10": 2,
+      "2": 3,
+      "1": 3,
+      "23": 1,
+      "0": 3,
+      "12": 2,
+      "6": 1,
+      "14": 1,
+      "13": 3,
+      "16": 3,
+      "5": 1,
+      "9": 2,
+      "11": 5,
+      "7": 2,
+      "15": 1
+    },
+    "total_visits": 33
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "user_id": "139",
+  "total_gps_points": 1353,
+  "active_days": 18,
+  "date_range": [
+    "2007-09-03 07:15:54",
+    "2007-10-09 00:40:32"
+  ],
+  "total_stay_points": 36,
+  "unique_locations": 21,
+  "top_pois": {
+    "❓ Sconosciuto": 14,
+    "📍 Research Institute": 7,
+    "🚉 Banchina": 5,
+    "🏫 Scuola": 2,
+    "📍 Subway": 2,
+    "🅿️ Parcheggio": 1,
+    "🎓 Università": 1,
+    "📍 Subway Entrance": 1,
+    "🎡 Attrazione": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.96772500000002,
+      "lon": 116.30421527777791,
+      "visits": 1,
+      "total_hours": 249.4,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.985216666666645,
+      "lon": 116.32290000000002,
+      "visits": 7,
+      "total_hours": 190.6,
+      "poi": "📍 Research Institute",
+      "name": "中国科学院力学研究所"
+    },
+    {
+      "lat": 39.97447444444444,
+      "lon": 116.3218924999998,
+      "visits": 6,
+      "total_hours": 185.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.652383333333304,
+      "lon": 117.271116666667,
+      "visits": 1,
+      "total_hours": 41.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9935166666667,
+      "lon": 116.321966666667,
+      "visits": 1,
+      "total_hours": 38.0,
+      "poi": "🏫 Scuola",
+      "name": "中关村中学"
+    },
+    {
+      "lat": 34.25228518518517,
+      "lon": 108.92347962962955,
+      "visits": 1,
+      "total_hours": 35.8,
+      "poi": "🎓 Università",
+      "name": "西北大学太白校区"
+    },
+    {
+      "lat": 39.895756666666685,
+      "lon": 116.31377,
+      "visits": 1,
+      "total_hours": 23.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 34.24872129629631,
+      "lon": 108.92913055555567,
+      "visits": 2,
+      "total_hours": 17.8,
+      "poi": "🚉 Banchina",
+      "name": "邮电北巷"
+    },
+    {
+      "lat": 39.96603333333332,
+      "lon": 116.3243875,
+      "visits": 1,
+      "total_hours": 17.3,
+      "poi": "📍 Subway",
+      "name": "北京地铁12号线"
+    },
+    {
+      "lat": 39.991443055555564,
+      "lon": 116.33075972222227,
+      "visits": 2,
+      "total_hours": 15.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 13,
+      "🌅 Mattina (6-12)": 13,
+      "☀️ Pomeriggio (12-18)": 5,
+      "🌆 Sera (18-24)": 3
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 3,
+      "Wednesday": 9,
+      "Thursday": 7,
+      "Friday": 3,
+      "Saturday": 6,
+      "Sunday": 2
+    },
+    "hour_distribution": {
+      "5": 4,
+      "6": 1,
+      "0": 6,
+      "3": 1,
+      "9": 1,
+      "14": 4,
+      "4": 2,
+      "7": 5,
+      "11": 2,
+      "8": 2,
+      "15": 1,
+      "10": 2,
+      "23": 3
+    },
+    "total_visits": 34
+  }
+}

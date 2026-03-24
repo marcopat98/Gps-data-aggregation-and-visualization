@@ -1,0 +1,126 @@
+{
+  "user_id": "147",
+  "total_gps_points": 33891,
+  "active_days": 51,
+  "date_range": [
+    "2011-02-24 18:45:14",
+    "2011-05-19 09:23:33"
+  ],
+  "total_stay_points": 82,
+  "unique_locations": 9,
+  "top_pois": {
+    "❓ Sconosciuto": 38,
+    "🌳 Parco": 26,
+    "🎓 Università": 15,
+    "⛽ Distributore": 1,
+    "🍽️ Ristorante": 1,
+    "📍 Subway": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97831928571429,
+      "lon": 116.30363586666667,
+      "visits": 13,
+      "total_hours": 702.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975551054054066,
+      "lon": 116.33073818421053,
+      "visits": 25,
+      "total_hours": 534.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.987694225419666,
+      "lon": 116.35251163636363,
+      "visits": 25,
+      "total_hours": 494.7,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.99189843589743,
+      "lon": 116.35152173170734,
+      "visits": 7,
+      "total_hours": 122.5,
+      "poi": "🎓 Università",
+      "name": "北京科技大学"
+    },
+    {
+      "lat": 39.98576887137681,
+      "lon": 116.34849855934343,
+      "visits": 8,
+      "total_hours": 96.5,
+      "poi": "🎓 Università",
+      "name": "北京科技大学"
+    },
+    {
+      "lat": 39.990799454545446,
+      "lon": 116.36312940909093,
+      "visits": 1,
+      "total_hours": 11.1,
+      "poi": "⛽ Distributore",
+      "name": "北郊天然气加气站"
+    },
+    {
+      "lat": 39.98184402702703,
+      "lon": 116.32904327027026,
+      "visits": 1,
+      "total_hours": 3.3,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.89219192307692,
+      "lon": 116.32897392307692,
+      "visits": 1,
+      "total_hours": 2.9,
+      "poi": "🍽️ Ristorante",
+      "name": "韩林烤肉店"
+    },
+    {
+      "lat": 39.99190419047619,
+      "lon": 116.34714088095238,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "📍 Subway",
+      "name": "北京地铁昌平线南延"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 36,
+      "☀️ Pomeriggio (12-18)": 2,
+      "🌆 Sera (18-24)": 43,
+      "🌙 Notte (0-6)": 1
+    },
+    "day_of_week": {
+      "Monday": 12,
+      "Tuesday": 16,
+      "Wednesday": 15,
+      "Thursday": 12,
+      "Friday": 13,
+      "Saturday": 5,
+      "Sunday": 9
+    },
+    "hour_distribution": {
+      "9": 29,
+      "10": 5,
+      "8": 1,
+      "15": 1,
+      "18": 3,
+      "19": 17,
+      "21": 9,
+      "20": 3,
+      "22": 10,
+      "23": 1,
+      "0": 1,
+      "16": 1,
+      "11": 1
+    },
+    "total_visits": 82
+  }
+}

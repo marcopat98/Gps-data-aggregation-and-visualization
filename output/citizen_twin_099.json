@@ -1,0 +1,142 @@
+{
+  "user_id": "099",
+  "total_gps_points": 1267,
+  "active_days": 17,
+  "date_range": [
+    "2007-11-30 09:46:07",
+    "2008-03-16 02:17:51"
+  ],
+  "total_stay_points": 50,
+  "unique_locations": 39,
+  "top_pois": {
+    "❓ Sconosciuto": 25,
+    "📍 Rail": 7,
+    "🚉 Banchina": 4,
+    "📍 Subway": 4,
+    "🏫 Scuola": 3,
+    "🌳 Parco": 2,
+    "📍 Pitch": 2,
+    "☕ Caffè": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98851279761904,
+      "lon": 116.30567529761898,
+      "visits": 2,
+      "total_hours": 845.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.91385,
+      "lon": 116.34716666666651,
+      "visits": 1,
+      "total_hours": 504.5,
+      "poi": "🌳 Parco",
+      "name": "月坛公园"
+    },
+    {
+      "lat": 39.98603541666665,
+      "lon": 116.30103333333338,
+      "visits": 6,
+      "total_hours": 441.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 38.29355,
+      "lon": 116.867316666667,
+      "visits": 1,
+      "total_hours": 246.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.033725,
+      "lon": 121.41736666666651,
+      "visits": 1,
+      "total_hours": 241.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.631922222222233,
+      "lon": 104.05745,
+      "visits": 1,
+      "total_hours": 89.7,
+      "poi": "🏫 Scuola",
+      "name": "玉林中学"
+    },
+    {
+      "lat": 39.92682857142857,
+      "lon": 116.411319047619,
+      "visits": 1,
+      "total_hours": 49.7,
+      "poi": "🚉 Banchina",
+      "name": "钱粮胡同"
+    },
+    {
+      "lat": 30.647033333333365,
+      "lon": 104.07260555555565,
+      "visits": 1,
+      "total_hours": 42.1,
+      "poi": "📍 Subway",
+      "name": "成都地铁3号线"
+    },
+    {
+      "lat": 39.98849900793651,
+      "lon": 116.30967599206342,
+      "visits": 2,
+      "total_hours": 15.4,
+      "poi": "🚉 Banchina",
+      "name": "中关园"
+    },
+    {
+      "lat": 30.651699999999998,
+      "lon": 104.07335,
+      "visits": 1,
+      "total_hours": 5.8,
+      "poi": "📍 Subway",
+      "name": "成都地铁3号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 9,
+      "🌅 Mattina (6-12)": 22,
+      "☀️ Pomeriggio (12-18)": 13,
+      "🌆 Sera (18-24)": 4
+    },
+    "day_of_week": {
+      "Monday": 2,
+      "Tuesday": 6,
+      "Wednesday": 1,
+      "Thursday": 6,
+      "Friday": 7,
+      "Saturday": 18,
+      "Sunday": 8
+    },
+    "hour_distribution": {
+      "1": 1,
+      "10": 4,
+      "6": 3,
+      "13": 6,
+      "11": 3,
+      "12": 1,
+      "23": 1,
+      "9": 4,
+      "8": 5,
+      "15": 2,
+      "5": 4,
+      "20": 1,
+      "4": 3,
+      "2": 1,
+      "7": 3,
+      "16": 2,
+      "19": 2,
+      "14": 1,
+      "17": 1
+    },
+    "total_visits": 48
+  }
+}

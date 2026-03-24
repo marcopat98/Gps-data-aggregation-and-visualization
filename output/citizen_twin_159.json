@@ -1,0 +1,144 @@
+{
+  "user_id": "159",
+  "total_gps_points": 38744,
+  "active_days": 17,
+  "date_range": [
+    "2012-03-29 00:58:30",
+    "2012-05-08 00:35:11"
+  ],
+  "total_stay_points": 59,
+  "unique_locations": 13,
+  "top_pois": {
+    "❓ Sconosciuto": 52,
+    "📍 Shoes": 2,
+    "🚏 Fermata": 2,
+    "🚉 Banchina": 1,
+    "📍 Rail": 1,
+    "🍽️ Ristorante": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97856240928937,
+      "lon": 116.30390832098759,
+      "visits": 8,
+      "total_hours": 734.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.55864264357409,
+      "lon": 114.33662089240136,
+      "visits": 2,
+      "total_hours": 105.8,
+      "poi": "📍 Shoes",
+      "name": "New Balance"
+    },
+    {
+      "lat": 39.97847336338185,
+      "lon": 116.33107366430735,
+      "visits": 38,
+      "total_hours": 64.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97569916666665,
+      "lon": 116.33100999999999,
+      "visits": 1,
+      "total_hours": 10.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9806233333333,
+      "lon": 116.325301666667,
+      "visits": 1,
+      "total_hours": 2.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.550101090308182,
+      "lon": 114.29288746139079,
+      "visits": 2,
+      "total_hours": 1.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.89288351082251,
+      "lon": 116.31572490043291,
+      "visits": 1,
+      "total_hours": 1.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97316703703703,
+      "lon": 116.31867407407412,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "🚉 Banchina",
+      "name": "知春里路口南"
+    },
+    {
+      "lat": 39.925335,
+      "lon": 116.351611666667,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.893418304988664,
+      "lon": 116.3138577721088,
+      "visits": 1,
+      "total_hours": 0.6,
+      "poi": "📍 Rail",
+      "name": "京广高速京西联络线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 13,
+      "🌅 Mattina (6-12)": 9,
+      "☀️ Pomeriggio (12-18)": 23,
+      "🌆 Sera (18-24)": 14
+    },
+    "day_of_week": {
+      "Monday": 13,
+      "Tuesday": 3,
+      "Wednesday": 1,
+      "Thursday": 9,
+      "Friday": 10,
+      "Saturday": 11,
+      "Sunday": 12
+    },
+    "hour_distribution": {
+      "1": 6,
+      "0": 2,
+      "6": 1,
+      "4": 1,
+      "5": 2,
+      "15": 8,
+      "16": 6,
+      "19": 2,
+      "23": 2,
+      "7": 1,
+      "17": 1,
+      "18": 3,
+      "20": 2,
+      "21": 4,
+      "14": 1,
+      "22": 1,
+      "13": 4,
+      "12": 3,
+      "10": 3,
+      "11": 2,
+      "2": 1,
+      "3": 1,
+      "9": 2
+    },
+    "total_visits": 59
+  }
+}

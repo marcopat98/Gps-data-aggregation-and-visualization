@@ -1,0 +1,149 @@
+{
+  "user_id": "005",
+  "total_gps_points": 109046,
+  "active_days": 61,
+  "date_range": [
+    "2008-10-24 04:12:30",
+    "2009-03-19 05:46:37"
+  ],
+  "total_stay_points": 252,
+  "unique_locations": 41,
+  "top_pois": {
+    "❓ Sconosciuto": 103,
+    "📍 Vending Machine": 86,
+    "🍽️ Ristorante": 22,
+    "🌳 Parco": 9,
+    "🥖 Panetteria": 5,
+    "⛽ Distributore": 5,
+    "☕ Caffè": 4,
+    "📍 Parking Space": 2,
+    "📍 Pitch": 2,
+    "🚉 Stazione": 2
+  },
+  "top_locations": [
+    {
+      "lat": 40.00038730897987,
+      "lon": 116.32698325245701,
+      "visits": 86,
+      "total_hours": 1512.8,
+      "poi": "📍 Vending Machine",
+      "name": "—"
+    },
+    {
+      "lat": 40.01114129411765,
+      "lon": 116.32139613545816,
+      "visits": 87,
+      "total_hours": 709.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 41.118943909090916,
+      "lon": 121.11945236363636,
+      "visits": 1,
+      "total_hours": 411.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 41.107019333333334,
+      "lon": 121.15562159090909,
+      "visits": 1,
+      "total_hours": 334.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.990398119999995,
+      "lon": 116.3334886,
+      "visits": 5,
+      "total_hours": 132.3,
+      "poi": "🥖 Panetteria",
+      "name": "牛角村"
+    },
+    {
+      "lat": 22.162330597260276,
+      "lon": 113.5530708178082,
+      "visits": 5,
+      "total_hours": 97.7,
+      "poi": "⛽ Distributore",
+      "name": "加德士氹仔油站 Caltex Taipa Gas Station"
+    },
+    {
+      "lat": 39.9959101335192,
+      "lon": 116.32870123017351,
+      "visits": 2,
+      "total_hours": 47.7,
+      "poi": "📍 Parking Space",
+      "name": "—"
+    },
+    {
+      "lat": 39.992704028827646,
+      "lon": 116.32696852934765,
+      "visits": 10,
+      "total_hours": 46.4,
+      "poi": "🍽️ Ristorante",
+      "name": "醉爱"
+    },
+    {
+      "lat": 40.001942,
+      "lon": 116.33450375000001,
+      "visits": 2,
+      "total_hours": 22.1,
+      "poi": "📍 Pitch",
+      "name": "网球场"
+    },
+    {
+      "lat": 40.005122,
+      "lon": 116.3300915,
+      "visits": 1,
+      "total_hours": 15.4,
+      "poi": "📍 Research Institute",
+      "name": "航空航天学院"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 69,
+      "☀️ Pomeriggio (12-18)": 63,
+      "🌅 Mattina (6-12)": 85,
+      "🌆 Sera (18-24)": 35
+    },
+    "day_of_week": {
+      "Monday": 36,
+      "Tuesday": 43,
+      "Wednesday": 41,
+      "Thursday": 30,
+      "Friday": 35,
+      "Saturday": 39,
+      "Sunday": 28
+    },
+    "hour_distribution": {
+      "4": 17,
+      "15": 11,
+      "10": 29,
+      "13": 14,
+      "5": 12,
+      "11": 12,
+      "1": 13,
+      "2": 8,
+      "3": 12,
+      "12": 9,
+      "16": 11,
+      "6": 11,
+      "7": 7,
+      "14": 14,
+      "17": 4,
+      "23": 8,
+      "0": 7,
+      "8": 8,
+      "19": 7,
+      "18": 6,
+      "22": 6,
+      "20": 5,
+      "21": 3,
+      "9": 18
+    },
+    "total_visits": 252
+  }
+}

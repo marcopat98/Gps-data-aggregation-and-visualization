@@ -1,0 +1,149 @@
+{
+  "user_id": "000",
+  "total_gps_points": 173870,
+  "active_days": 125,
+  "date_range": [
+    "2008-10-23 02:53:04",
+    "2009-07-05 07:45:15"
+  ],
+  "total_stay_points": 597,
+  "unique_locations": 101,
+  "top_pois": {
+    "❓ Sconosciuto": 245,
+    "📍 Bicycle Parking": 222,
+    "🏫 Scuola": 28,
+    "🚉 Banchina": 21,
+    "📍 Subway": 10,
+    "🌺 Giardino": 7,
+    "📍 Parking Space": 6,
+    "👗 Abbigliamento": 6,
+    "🌳 Parco": 5,
+    "🍽️ Ristorante": 5
+  },
+  "top_locations": [
+    {
+      "lat": 39.9928930625,
+      "lon": 116.32692477662336,
+      "visits": 26,
+      "total_hours": 2757.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00009670967742,
+      "lon": 116.32691745098039,
+      "visits": 221,
+      "total_hours": 1490.3,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 40.00780260869565,
+      "lon": 116.32039240277778,
+      "visits": 162,
+      "total_hours": 909.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00974974353357,
+      "lon": 116.31522418187997,
+      "visits": 28,
+      "total_hours": 206.8,
+      "poi": "🏫 Scuola",
+      "name": "清华大学附属中学"
+    },
+    {
+      "lat": 39.967218448275865,
+      "lon": 116.32772420689653,
+      "visits": 1,
+      "total_hours": 120.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 31.296393056818182,
+      "lon": 121.54672244290084,
+      "visits": 4,
+      "total_hours": 47.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.972630059375,
+      "lon": 116.32787865625002,
+      "visits": 2,
+      "total_hours": 42.3,
+      "poi": "🏨 Hotel",
+      "name": "如家酒店"
+    },
+    {
+      "lat": 39.97687633333333,
+      "lon": 116.31051616666667,
+      "visits": 1,
+      "total_hours": 28.4,
+      "poi": "🚉 Banchina",
+      "name": "海淀黄庄北"
+    },
+    {
+      "lat": 39.76274892674253,
+      "lon": 116.29766346433934,
+      "visits": 6,
+      "total_hours": 23.5,
+      "poi": "📍 Parking Space",
+      "name": "—"
+    },
+    {
+      "lat": 39.9913549943723,
+      "lon": 116.31830900651289,
+      "visits": 6,
+      "total_hours": 23.5,
+      "poi": "👗 Abbigliamento",
+      "name": "外贸淘宝屋"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 277,
+      "🌙 Notte (0-6)": 176,
+      "🌆 Sera (18-24)": 36,
+      "☀️ Pomeriggio (12-18)": 107
+    },
+    "day_of_week": {
+      "Monday": 86,
+      "Tuesday": 105,
+      "Wednesday": 79,
+      "Thursday": 87,
+      "Friday": 89,
+      "Saturday": 79,
+      "Sunday": 71
+    },
+    "hour_distribution": {
+      "11": 44,
+      "10": 82,
+      "1": 24,
+      "8": 34,
+      "9": 52,
+      "5": 35,
+      "19": 6,
+      "12": 22,
+      "6": 37,
+      "4": 48,
+      "2": 25,
+      "3": 31,
+      "7": 28,
+      "16": 11,
+      "23": 3,
+      "15": 11,
+      "14": 23,
+      "0": 13,
+      "13": 26,
+      "22": 11,
+      "20": 5,
+      "18": 10,
+      "17": 14,
+      "21": 1
+    },
+    "total_visits": 596
+  }
+}

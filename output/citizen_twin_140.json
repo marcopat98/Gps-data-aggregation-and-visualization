@@ -1,0 +1,149 @@
+{
+  "user_id": "140",
+  "total_gps_points": 342501,
+  "active_days": 242,
+  "date_range": [
+    "2007-04-27 06:16:29",
+    "2009-09-28 12:42:15"
+  ],
+  "total_stay_points": 567,
+  "unique_locations": 250,
+  "top_pois": {
+    "❓ Sconosciuto": 315,
+    "📍 Subway": 122,
+    "🅿️ Parcheggio": 20,
+    "🌳 Parco": 15,
+    "🍽️ Ristorante": 10,
+    "🚉 Banchina": 9,
+    "🏨 Hotel": 7,
+    "🍔 Fast Food": 6,
+    "💪 Fitness": 6,
+    "⛪ Luogo di culto": 5
+  },
+  "top_locations": [
+    {
+      "lat": 39.97550246502439,
+      "lon": 116.33092244082715,
+      "visits": 112,
+      "total_hours": 12726.1,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.99243722105263,
+      "lon": 116.41428378695649,
+      "visits": 143,
+      "total_hours": 3734.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99983974444445,
+      "lon": 116.4618101111111,
+      "visits": 1,
+      "total_hours": 702.3,
+      "poi": "📍 Subway",
+      "name": "北京地铁14号线"
+    },
+    {
+      "lat": 47.5346066,
+      "lon": -122.0168233,
+      "visits": 1,
+      "total_hours": 297.2,
+      "poi": "📍 Abandoned",
+      "name": "Issaquah-Preston Trail"
+    },
+    {
+      "lat": 39.88207003008356,
+      "lon": 116.40689422924794,
+      "visits": 1,
+      "total_hours": 199.0,
+      "poi": "🎡 Attrazione",
+      "name": "祈年殿"
+    },
+    {
+      "lat": 39.99996244374999,
+      "lon": 116.327029525,
+      "visits": 1,
+      "total_hours": 180.2,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 42.363222969500384,
+      "lon": 123.57716211618208,
+      "visits": 2,
+      "total_hours": 166.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.62951011481481,
+      "lon": -122.13476241481483,
+      "visits": 1,
+      "total_hours": 136.0,
+      "poi": "🍔 Fast Food",
+      "name": "Can-Am Pizza"
+    },
+    {
+      "lat": 27.0992749,
+      "lon": 115.0127816,
+      "visits": 1,
+      "total_hours": 135.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0352383,
+      "lon": 116.3262533,
+      "visits": 1,
+      "total_hours": 109.0,
+      "poi": "🏦 Banca",
+      "name": "中国银行"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 170,
+      "🌙 Notte (0-6)": 170,
+      "☀️ Pomeriggio (12-18)": 173,
+      "🌆 Sera (18-24)": 52
+    },
+    "day_of_week": {
+      "Monday": 72,
+      "Tuesday": 100,
+      "Wednesday": 74,
+      "Thursday": 77,
+      "Friday": 90,
+      "Saturday": 87,
+      "Sunday": 65
+    },
+    "hour_distribution": {
+      "6": 23,
+      "2": 55,
+      "3": 34,
+      "1": 21,
+      "15": 27,
+      "14": 26,
+      "4": 30,
+      "5": 22,
+      "13": 46,
+      "9": 27,
+      "10": 25,
+      "11": 46,
+      "12": 33,
+      "0": 8,
+      "20": 11,
+      "18": 10,
+      "7": 29,
+      "16": 33,
+      "8": 20,
+      "22": 13,
+      "23": 6,
+      "21": 8,
+      "17": 8,
+      "19": 4
+    },
+    "total_visits": 565
+  }
+}

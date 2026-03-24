@@ -1,0 +1,71 @@
+{
+  "user_id": "151",
+  "total_gps_points": 1322,
+  "active_days": 1,
+  "date_range": [
+    "2009-10-11 14:04:30",
+    "2009-10-11 18:52:42"
+  ],
+  "total_stay_points": 4,
+  "unique_locations": 4,
+  "top_pois": {
+    "❓ Sconosciuto": 2,
+    "📍 Subway": 1,
+    "🏬 Centro Commerciale": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.95520677777778,
+      "lon": 116.31684985714287,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "📍 Subway",
+      "name": "北京地铁4号线"
+    },
+    {
+      "lat": 39.908122000000006,
+      "lon": 116.378072,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90617135294117,
+      "lon": 116.36858652941177,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "🏬 Centro Commerciale",
+      "name": "西单更新场"
+    },
+    {
+      "lat": 39.906925623134335,
+      "lon": 116.3912701641791,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 4
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 4
+    },
+    "hour_distribution": {
+      "17": 1,
+      "15": 1,
+      "16": 1,
+      "14": 1
+    },
+    "total_visits": 4
+  }
+}

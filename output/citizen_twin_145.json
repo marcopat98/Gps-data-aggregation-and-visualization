@@ -1,0 +1,135 @@
+{
+  "user_id": "145",
+  "total_gps_points": 9907,
+  "active_days": 6,
+  "date_range": [
+    "2008-04-29 06:06:04",
+    "2008-07-03 07:38:39"
+  ],
+  "total_stay_points": 20,
+  "unique_locations": 12,
+  "top_pois": {
+    "❓ Sconosciuto": 9,
+    "🅿️ Parcheggio": 5,
+    "🚉 Banchina": 2,
+    "⛪ Luogo di culto": 1,
+    "🚏 Fermata": 1,
+    "🎓 Università": 1,
+    "📍 Subway": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97120251282051,
+      "lon": 116.30542675,
+      "visits": 5,
+      "total_hours": 1360.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96955868461538,
+      "lon": 116.30897624423078,
+      "visits": 4,
+      "total_hours": 180.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.999096304147464,
+      "lon": 116.26789245622122,
+      "visits": 1,
+      "total_hours": 3.4,
+      "poi": "⛪ Luogo di culto",
+      "name": "香岩宗印之阁"
+    },
+    {
+      "lat": 39.99359433449477,
+      "lon": 116.27441750871078,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.988998,
+      "lon": 116.31657833333333,
+      "visits": 1,
+      "total_hours": 1.3,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.996620307262575,
+      "lon": 116.27520495530727,
+      "visits": 1,
+      "total_hours": 1.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99099407706093,
+      "lon": 116.31748496256469,
+      "visits": 2,
+      "total_hours": 0.9,
+      "poi": "🚉 Banchina",
+      "name": "蓝旗营"
+    },
+    {
+      "lat": 39.895589310606056,
+      "lon": 116.31814196212122,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "🚏 Fermata",
+      "name": "北京西站"
+    },
+    {
+      "lat": 39.98971118145162,
+      "lon": 116.27081799395161,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.968125719827576,
+      "lon": 116.31386083189656,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "🎓 Università",
+      "name": "中国人民大学"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 9,
+      "☀️ Pomeriggio (12-18)": 5,
+      "🌙 Notte (0-6)": 6
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 3,
+      "Wednesday": 3,
+      "Thursday": 3,
+      "Friday": 0,
+      "Saturday": 11,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "6": 1,
+      "8": 3,
+      "12": 2,
+      "16": 1,
+      "14": 1,
+      "11": 1,
+      "4": 3,
+      "10": 2,
+      "3": 1,
+      "9": 1,
+      "1": 1,
+      "5": 1,
+      "13": 1,
+      "7": 1
+    },
+    "total_visits": 20
+  }
+}

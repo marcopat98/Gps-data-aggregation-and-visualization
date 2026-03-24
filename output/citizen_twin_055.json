@@ -1,0 +1,143 @@
+{
+  "user_id": "055",
+  "total_gps_points": 37786,
+  "active_days": 23,
+  "date_range": [
+    "2007-07-31 10:51:13",
+    "2011-10-01 00:16:49"
+  ],
+  "total_stay_points": 42,
+  "unique_locations": 16,
+  "top_pois": {
+    "📍 Subway": 19,
+    "❓ Sconosciuto": 12,
+    "🍽️ Ristorante": 5,
+    "🅿️ Parcheggio": 1,
+    "📖 Libreria": 1,
+    "🏫 Scuola": 1,
+    "⛽ Distributore": 1,
+    "📍 Bicycle Parking": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97477845238095,
+      "lon": 116.33116207607858,
+      "visits": 19,
+      "total_hours": 36250.5,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.97423666666668,
+      "lon": 116.31985000000002,
+      "visits": 5,
+      "total_hours": 105.9,
+      "poi": "🍽️ Ristorante",
+      "name": "京彩串吧"
+    },
+    {
+      "lat": 39.97880829237121,
+      "lon": 116.30443935422728,
+      "visits": 4,
+      "total_hours": 90.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9654,
+      "lon": 116.299313333333,
+      "visits": 1,
+      "total_hours": 60.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.977875,
+      "lon": 116.3296333333335,
+      "visits": 1,
+      "total_hours": 3.1,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 40.055315431225736,
+      "lon": 116.60883729617305,
+      "visits": 1,
+      "total_hours": 2.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98320333333332,
+      "lon": 116.29989333333319,
+      "visits": 1,
+      "total_hours": 2.2,
+      "poi": "📖 Libreria",
+      "name": "中国书店"
+    },
+    {
+      "lat": 40.063077999999976,
+      "lon": 116.61728133333338,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.603569797895904,
+      "lon": 121.13161565614617,
+      "visits": 1,
+      "total_hours": 1.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97508422413793,
+      "lon": 116.3023504022988,
+      "visits": 1,
+      "total_hours": 1.1,
+      "poi": "🏫 Scuola",
+      "name": "北京市信息管理学校（中关村校区）"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 12,
+      "🌅 Mattina (6-12)": 11,
+      "🌆 Sera (18-24)": 5,
+      "☀️ Pomeriggio (12-18)": 13
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 5,
+      "Wednesday": 6,
+      "Thursday": 6,
+      "Friday": 11,
+      "Saturday": 4,
+      "Sunday": 6
+    },
+    "hour_distribution": {
+      "2": 2,
+      "8": 2,
+      "1": 4,
+      "5": 2,
+      "11": 1,
+      "9": 4,
+      "22": 2,
+      "14": 6,
+      "0": 1,
+      "15": 4,
+      "16": 1,
+      "10": 3,
+      "19": 1,
+      "3": 2,
+      "4": 1,
+      "13": 1,
+      "18": 1,
+      "12": 1,
+      "7": 1,
+      "20": 1
+    },
+    "total_visits": 41
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "user_id": "102",
+  "total_gps_points": 6678,
+  "active_days": 29,
+  "date_range": [
+    "2011-10-17 13:33:43",
+    "2011-12-31 15:18:07"
+  ],
+  "total_stay_points": 40,
+  "unique_locations": 14,
+  "top_pois": {
+    "❓ Sconosciuto": 31,
+    "📍 Subway": 2,
+    "🏬 Centro Commerciale": 2,
+    "📍 Subway Entrance": 1,
+    "🎓 Università": 1,
+    "🅿️ Parcheggio": 1,
+    "🍔 Fast Food": 1,
+    "🚏 Fermata": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.978672884615385,
+      "lon": 116.30402181818187,
+      "visits": 21,
+      "total_hours": 1257.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97532666666667,
+      "lon": 116.32466722222233,
+      "visits": 1,
+      "total_hours": 273.8,
+      "poi": "📍 Subway Entrance",
+      "name": "—"
+    },
+    {
+      "lat": 39.977929166666655,
+      "lon": 116.33194166666681,
+      "visits": 7,
+      "total_hours": 84.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99191123188406,
+      "lon": 116.32997268115945,
+      "visits": 1,
+      "total_hours": 40.9,
+      "poi": "🎓 Università",
+      "name": "清华大学五道口金融学院"
+    },
+    {
+      "lat": 39.91138,
+      "lon": 116.443881666667,
+      "visits": 1,
+      "total_hours": 39.3,
+      "poi": "📍 Subway",
+      "name": "北京地铁17号线中段"
+    },
+    {
+      "lat": 39.976664393939394,
+      "lon": 116.3090822943723,
+      "visits": 1,
+      "total_hours": 32.7,
+      "poi": "🏬 Centro Commerciale",
+      "name": "新中关购物中心"
+    },
+    {
+      "lat": 39.98000947916667,
+      "lon": 116.34374031250013,
+      "visits": 1,
+      "total_hours": 24.3,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.9806916666667,
+      "lon": 116.322335,
+      "visits": 1,
+      "total_hours": 18.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.964074729729724,
+      "lon": 116.32495729729733,
+      "visits": 1,
+      "total_hours": 11.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90678185897437,
+      "lon": 116.43232548076925,
+      "visits": 1,
+      "total_hours": 6.3,
+      "poi": "📍 Subway",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 14,
+      "☀️ Pomeriggio (12-18)": 7,
+      "🌅 Mattina (6-12)": 15,
+      "🌆 Sera (18-24)": 4
+    },
+    "day_of_week": {
+      "Monday": 6,
+      "Tuesday": 6,
+      "Wednesday": 5,
+      "Thursday": 7,
+      "Friday": 4,
+      "Saturday": 7,
+      "Sunday": 5
+    },
+    "hour_distribution": {
+      "0": 1,
+      "1": 3,
+      "12": 3,
+      "9": 3,
+      "6": 1,
+      "4": 3,
+      "10": 4,
+      "7": 4,
+      "2": 4,
+      "3": 2,
+      "8": 1,
+      "16": 1,
+      "22": 1,
+      "17": 1,
+      "19": 1,
+      "20": 2,
+      "11": 2,
+      "14": 1,
+      "13": 1,
+      "5": 1
+    },
+    "total_visits": 40
+  }
+}

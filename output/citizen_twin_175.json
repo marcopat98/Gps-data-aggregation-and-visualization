@@ -1,0 +1,120 @@
+{
+  "user_id": "175",
+  "total_gps_points": 308,
+  "active_days": 4,
+  "date_range": [
+    "2007-10-19 05:23:15",
+    "2007-10-22 01:56:45"
+  ],
+  "total_stay_points": 10,
+  "unique_locations": 9,
+  "top_pois": {
+    "❓ Sconosciuto": 5,
+    "📍 Razed": 2,
+    "🌳 Parco": 1,
+    "🏛️ Museo": 1,
+    "📍 Subway Entrance": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.1067666666667,
+      "lon": 117.169416666667,
+      "visits": 1,
+      "total_hours": 28.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96599444444446,
+      "lon": 116.33946111111092,
+      "visits": 2,
+      "total_hours": 17.3,
+      "poi": "📍 Razed",
+      "name": "京包线"
+    },
+    {
+      "lat": 39.965149999999966,
+      "lon": 116.31245555555533,
+      "visits": 1,
+      "total_hours": 8.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.11845277777778,
+      "lon": 117.24486388888899,
+      "visits": 1,
+      "total_hours": 2.6,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.99186666666667,
+      "lon": 116.19736333333358,
+      "visits": 1,
+      "total_hours": 1.8,
+      "poi": "🏛️ Museo",
+      "name": "香山革命纪念馆"
+    },
+    {
+      "lat": 39.9768166666667,
+      "lon": 116.33092500000001,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90343333333335,
+      "lon": 116.4200166666665,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "📍 Subway Entrance",
+      "name": "D"
+    },
+    {
+      "lat": 39.98985,
+      "lon": 116.17263076923076,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.111850000000004,
+      "lon": 117.16820000000024,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 2,
+      "🌆 Sera (18-24)": 1,
+      "🌅 Mattina (6-12)": 6,
+      "☀️ Pomeriggio (12-18)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 5,
+      "Saturday": 2,
+      "Sunday": 3
+    },
+    "hour_distribution": {
+      "2": 2,
+      "22": 1,
+      "11": 2,
+      "13": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "7": 1
+    },
+    "total_visits": 10
+  }
+}

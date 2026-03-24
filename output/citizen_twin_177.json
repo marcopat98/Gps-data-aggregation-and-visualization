@@ -1,0 +1,42 @@
+{
+  "user_id": "177",
+  "total_gps_points": 2955,
+  "active_days": 1,
+  "date_range": [
+    "2009-09-19 17:11:22",
+    "2009-09-19 20:52:26"
+  ],
+  "total_stay_points": 1,
+  "unique_locations": 1,
+  "top_pois": {
+    "☕ Caffè": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.93800269090909,
+      "lon": 116.38958859393941,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "☕ Caffè",
+      "name": "Café bene"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 1,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "18": 1
+    },
+    "total_visits": 1
+  }
+}

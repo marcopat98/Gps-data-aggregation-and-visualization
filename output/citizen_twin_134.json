@@ -1,0 +1,149 @@
+{
+  "user_id": "134",
+  "total_gps_points": 4158,
+  "active_days": 59,
+  "date_range": [
+    "2007-04-24 04:21:57",
+    "2008-02-05 09:25:26"
+  ],
+  "total_stay_points": 106,
+  "unique_locations": 36,
+  "top_pois": {
+    "❓ Sconosciuto": 56,
+    "🚉 Banchina": 32,
+    "🏢 Azienda": 3,
+    "🅿️ Parcheggio": 2,
+    "🚏 Fermata": 2,
+    "🍽️ Ristorante": 1,
+    "🚉 Stazione": 1,
+    "🏨 Hotel": 1,
+    "🏪 Minimarket": 1,
+    "📍 Construction": 1
+  },
+  "top_locations": [
+    {
+      "lat": 22.3392,
+      "lon": 114.242866666667,
+      "visits": 1,
+      "total_hours": 3182.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9754378968254,
+      "lon": 116.32988525132279,
+      "visits": 30,
+      "total_hours": 1718.9,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 39.982618593452386,
+      "lon": 116.29608899107143,
+      "visits": 22,
+      "total_hours": 1173.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.974088020833335,
+      "lon": 116.31987129629638,
+      "visits": 14,
+      "total_hours": 469.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.8684932,
+      "lon": 116.5900916,
+      "visits": 1,
+      "total_hours": 66.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9982866,
+      "lon": 116.3517216,
+      "visits": 1,
+      "total_hours": 48.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.98805,
+      "lon": 116.39527888888895,
+      "visits": 4,
+      "total_hours": 39.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.95562083333334,
+      "lon": 116.30417916666683,
+      "visits": 1,
+      "total_hours": 35.6,
+      "poi": "🚏 Fermata",
+      "name": "魏公村路西口"
+    },
+    {
+      "lat": 39.9755333333333,
+      "lon": 116.294483333333,
+      "visits": 1,
+      "total_hours": 33.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96506968333333,
+      "lon": 116.30113325,
+      "visits": 1,
+      "total_hours": 22.3,
+      "poi": "🚏 Fermata",
+      "name": "万泉庄"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 32,
+      "🌙 Notte (0-6)": 26,
+      "☀️ Pomeriggio (12-18)": 29,
+      "🌆 Sera (18-24)": 19
+    },
+    "day_of_week": {
+      "Monday": 15,
+      "Tuesday": 10,
+      "Wednesday": 18,
+      "Thursday": 18,
+      "Friday": 15,
+      "Saturday": 23,
+      "Sunday": 7
+    },
+    "hour_distribution": {
+      "8": 1,
+      "1": 7,
+      "6": 5,
+      "3": 2,
+      "10": 8,
+      "13": 1,
+      "14": 5,
+      "2": 4,
+      "11": 12,
+      "0": 4,
+      "5": 7,
+      "9": 4,
+      "12": 9,
+      "19": 3,
+      "15": 12,
+      "23": 9,
+      "20": 3,
+      "22": 2,
+      "16": 1,
+      "7": 2,
+      "21": 1,
+      "4": 2,
+      "17": 1,
+      "18": 1
+    },
+    "total_visits": 106
+  }
+}

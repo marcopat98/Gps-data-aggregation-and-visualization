@@ -1,0 +1,113 @@
+{
+  "user_id": "156",
+  "total_gps_points": 16277,
+  "active_days": 2,
+  "date_range": [
+    "2009-07-09 00:38:04",
+    "2009-07-11 12:16:07"
+  ],
+  "total_stay_points": 12,
+  "unique_locations": 8,
+  "top_pois": {
+    "❓ Sconosciuto": 7,
+    "🌳 Parco": 1,
+    "💊 Farmacia": 1,
+    "🎡 Attrazione": 1,
+    "🚉 Stazione": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.99531436363636,
+      "lon": 116.39391145454543,
+      "visits": 1,
+      "total_hours": 35.9,
+      "poi": "🌳 Parco",
+      "name": "国学公园"
+    },
+    {
+      "lat": 39.86653659859027,
+      "lon": 116.49053328783523,
+      "visits": 4,
+      "total_hours": 5.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.223298808823536,
+      "lon": 116.22530135294119,
+      "visits": 1,
+      "total_hours": 2.8,
+      "poi": "💊 Farmacia",
+      "name": "—"
+    },
+    {
+      "lat": 39.86711331884058,
+      "lon": 116.48813070370372,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.86568541855547,
+      "lon": 116.48477709167332,
+      "visits": 2,
+      "total_hours": 0.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.8651932295082,
+      "lon": 116.49216372131148,
+      "visits": 1,
+      "total_hours": 0.6,
+      "poi": "🎡 Attrazione",
+      "name": "出口"
+    },
+    {
+      "lat": 40.36035945701357,
+      "lon": 116.01478271945702,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "🚉 Stazione",
+      "name": "八达岭索道上站"
+    },
+    {
+      "lat": 39.94698096,
+      "lon": 116.36763729999998,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🚉 Banchina",
+      "name": "积水潭桥东"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 1,
+      "🌙 Notte (0-6)": 6,
+      "🌅 Mattina (6-12)": 5
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 4,
+      "Friday": 0,
+      "Saturday": 8,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "13": 1,
+      "2": 2,
+      "3": 2,
+      "8": 1,
+      "7": 1,
+      "6": 2,
+      "5": 1,
+      "4": 1,
+      "11": 1
+    },
+    "total_visits": 12
+  }
+}

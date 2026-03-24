@@ -1,0 +1,144 @@
+{
+  "user_id": "026",
+  "total_gps_points": 148411,
+  "active_days": 37,
+  "date_range": [
+    "2009-01-13 11:39:28",
+    "2009-04-18 07:00:58"
+  ],
+  "total_stay_points": 121,
+  "unique_locations": 53,
+  "top_pois": {
+    "❓ Sconosciuto": 96,
+    "🚉 Banchina": 6,
+    "📍 Subway": 5,
+    "🍔 Fast Food": 3,
+    "🚏 Fermata": 2,
+    "🌳 Parco": 1,
+    "🌺 Giardino": 1,
+    "🏫 Scuola": 1,
+    "🎓 Università": 1,
+    "🅿️ Parcheggio": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.025372208874465,
+      "lon": 116.30881568874344,
+      "visits": 34,
+      "total_hours": 1088.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 37.78789376581111,
+      "lon": 112.59636488138786,
+      "visits": 12,
+      "total_hours": 682.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.01787425,
+      "lon": 116.31122350000001,
+      "visits": 1,
+      "total_hours": 255.2,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.94684735978836,
+      "lon": 116.42013102645502,
+      "visits": 1,
+      "total_hours": 54.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99120650000001,
+      "lon": 116.31774594545456,
+      "visits": 5,
+      "total_hours": 27.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9683415,
+      "lon": 116.3430057793427,
+      "visits": 3,
+      "total_hours": 10.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.970429455574426,
+      "lon": 116.31335433927562,
+      "visits": 2,
+      "total_hours": 5.7,
+      "poi": "📍 Subway",
+      "name": "北京地铁4号线"
+    },
+    {
+      "lat": 37.83246212499999,
+      "lon": 112.559193609375,
+      "visits": 1,
+      "total_hours": 5.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.973783503793626,
+      "lon": 116.33377028983307,
+      "visits": 3,
+      "total_hours": 2.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 37.842293091417915,
+      "lon": 112.5579912994403,
+      "visits": 1,
+      "total_hours": 2.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 29,
+      "🌅 Mattina (6-12)": 64,
+      "🌙 Notte (0-6)": 24,
+      "🌆 Sera (18-24)": 3
+    },
+    "day_of_week": {
+      "Monday": 13,
+      "Tuesday": 10,
+      "Wednesday": 25,
+      "Thursday": 6,
+      "Friday": 13,
+      "Saturday": 24,
+      "Sunday": 29
+    },
+    "hour_distribution": {
+      "12": 16,
+      "9": 13,
+      "11": 15,
+      "3": 5,
+      "6": 7,
+      "10": 14,
+      "14": 7,
+      "19": 1,
+      "13": 4,
+      "8": 6,
+      "15": 1,
+      "7": 9,
+      "0": 1,
+      "4": 8,
+      "5": 7,
+      "23": 2,
+      "1": 1,
+      "16": 1,
+      "2": 2
+    },
+    "total_visits": 120
+  }
+}

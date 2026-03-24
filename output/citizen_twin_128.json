@@ -1,0 +1,149 @@
+{
+  "user_id": "128",
+  "total_gps_points": 1208500,
+  "active_days": 909,
+  "date_range": [
+    "2007-04-14 00:56:28",
+    "2011-03-10 08:00:22"
+  ],
+  "total_stay_points": 2479,
+  "unique_locations": 733,
+  "top_pois": {
+    "❓ Sconosciuto": 1929,
+    "🚉 Banchina": 108,
+    "📍 Subway": 85,
+    "🅿️ Parcheggio": 76,
+    "🌳 Parco": 41,
+    "🚉 Stazione": 23,
+    "🏨 Hotel": 17,
+    "🚏 Fermata": 17,
+    "📍 Rail": 12,
+    "🏪 Minimarket": 10
+  },
+  "top_locations": [
+    {
+      "lat": 39.97559583828671,
+      "lon": 116.33104612142859,
+      "visits": 600,
+      "total_hours": 13483.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.07639206181818,
+      "lon": 116.32549762,
+      "visits": 705,
+      "total_hours": 10892.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.06968826666667,
+      "lon": 116.32960538695652,
+      "visits": 61,
+      "total_hours": 793.2,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.92718413858695,
+      "lon": 116.47143950401517,
+      "visits": 22,
+      "total_hours": 731.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 26.32106309670671,
+      "lon": 116.3405828184874,
+      "visits": 20,
+      "total_hours": 692.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 25.8031626,
+      "lon": 114.88182728,
+      "visits": 5,
+      "total_hours": 521.4,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.94156336851853,
+      "lon": 116.4281291425926,
+      "visits": 2,
+      "total_hours": 308.4,
+      "poi": "🚉 Banchina",
+      "name": "东直门"
+    },
+    {
+      "lat": 40.07454446571429,
+      "lon": 116.31311144081633,
+      "visits": 9,
+      "total_hours": 280.0,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.982731312244894,
+      "lon": 116.48435590000001,
+      "visits": 3,
+      "total_hours": 200.9,
+      "poi": "🏪 Minimarket",
+      "name": "7-Eleven"
+    },
+    {
+      "lat": 47.629934046831956,
+      "lon": -122.13704826375597,
+      "visits": 4,
+      "total_hours": 156.2,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 955,
+      "☀️ Pomeriggio (12-18)": 723,
+      "🌅 Mattina (6-12)": 711,
+      "🌆 Sera (18-24)": 75
+    },
+    "day_of_week": {
+      "Monday": 332,
+      "Tuesday": 353,
+      "Wednesday": 312,
+      "Thursday": 334,
+      "Friday": 377,
+      "Saturday": 369,
+      "Sunday": 387
+    },
+    "hour_distribution": {
+      "3": 99,
+      "12": 204,
+      "13": 285,
+      "2": 245,
+      "1": 358,
+      "6": 91,
+      "7": 87,
+      "14": 196,
+      "18": 2,
+      "8": 103,
+      "10": 162,
+      "23": 26,
+      "11": 149,
+      "9": 119,
+      "5": 93,
+      "0": 77,
+      "4": 83,
+      "22": 31,
+      "15": 30,
+      "16": 7,
+      "20": 6,
+      "21": 7,
+      "19": 3,
+      "17": 1
+    },
+    "total_visits": 2464
+  }
+}

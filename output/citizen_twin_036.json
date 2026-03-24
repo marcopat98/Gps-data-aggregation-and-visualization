@@ -1,0 +1,148 @@
+{
+  "user_id": "036",
+  "total_gps_points": 251973,
+  "active_days": 69,
+  "date_range": [
+    "2009-02-01 02:45:58",
+    "2009-07-10 03:48:15"
+  ],
+  "total_stay_points": 288,
+  "unique_locations": 62,
+  "top_pois": {
+    "❓ Sconosciuto": 196,
+    "📍 Concert Hall": 66,
+    "🚉 Stazione": 6,
+    "🏫 Scuola": 3,
+    "🅿️ Parcheggio": 2,
+    "🚉 Banchina": 2,
+    "🌳 Parco": 2,
+    "📍 Pitch": 1,
+    "📍 Rail": 1,
+    "🌺 Giardino": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97873904546375,
+      "lon": 116.33906566339564,
+      "visits": 126,
+      "total_hours": 2181.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.980766618055554,
+      "lon": 116.34588056666666,
+      "visits": 66,
+      "total_hours": 1018.2,
+      "poi": "📍 Concert Hall",
+      "name": "晨兴音乐厅"
+    },
+    {
+      "lat": 39.8270894745332,
+      "lon": 116.06517892837137,
+      "visits": 4,
+      "total_hours": 109.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.54245956848138,
+      "lon": 116.79683292395437,
+      "visits": 3,
+      "total_hours": 58.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 22.590561815238562,
+      "lon": 113.87109441626097,
+      "visits": 2,
+      "total_hours": 45.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.5275082,
+      "lon": 116.77842040000002,
+      "visits": 1,
+      "total_hours": 23.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.982680421568624,
+      "lon": 116.30874263636362,
+      "visits": 3,
+      "total_hours": 22.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.60288908333333,
+      "lon": 116.74857429166667,
+      "visits": 1,
+      "total_hours": 21.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.94556739072997,
+      "lon": 116.3505098641242,
+      "visits": 2,
+      "total_hours": 20.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.988875,
+      "lon": 116.335684,
+      "visits": 1,
+      "total_hours": 20.6,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 97,
+      "🌅 Mattina (6-12)": 113,
+      "☀️ Pomeriggio (12-18)": 57,
+      "🌆 Sera (18-24)": 20
+    },
+    "day_of_week": {
+      "Monday": 40,
+      "Tuesday": 50,
+      "Wednesday": 28,
+      "Thursday": 40,
+      "Friday": 42,
+      "Saturday": 41,
+      "Sunday": 46
+    },
+    "hour_distribution": {
+      "1": 6,
+      "6": 25,
+      "4": 29,
+      "5": 30,
+      "9": 15,
+      "0": 13,
+      "7": 14,
+      "10": 31,
+      "16": 9,
+      "17": 8,
+      "3": 12,
+      "12": 17,
+      "13": 9,
+      "14": 6,
+      "15": 8,
+      "23": 4,
+      "19": 4,
+      "18": 7,
+      "20": 4,
+      "21": 1,
+      "11": 22,
+      "8": 6,
+      "2": 7
+    },
+    "total_visits": 287
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "user_id": "017",
+  "total_gps_points": 1026179,
+  "active_days": 198,
+  "date_range": [
+    "2008-10-30 09:27:48",
+    "2009-07-04 12:08:32"
+  ],
+  "total_stay_points": 1088,
+  "unique_locations": 194,
+  "top_pois": {
+    "❓ Sconosciuto": 898,
+    "📍 Research Institute": 52,
+    "📍 Subway": 20,
+    "🅿️ Parcheggio": 19,
+    "🚉 Banchina": 14,
+    "📍 Bicycle Parking": 12,
+    "🏫 Scuola": 12,
+    "🌳 Parco": 12,
+    "🏛️ Ufficio Governativo": 7,
+    "🚏 Fermata": 5
+  },
+  "top_locations": [
+    {
+      "lat": 40.01678738604651,
+      "lon": 116.34123280476189,
+      "visits": 329,
+      "total_hours": 3218.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.984823110526314,
+      "lon": 116.319829695,
+      "visits": 51,
+      "total_hours": 911.4,
+      "poi": "📍 Research Institute",
+      "name": "中国科学院电子科学研究所"
+    },
+    {
+      "lat": 39.967198249999996,
+      "lon": 116.40956454761906,
+      "visits": 267,
+      "total_hours": 425.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.89988173750001,
+      "lon": 117.3339449665,
+      "visits": 14,
+      "total_hours": 134.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.86235087826086,
+      "lon": 116.3721117521739,
+      "visits": 1,
+      "total_hours": 108.4,
+      "poi": "🚉 Banchina",
+      "name": "北京南站18站台19站台"
+    },
+    {
+      "lat": 39.92305783142858,
+      "lon": 116.34798835135135,
+      "visits": 47,
+      "total_hours": 38.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9742590142857,
+      "lon": 116.33203753703702,
+      "visits": 9,
+      "total_hours": 24.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.062416745652165,
+      "lon": 116.40300486052631,
+      "visits": 21,
+      "total_hours": 21.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9787783,
+      "lon": 116.3158583,
+      "visits": 1,
+      "total_hours": 20.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98545690490131,
+      "lon": 116.29860293515807,
+      "visits": 12,
+      "total_hours": 16.1,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 469,
+      "☀️ Pomeriggio (12-18)": 153,
+      "🌙 Notte (0-6)": 437,
+      "🌆 Sera (18-24)": 26
+    },
+    "day_of_week": {
+      "Monday": 179,
+      "Tuesday": 154,
+      "Wednesday": 130,
+      "Thursday": 169,
+      "Friday": 185,
+      "Saturday": 135,
+      "Sunday": 133
+    },
+    "hour_distribution": {
+      "10": 85,
+      "11": 59,
+      "12": 54,
+      "9": 76,
+      "6": 82,
+      "8": 83,
+      "4": 80,
+      "13": 38,
+      "0": 99,
+      "5": 71,
+      "14": 31,
+      "15": 16,
+      "16": 7,
+      "17": 7,
+      "18": 6,
+      "19": 3,
+      "20": 2,
+      "21": 4,
+      "7": 84,
+      "3": 67,
+      "2": 75,
+      "1": 45,
+      "23": 10,
+      "22": 1
+    },
+    "total_visits": 1085
+  }
+}

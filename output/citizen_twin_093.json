@@ -1,0 +1,136 @@
+{
+  "user_id": "093",
+  "total_gps_points": 8898,
+  "active_days": 15,
+  "date_range": [
+    "2008-07-14 17:53:10",
+    "2008-08-29 02:57:08"
+  ],
+  "total_stay_points": 24,
+  "unique_locations": 11,
+  "top_pois": {
+    "🚉 Banchina": 10,
+    "❓ Sconosciuto": 8,
+    "🌳 Parco": 3,
+    "🍽️ Ristorante": 1,
+    "📍 Fountain": 1,
+    "📍 Research Institute": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97549480000001,
+      "lon": 116.33033340980393,
+      "visits": 9,
+      "total_hours": 366.7,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 40.0445299,
+      "lon": 116.3086183,
+      "visits": 1,
+      "total_hours": 267.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97572462758622,
+      "lon": 116.33665874137931,
+      "visits": 1,
+      "total_hours": 175.1,
+      "poi": "🍽️ Ristorante",
+      "name": "阿彩妹云南鲜烫牛肉米线"
+    },
+    {
+      "lat": 39.97927383333334,
+      "lon": 116.32859882500003,
+      "visits": 3,
+      "total_hours": 118.9,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.977812691866035,
+      "lon": 116.33159991709726,
+      "visits": 4,
+      "total_hours": 49.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90698245,
+      "lon": 116.39210537500001,
+      "visits": 1,
+      "total_hours": 39.8,
+      "poi": "📍 Fountain",
+      "name": "—"
+    },
+    {
+      "lat": 39.95658230235294,
+      "lon": 116.36126657294119,
+      "visits": 1,
+      "total_hours": 31.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9754503195122,
+      "lon": 116.32605206341462,
+      "visits": 1,
+      "total_hours": 24.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98112161428571,
+      "lon": 116.32800424285713,
+      "visits": 1,
+      "total_hours": 7.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975031362500005,
+      "lon": 116.33395529374998,
+      "visits": 1,
+      "total_hours": 2.5,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 6,
+      "🌅 Mattina (6-12)": 6,
+      "🌆 Sera (18-24)": 4,
+      "🌙 Notte (0-6)": 8
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 3,
+      "Wednesday": 2,
+      "Thursday": 2,
+      "Friday": 7,
+      "Saturday": 3,
+      "Sunday": 4
+    },
+    "hour_distribution": {
+      "17": 2,
+      "7": 1,
+      "20": 2,
+      "8": 1,
+      "19": 1,
+      "10": 3,
+      "13": 2,
+      "5": 1,
+      "11": 1,
+      "0": 3,
+      "1": 3,
+      "14": 1,
+      "2": 1,
+      "16": 1,
+      "22": 1
+    },
+    "total_visits": 24
+  }
+}

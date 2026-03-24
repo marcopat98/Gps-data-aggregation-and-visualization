@@ -1,0 +1,148 @@
+{
+  "user_id": "126",
+  "total_gps_points": 421569,
+  "active_days": 181,
+  "date_range": [
+    "2008-04-02 17:42:47",
+    "2009-02-22 13:40:21"
+  ],
+  "total_stay_points": 530,
+  "unique_locations": 150,
+  "top_pois": {
+    "❓ Sconosciuto": 294,
+    "📍 Subway": 143,
+    "🅿️ Parcheggio": 15,
+    "☕ Caffè": 10,
+    "🚉 Banchina": 9,
+    "🍔 Fast Food": 6,
+    "🌳 Parco": 6,
+    "🚏 Fermata": 4,
+    "👶 Asilo": 3,
+    "📍 Parking Entrance": 3
+  },
+  "top_locations": [
+    {
+      "lat": 39.97545582352941,
+      "lon": 116.3306192,
+      "visits": 121,
+      "total_hours": 3447.0,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.97080953373883,
+      "lon": 116.42198618571427,
+      "visits": 82,
+      "total_hours": 1964.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00608596835443,
+      "lon": 116.32078295153138,
+      "visits": 62,
+      "total_hours": 710.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96190131684335,
+      "lon": 116.39968351171163,
+      "visits": 6,
+      "total_hours": 251.4,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 40.01071004824562,
+      "lon": 116.32194731400966,
+      "visits": 18,
+      "total_hours": 192.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98744160204082,
+      "lon": 116.41794882950819,
+      "visits": 7,
+      "total_hours": 135.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.8212336255887,
+      "lon": 119.47787492,
+      "visits": 7,
+      "total_hours": 57.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.006567877005345,
+      "lon": 116.31787366337633,
+      "visits": 10,
+      "total_hours": 53.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9742733,
+      "lon": 116.2991216,
+      "visits": 1,
+      "total_hours": 47.9,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.96080778571429,
+      "lon": 116.41824446190478,
+      "visits": 2,
+      "total_hours": 47.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 18,
+      "☀️ Pomeriggio (12-18)": 142,
+      "🌙 Notte (0-6)": 162,
+      "🌅 Mattina (6-12)": 204
+    },
+    "day_of_week": {
+      "Monday": 77,
+      "Tuesday": 54,
+      "Wednesday": 63,
+      "Thursday": 54,
+      "Friday": 72,
+      "Saturday": 101,
+      "Sunday": 105
+    },
+    "hour_distribution": {
+      "21": 3,
+      "14": 35,
+      "16": 15,
+      "15": 27,
+      "13": 31,
+      "5": 24,
+      "7": 22,
+      "9": 38,
+      "4": 44,
+      "12": 24,
+      "6": 34,
+      "3": 36,
+      "18": 8,
+      "8": 35,
+      "11": 32,
+      "2": 35,
+      "1": 18,
+      "10": 43,
+      "17": 10,
+      "0": 5,
+      "23": 4,
+      "20": 2,
+      "19": 1
+    },
+    "total_visits": 526
+  }
+}

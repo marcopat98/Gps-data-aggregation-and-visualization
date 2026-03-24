@@ -1,0 +1,81 @@
+{
+  "user_id": "120",
+  "total_gps_points": 10790,
+  "active_days": 2,
+  "date_range": [
+    "2009-09-19 07:11:37",
+    "2009-09-20 10:20:59"
+  ],
+  "total_stay_points": 8,
+  "unique_locations": 5,
+  "top_pois": {
+    "❓ Sconosciuto": 7
+  },
+  "top_locations": [
+    {
+      "lat": 42.40581921333334,
+      "lon": 117.24956314333333,
+      "visits": 3,
+      "total_hours": 12.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 42.5513799,
+      "lon": 117.055175,
+      "visits": 1,
+      "total_hours": 1.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 42.40594946546763,
+      "lon": 117.25478615323742,
+      "visits": 1,
+      "total_hours": 0.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 42.550277583606565,
+      "lon": 117.16199765081969,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 42.40615504343435,
+      "lon": 117.25694309898991,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 3,
+      "🌆 Sera (18-24)": 3,
+      "🌅 Mattina (6-12)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 6,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "15": 2,
+      "17": 1,
+      "21": 1,
+      "19": 1,
+      "8": 1,
+      "20": 1
+    },
+    "total_visits": 7
+  }
+}

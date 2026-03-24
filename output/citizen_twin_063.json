@@ -1,0 +1,142 @@
+{
+  "user_id": "063",
+  "total_gps_points": 12490,
+  "active_days": 12,
+  "date_range": [
+    "2010-11-26 19:20:56",
+    "2011-02-08 18:05:00"
+  ],
+  "total_stay_points": 36,
+  "unique_locations": 20,
+  "top_pois": {
+    "❓ Sconosciuto": 10,
+    "📍 Bicycle Parking": 6,
+    "🏪 Minimarket": 4,
+    "📚 Libreria": 3,
+    "📍 Stationery": 2,
+    "🚉 Banchina": 2,
+    "📮 Posta": 2,
+    "🏫 Scuola": 2,
+    "🚏 Fermata": 2,
+    "🚉 Stazione": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.9774736923077,
+      "lon": 116.33140407692309,
+      "visits": 3,
+      "total_hours": 1284.7,
+      "poi": "🏪 Minimarket",
+      "name": "7-Eleven"
+    },
+    {
+      "lat": 39.840103898367346,
+      "lon": 116.31052815632651,
+      "visits": 2,
+      "total_hours": 195.7,
+      "poi": "📍 Stationery",
+      "name": "—"
+    },
+    {
+      "lat": 36.702193906976746,
+      "lon": 116.05262548837212,
+      "visits": 1,
+      "total_hours": 101.5,
+      "poi": "🚉 Banchina",
+      "name": "杨槐"
+    },
+    {
+      "lat": 31.84113375929217,
+      "lon": 117.24827727076789,
+      "visits": 6,
+      "total_hours": 44.5,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 36.576159532567054,
+      "lon": 116.23593884415587,
+      "visits": 3,
+      "total_hours": 41.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 36.6672074047619,
+      "lon": 116.98601004761906,
+      "visits": 1,
+      "total_hours": 31.4,
+      "poi": "🏪 Minimarket",
+      "name": "平价超市"
+    },
+    {
+      "lat": 36.59277481213643,
+      "lon": 116.25210773347436,
+      "visits": 2,
+      "total_hours": 24.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.939555827586204,
+      "lon": 116.34752200000001,
+      "visits": 1,
+      "total_hours": 11.5,
+      "poi": "🚉 Stazione",
+      "name": "西直门"
+    },
+    {
+      "lat": 31.841050956058588,
+      "lon": 117.25220683333333,
+      "visits": 3,
+      "total_hours": 8.7,
+      "poi": "📚 Libreria",
+      "name": "西区图书馆"
+    },
+    {
+      "lat": 32.926034,
+      "lon": 117.378946,
+      "visits": 1,
+      "total_hours": 8.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 12,
+      "🌅 Mattina (6-12)": 8,
+      "☀️ Pomeriggio (12-18)": 15,
+      "🌙 Notte (0-6)": 1
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 13,
+      "Wednesday": 7,
+      "Thursday": 3,
+      "Friday": 4,
+      "Saturday": 0,
+      "Sunday": 5
+    },
+    "hour_distribution": {
+      "19": 1,
+      "7": 2,
+      "12": 1,
+      "15": 3,
+      "18": 4,
+      "9": 2,
+      "8": 1,
+      "17": 6,
+      "20": 4,
+      "21": 1,
+      "22": 2,
+      "11": 2,
+      "2": 1,
+      "16": 2,
+      "13": 2,
+      "10": 1,
+      "14": 1
+    },
+    "total_visits": 36
+  }
+}

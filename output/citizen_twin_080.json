@@ -1,0 +1,123 @@
+{
+  "user_id": "080",
+  "total_gps_points": 711,
+  "active_days": 5,
+  "date_range": [
+    "2007-06-27 09:49:22",
+    "2007-07-06 14:10:27"
+  ],
+  "total_stay_points": 10,
+  "unique_locations": 10,
+  "top_pois": {
+    "❓ Sconosciuto": 8,
+    "⛽ Distributore": 1,
+    "🅿️ Parcheggio": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.9589,
+      "lon": 116.351625,
+      "visits": 1,
+      "total_hours": 121.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.961549999999995,
+      "lon": 116.35271249999975,
+      "visits": 1,
+      "total_hours": 37.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.967137179487175,
+      "lon": 116.34459871794867,
+      "visits": 1,
+      "total_hours": 11.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.92746666666666,
+      "lon": 116.47016666666659,
+      "visits": 1,
+      "total_hours": 11.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9756142857143,
+      "lon": 116.331595238095,
+      "visits": 1,
+      "total_hours": 10.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97543333333335,
+      "lon": 116.32968333333349,
+      "visits": 1,
+      "total_hours": 9.3,
+      "poi": "⛽ Distributore",
+      "name": "—"
+    },
+    {
+      "lat": 39.97114444444445,
+      "lon": 116.48962777777788,
+      "visits": 1,
+      "total_hours": 8.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975997101449266,
+      "lon": 116.45838695652179,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975175925925925,
+      "lon": 116.33830555555556,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.94814333333331,
+      "lon": 116.4032766666666,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🅿️ Parcheggio",
+      "name": "安定门东场站"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 4,
+      "☀️ Pomeriggio (12-18)": 2,
+      "🌙 Notte (0-6)": 4
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 2,
+      "Thursday": 3,
+      "Friday": 5,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "11": 2,
+      "10": 2,
+      "12": 1,
+      "13": 1,
+      "1": 2,
+      "0": 2
+    },
+    "total_visits": 10
+  }
+}

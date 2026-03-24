@@ -1,0 +1,92 @@
+{
+  "user_id": "076",
+  "total_gps_points": 961,
+  "active_days": 7,
+  "date_range": [
+    "2007-04-16 12:58:05",
+    "2007-04-24 02:27:43"
+  ],
+  "total_stay_points": 12,
+  "unique_locations": 6,
+  "top_pois": {
+    "❓ Sconosciuto": 11,
+    "💊 Farmacia": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.89374722222224,
+      "lon": 116.64422222222218,
+      "visits": 5,
+      "total_hours": 98.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975509523809514,
+      "lon": 116.33159772727281,
+      "visits": 3,
+      "total_hours": 44.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9857416666667,
+      "lon": 116.3483666666665,
+      "visits": 1,
+      "total_hours": 10.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.894794444444436,
+      "lon": 116.52042777777767,
+      "visits": 1,
+      "total_hours": 10.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.88676851851851,
+      "lon": 116.63782222222221,
+      "visits": 1,
+      "total_hours": 2.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90391666666666,
+      "lon": 116.65655208333325,
+      "visits": 1,
+      "total_hours": 2.5,
+      "poi": "💊 Farmacia",
+      "name": "盛仁堂"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 6,
+      "🌙 Notte (0-6)": 4,
+      "🌆 Sera (18-24)": 1,
+      "🌅 Mattina (6-12)": 1
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 3,
+      "Wednesday": 3,
+      "Thursday": 1,
+      "Friday": 2,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "14": 2,
+      "16": 1,
+      "13": 3,
+      "1": 2,
+      "2": 2,
+      "23": 1,
+      "10": 1
+    },
+    "total_visits": 12
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "user_id": "008",
+  "total_gps_points": 77910,
+  "active_days": 31,
+  "date_range": [
+    "2008-10-24 11:48:34",
+    "2008-12-12 09:24:41"
+  ],
+  "total_stay_points": 99,
+  "unique_locations": 43,
+  "top_pois": {
+    "❓ Sconosciuto": 43,
+    "🎓 Università": 34,
+    "📍 Subway": 4,
+    "🏟️ Stadio": 2,
+    "🏦 Banca": 2,
+    "🌺 Giardino": 2,
+    "🚉 Banchina": 2,
+    "🅿️ Parcheggio": 1,
+    "🌳 Parco": 1,
+    "🏨 Hotel": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98153174140673,
+      "lon": 116.32910902941177,
+      "visits": 34,
+      "total_hours": 892.9,
+      "poi": "🎓 Università",
+      "name": "中国科学院大学中关村校区"
+    },
+    {
+      "lat": 40.00020309003832,
+      "lon": 116.41708885057471,
+      "visits": 7,
+      "total_hours": 56.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.95376142713543,
+      "lon": 116.35724529116405,
+      "visits": 4,
+      "total_hours": 39.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98506101738473,
+      "lon": 116.3314646904762,
+      "visits": 2,
+      "total_hours": 21.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.992818230769224,
+      "lon": 116.41301499999999,
+      "visits": 1,
+      "total_hours": 15.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.95773881081081,
+      "lon": 116.35569266666668,
+      "visits": 7,
+      "total_hours": 14.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.954391,
+      "lon": 116.36213219999999,
+      "visits": 1,
+      "total_hours": 12.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.957076388930076,
+      "lon": 116.35980064047442,
+      "visits": 2,
+      "total_hours": 12.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.982873000000005,
+      "lon": 116.33454866666666,
+      "visits": 1,
+      "total_hours": 11.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.984692,
+      "lon": 116.334534,
+      "visits": 1,
+      "total_hours": 11.3,
+      "poi": "🌳 Parco",
+      "name": "京张铁路遗址公园"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 25,
+      "🌅 Mattina (6-12)": 47,
+      "🌆 Sera (18-24)": 2,
+      "🌙 Notte (0-6)": 25
+    },
+    "day_of_week": {
+      "Monday": 9,
+      "Tuesday": 12,
+      "Wednesday": 24,
+      "Thursday": 12,
+      "Friday": 10,
+      "Saturday": 22,
+      "Sunday": 10
+    },
+    "hour_distribution": {
+      "14": 5,
+      "6": 11,
+      "23": 2,
+      "13": 6,
+      "4": 11,
+      "11": 11,
+      "5": 8,
+      "7": 8,
+      "8": 4,
+      "12": 12,
+      "15": 1,
+      "16": 1,
+      "10": 5,
+      "9": 8,
+      "2": 4,
+      "0": 1,
+      "3": 1
+    },
+    "total_visits": 99
+  }
+}

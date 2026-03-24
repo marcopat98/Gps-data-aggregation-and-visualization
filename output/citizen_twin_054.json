@@ -1,0 +1,83 @@
+{
+  "user_id": "054",
+  "total_gps_points": 4780,
+  "active_days": 3,
+  "date_range": [
+    "2009-06-20 12:22:32",
+    "2009-06-29 08:08:59"
+  ],
+  "total_stay_points": 5,
+  "unique_locations": 5,
+  "top_pois": {
+    "🍽️ Ristorante": 1,
+    "🏥 Ospedale": 1,
+    "🚉 Banchina": 1,
+    "🌺 Giardino": 1,
+    "🏫 Scuola": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.933455239938084,
+      "lon": 116.44845015170279,
+      "visits": 1,
+      "total_hours": 195.1,
+      "poi": "🍽️ Ristorante",
+      "name": "Hatsune Japanese restaurant"
+    },
+    {
+      "lat": 39.90538516666666,
+      "lon": 116.26855433333336,
+      "visits": 1,
+      "total_hours": 1.0,
+      "poi": "🏥 Ospedale",
+      "name": "中国人民解放军总医院"
+    },
+    {
+      "lat": 39.97761961344538,
+      "lon": 116.30984755462185,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "🚉 Banchina",
+      "name": "海淀黄庄北"
+    },
+    {
+      "lat": 39.98342427472527,
+      "lon": 116.3015658131868,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.93529283149171,
+      "lon": 116.45076134530387,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "🏫 Scuola",
+      "name": "北京市朝阳区实验小学三里屯分校"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 3,
+      "Sunday": 2
+    },
+    "hour_distribution": {
+      "14": 1,
+      "12": 1,
+      "17": 1,
+      "19": 1,
+      "13": 1
+    },
+    "total_visits": 5
+  }
+}

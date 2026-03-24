@@ -1,0 +1,53 @@
+{
+  "user_id": "149",
+  "total_gps_points": 8448,
+  "active_days": 1,
+  "date_range": [
+    "2009-09-12 07:33:57",
+    "2009-09-12 22:01:34"
+  ],
+  "total_stay_points": 2,
+  "unique_locations": 2,
+  "top_pois": {
+    "❓ Sconosciuto": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.9267783,
+      "lon": 116.4163266,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.94064799655172,
+      "lon": 116.34705516896553,
+      "visits": 1,
+      "total_hours": 1.3,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 1,
+      "🌅 Mattina (6-12)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 2,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "20": 1,
+      "7": 1
+    },
+    "total_visits": 2
+  }
+}

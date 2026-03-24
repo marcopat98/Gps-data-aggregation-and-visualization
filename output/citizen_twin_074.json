@@ -1,0 +1,136 @@
+{
+  "user_id": "074",
+  "total_gps_points": 175698,
+  "active_days": 64,
+  "date_range": [
+    "2011-09-26 01:32:06",
+    "2012-05-02 14:04:38"
+  ],
+  "total_stay_points": 96,
+  "unique_locations": 14,
+  "top_pois": {
+    "❓ Sconosciuto": 88,
+    "📍 Pitch": 3,
+    "🚉 Banchina": 2,
+    "🅿️ Parcheggio": 1,
+    "📍 Rail": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97771497716896,
+      "lon": 116.30380733333341,
+      "visits": 43,
+      "total_hours": 3494.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97770697577543,
+      "lon": 116.33126045793003,
+      "visits": 40,
+      "total_hours": 1233.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 25.056852694704048,
+      "lon": 116.40982749221183,
+      "visits": 1,
+      "total_hours": 218.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.996589308176105,
+      "lon": 116.27463278301884,
+      "visits": 1,
+      "total_hours": 80.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.974475478260864,
+      "lon": 116.30277086956521,
+      "visits": 1,
+      "total_hours": 48.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.63835913266255,
+      "lon": 115.62480420626046,
+      "visits": 1,
+      "total_hours": 45.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.88596871794873,
+      "lon": 116.33756000000008,
+      "visits": 1,
+      "total_hours": 33.0,
+      "poi": "📍 Rail",
+      "name": "京雄城际线"
+    },
+    {
+      "lat": 39.901517832800856,
+      "lon": 116.42622200745473,
+      "visits": 1,
+      "total_hours": 16.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.968414666666675,
+      "lon": 116.30352666666681,
+      "visits": 1,
+      "total_hours": 14.4,
+      "poi": "📍 Pitch",
+      "name": "—"
+    },
+    {
+      "lat": 39.9777416666667,
+      "lon": 116.33808,
+      "visits": 1,
+      "total_hours": 10.8,
+      "poi": "📍 Pitch",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 41,
+      "🌅 Mattina (6-12)": 10,
+      "🌆 Sera (18-24)": 2,
+      "☀️ Pomeriggio (12-18)": 42
+    },
+    "day_of_week": {
+      "Monday": 13,
+      "Tuesday": 10,
+      "Wednesday": 15,
+      "Thursday": 18,
+      "Friday": 9,
+      "Saturday": 14,
+      "Sunday": 16
+    },
+    "hour_distribution": {
+      "1": 19,
+      "0": 15,
+      "5": 2,
+      "2": 1,
+      "8": 2,
+      "9": 2,
+      "3": 2,
+      "4": 2,
+      "10": 2,
+      "11": 3,
+      "23": 2,
+      "15": 1,
+      "14": 24,
+      "13": 11,
+      "12": 6,
+      "6": 1
+    },
+    "total_visits": 95
+  }
+}

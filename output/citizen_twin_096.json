@@ -1,0 +1,146 @@
+{
+  "user_id": "096",
+  "total_gps_points": 231088,
+  "active_days": 80,
+  "date_range": [
+    "2008-07-10 10:09:29",
+    "2008-12-11 01:24:02"
+  ],
+  "total_stay_points": 198,
+  "unique_locations": 30,
+  "top_pois": {
+    "❓ Sconosciuto": 110,
+    "🚉 Banchina": 45,
+    "🚏 Fermata": 12,
+    "📍 Bicycle Parking": 11,
+    "🎓 Università": 9,
+    "🍽️ Ristorante": 3,
+    "🅿️ Parcheggio": 2,
+    "🚉 Stazione": 1,
+    "📍 Subway": 1,
+    "🌳 Parco": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.007917381981905,
+      "lon": 116.3194243549843,
+      "visits": 76,
+      "total_hours": 1939.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97547195689655,
+      "lon": 116.3301540882353,
+      "visits": 45,
+      "total_hours": 681.4,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 40.088294318181816,
+      "lon": 116.305433,
+      "visits": 11,
+      "total_hours": 520.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.999583461920025,
+      "lon": 116.32771376774993,
+      "visits": 10,
+      "total_hours": 92.3,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 39.993806060000004,
+      "lon": 116.32659463526926,
+      "visits": 10,
+      "total_hours": 89.3,
+      "poi": "🚏 Fermata",
+      "name": "Airport Shuttle"
+    },
+    {
+      "lat": 40.06955455555556,
+      "lon": 116.31322733333334,
+      "visits": 1,
+      "total_hours": 74.7,
+      "poi": "🚉 Stazione",
+      "name": "龙泽"
+    },
+    {
+      "lat": 40.01038582352942,
+      "lon": 116.319044,
+      "visits": 1,
+      "total_hours": 39.3,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 40.090506399999995,
+      "lon": 116.30365744,
+      "visits": 1,
+      "total_hours": 38.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0892245,
+      "lon": 116.29841383333333,
+      "visits": 1,
+      "total_hours": 35.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.981383019999996,
+      "lon": 116.32918452284264,
+      "visits": 9,
+      "total_hours": 15.0,
+      "poi": "🎓 Università",
+      "name": "中国科学院大学（中关村校区）"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 71,
+      "🌅 Mattina (6-12)": 53,
+      "🌙 Notte (0-6)": 67,
+      "🌆 Sera (18-24)": 5
+    },
+    "day_of_week": {
+      "Monday": 32,
+      "Tuesday": 17,
+      "Wednesday": 29,
+      "Thursday": 34,
+      "Friday": 35,
+      "Saturday": 25,
+      "Sunday": 24
+    },
+    "hour_distribution": {
+      "13": 19,
+      "14": 17,
+      "15": 16,
+      "12": 11,
+      "17": 3,
+      "10": 26,
+      "5": 10,
+      "16": 5,
+      "11": 12,
+      "22": 3,
+      "4": 13,
+      "21": 1,
+      "18": 1,
+      "6": 5,
+      "3": 7,
+      "7": 7,
+      "0": 3,
+      "1": 22,
+      "2": 12,
+      "9": 2,
+      "8": 1
+    },
+    "total_visits": 196
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "user_id": "086",
+  "total_gps_points": 561,
+  "active_days": 6,
+  "date_range": [
+    "2007-04-30 00:54:05",
+    "2007-05-07 03:10:19"
+  ],
+  "total_stay_points": 11,
+  "unique_locations": 11,
+  "top_pois": {
+    "❓ Sconosciuto": 6,
+    "🅿️ Parcheggio": 2,
+    "🎓 Università": 1,
+    "📍 Subway": 1,
+    "💻 Elettronica": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97952777777777,
+      "lon": 116.30952222222233,
+      "visits": 1,
+      "total_hours": 73.6,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.88225333333334,
+      "lon": 116.26792666666658,
+      "visits": 1,
+      "total_hours": 32.6,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.99123333333335,
+      "lon": 116.41817499999999,
+      "visits": 1,
+      "total_hours": 23.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.853475,
+      "lon": 116.2755916666665,
+      "visits": 1,
+      "total_hours": 18.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9568666666667,
+      "lon": 116.359316666667,
+      "visits": 1,
+      "total_hours": 10.1,
+      "poi": "🎓 Università",
+      "name": "北京师范大学"
+    },
+    {
+      "lat": 39.97537222222223,
+      "lon": 116.33114444444466,
+      "visits": 1,
+      "total_hours": 2.2,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.910147395833334,
+      "lon": 116.52315364583335,
+      "visits": 1,
+      "total_hours": 2.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.915625,
+      "lon": 116.51043333333351,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "💻 Elettronica",
+      "name": "大中电器"
+    },
+    {
+      "lat": 39.92053703703703,
+      "lon": 116.58270185185191,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97980530303029,
+      "lon": 116.19040681818181,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 6,
+      "🌅 Mattina (6-12)": 1,
+      "☀️ Pomeriggio (12-18)": 4
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 1,
+      "Friday": 2,
+      "Saturday": 1,
+      "Sunday": 4
+    },
+    "hour_distribution": {
+      "5": 1,
+      "2": 2,
+      "7": 1,
+      "16": 1,
+      "3": 1,
+      "12": 2,
+      "15": 1,
+      "1": 2
+    },
+    "total_visits": 11
+  }
+}

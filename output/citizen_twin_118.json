@@ -1,0 +1,107 @@
+{
+  "user_id": "118",
+  "total_gps_points": 1360,
+  "active_days": 4,
+  "date_range": [
+    "2007-05-12 17:19:56",
+    "2007-05-26 13:01:05"
+  ],
+  "total_stay_points": 11,
+  "unique_locations": 8,
+  "top_pois": {
+    "❓ Sconosciuto": 11
+  },
+  "top_locations": [
+    {
+      "lat": 47.49118333333333,
+      "lon": 121.79505476190472,
+      "visits": 1,
+      "total_hours": 151.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.61985833333333,
+      "lon": 122.34701666666649,
+      "visits": 1,
+      "total_hours": 139.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.63469801587301,
+      "lon": 122.13152708333325,
+      "visits": 3,
+      "total_hours": 23.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.6151833333333,
+      "lon": 122.205416666667,
+      "visits": 1,
+      "total_hours": 2.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 46.78376666666668,
+      "lon": 121.74103499999993,
+      "visits": 1,
+      "total_hours": 2.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.54494791666667,
+      "lon": 121.83602333333324,
+      "visits": 2,
+      "total_hours": 1.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 46.766854166666675,
+      "lon": 121.79074166666649,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.314750000000004,
+      "lon": 122.245725,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 5,
+      "☀️ Pomeriggio (12-18)": 3,
+      "🌅 Mattina (6-12)": 2,
+      "🌙 Notte (0-6)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 8,
+      "Sunday": 3
+    },
+    "hour_distribution": {
+      "23": 1,
+      "17": 3,
+      "6": 2,
+      "3": 1,
+      "21": 2,
+      "22": 1,
+      "20": 1
+    },
+    "total_visits": 11
+  }
+}

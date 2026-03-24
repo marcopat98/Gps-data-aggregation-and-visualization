@@ -1,0 +1,149 @@
+{
+  "user_id": "078",
+  "total_gps_points": 75509,
+  "active_days": 61,
+  "date_range": [
+    "2008-04-29 16:17:43",
+    "2008-08-29 00:27:25"
+  ],
+  "total_stay_points": 125,
+  "unique_locations": 33,
+  "top_pois": {
+    "❓ Sconosciuto": 67,
+    "🚉 Banchina": 46,
+    "📍 Subway": 3,
+    "🌳 Parco": 2,
+    "🏫 Scuola": 2,
+    "📍 Beach Resort": 1,
+    "📍 Bicycle Parking": 1,
+    "🌺 Giardino": 1,
+    "📍 Pitch": 1,
+    "📍 Subway Entrance": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97208623354701,
+      "lon": 116.32538717228367,
+      "visits": 44,
+      "total_hours": 1774.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975393886486486,
+      "lon": 116.33014906097563,
+      "visits": 43,
+      "total_hours": 839.3,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 39.977741,
+      "lon": 116.333746,
+      "visits": 1,
+      "total_hours": 37.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9771861,
+      "lon": 116.33200276,
+      "visits": 2,
+      "total_hours": 25.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97212825,
+      "lon": 116.3304225,
+      "visits": 1,
+      "total_hours": 23.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.785588375,
+      "lon": 119.418364,
+      "visits": 1,
+      "total_hours": 23.5,
+      "poi": "📍 Beach Resort",
+      "name": "南戴河旅游度假区"
+    },
+    {
+      "lat": 39.97530899507211,
+      "lon": 116.33729774787295,
+      "visits": 4,
+      "total_hours": 23.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.82662569082125,
+      "lon": 119.51454651690821,
+      "visits": 1,
+      "total_hours": 14.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99178878787879,
+      "lon": 116.3260999090909,
+      "visits": 1,
+      "total_hours": 14.2,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 39.968902285714286,
+      "lon": 116.32645828571431,
+      "visits": 1,
+      "total_hours": 12.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 19,
+      "☀️ Pomeriggio (12-18)": 47,
+      "🌙 Notte (0-6)": 37,
+      "🌅 Mattina (6-12)": 22
+    },
+    "day_of_week": {
+      "Monday": 14,
+      "Tuesday": 14,
+      "Wednesday": 17,
+      "Thursday": 12,
+      "Friday": 17,
+      "Saturday": 25,
+      "Sunday": 26
+    },
+    "hour_distribution": {
+      "23": 12,
+      "22": 3,
+      "12": 10,
+      "15": 19,
+      "21": 1,
+      "16": 9,
+      "14": 2,
+      "5": 6,
+      "19": 1,
+      "17": 2,
+      "13": 5,
+      "6": 2,
+      "10": 7,
+      "9": 6,
+      "11": 5,
+      "1": 9,
+      "2": 15,
+      "0": 4,
+      "4": 2,
+      "18": 1,
+      "7": 1,
+      "20": 1,
+      "3": 1,
+      "8": 1
+    },
+    "total_visits": 125
+  }
+}

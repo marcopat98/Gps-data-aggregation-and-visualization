@@ -1,0 +1,91 @@
+{
+  "user_id": "180",
+  "total_gps_points": 47166,
+  "active_days": 6,
+  "date_range": [
+    "2009-04-15 13:44:00",
+    "2009-05-30 16:49:05"
+  ],
+  "total_stay_points": 8,
+  "unique_locations": 6,
+  "top_pois": {
+    "❓ Sconosciuto": 8
+  },
+  "top_locations": [
+    {
+      "lat": 39.97627822580645,
+      "lon": 116.33038003225809,
+      "visits": 1,
+      "total_hours": 534.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 26.16140166949152,
+      "lon": 119.94256168644065,
+      "visits": 1,
+      "total_hours": 504.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 28.958835448717952,
+      "lon": 115.76136265384616,
+      "visits": 1,
+      "total_hours": 16.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 29.01759246254099,
+      "lon": 115.8063892420364,
+      "visits": 2,
+      "total_hours": 10.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 29.02457047823564,
+      "lon": 115.80748227626235,
+      "visits": 1,
+      "total_hours": 2.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 29.021447402357275,
+      "lon": 115.79832149293088,
+      "visits": 2,
+      "total_hours": 1.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌆 Sera (18-24)": 3,
+      "🌅 Mattina (6-12)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 2,
+      "Thursday": 0,
+      "Friday": 6,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "14": 1,
+      "13": 1,
+      "23": 1,
+      "8": 1,
+      "20": 1,
+      "18": 1,
+      "15": 1,
+      "16": 1
+    },
+    "total_visits": 8
+  }
+}

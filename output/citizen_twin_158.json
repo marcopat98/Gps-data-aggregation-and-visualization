@@ -1,0 +1,129 @@
+{
+  "user_id": "158",
+  "total_gps_points": 6010,
+  "active_days": 13,
+  "date_range": [
+    "2009-01-16 08:20:05",
+    "2009-03-04 12:57:26"
+  ],
+  "total_stay_points": 29,
+  "unique_locations": 13,
+  "top_pois": {
+    "❓ Sconosciuto": 18,
+    "🚉 Banchina": 7,
+    "🌳 Parco": 2,
+    "🍽️ Ristorante": 1,
+    "📚 Libreria": 1
+  },
+  "top_locations": [
+    {
+      "lat": 31.29568940712597,
+      "lon": 121.5119848126023,
+      "visits": 4,
+      "total_hours": 593.6,
+      "poi": "🚉 Banchina",
+      "name": "国定路黄兴路"
+    },
+    {
+      "lat": 39.97681798148148,
+      "lon": 116.33136605882352,
+      "visits": 11,
+      "total_hours": 478.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97573733333333,
+      "lon": 116.32736022222223,
+      "visits": 1,
+      "total_hours": 33.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.257650285011575,
+      "lon": 121.48838366145833,
+      "visits": 2,
+      "total_hours": 5.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97518725872828,
+      "lon": 116.33564807741608,
+      "visits": 2,
+      "total_hours": 3.9,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 31.296476000000002,
+      "lon": 121.49956785714286,
+      "visits": 1,
+      "total_hours": 3.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9927858,
+      "lon": 116.32376975,
+      "visits": 1,
+      "total_hours": 2.3,
+      "poi": "🍽️ Ristorante",
+      "name": "串亭居酒屋"
+    },
+    {
+      "lat": 31.297858,
+      "lon": 121.51259588888888,
+      "visits": 1,
+      "total_hours": 1.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98245789285714,
+      "lon": 116.31061664285713,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "🚉 Banchina",
+      "name": "中关村南"
+    },
+    {
+      "lat": 31.303178739999993,
+      "lon": 121.50958195999999,
+      "visits": 1,
+      "total_hours": 1.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌅 Mattina (6-12)": 15,
+      "🌙 Notte (0-6)": 10
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 7,
+      "Wednesday": 12,
+      "Thursday": 1,
+      "Friday": 4,
+      "Saturday": 4,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "13": 2,
+      "9": 5,
+      "7": 4,
+      "8": 2,
+      "4": 2,
+      "1": 5,
+      "5": 3,
+      "10": 2,
+      "12": 2,
+      "6": 2
+    },
+    "total_visits": 29
+  }
+}

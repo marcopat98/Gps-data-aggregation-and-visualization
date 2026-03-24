@@ -1,0 +1,84 @@
+{
+  "user_id": "048",
+  "total_gps_points": 9076,
+  "active_days": 3,
+  "date_range": [
+    "2009-09-02 13:01:06",
+    "2009-09-04 17:21:38"
+  ],
+  "total_stay_points": 8,
+  "unique_locations": 5,
+  "top_pois": {
+    "❓ Sconosciuto": 4,
+    "🏨 Hotel": 3,
+    "🌳 Parco": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.9674638125,
+      "lon": 117.93058402083334,
+      "visits": 3,
+      "total_hours": 34.2,
+      "poi": "🏨 Hotel",
+      "name": "天宝假日酒店"
+    },
+    {
+      "lat": 40.99489373402349,
+      "lon": 117.93956460724156,
+      "visits": 2,
+      "total_hours": 4.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.981498205128204,
+      "lon": 117.94325969230766,
+      "visits": 1,
+      "total_hours": 1.3,
+      "poi": "🌳 Parco",
+      "name": "迎水坝公园"
+    },
+    {
+      "lat": 40.99783572727273,
+      "lon": 117.94107600000001,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.98143977314814,
+      "lon": 117.93520518518518,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 2,
+      "🌆 Sera (18-24)": 4,
+      "🌅 Mattina (6-12)": 2
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 3,
+      "Thursday": 2,
+      "Friday": 3,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "17": 1,
+      "20": 1,
+      "22": 1,
+      "19": 2,
+      "11": 1,
+      "12": 1,
+      "9": 1
+    },
+    "total_visits": 8
+  }
+}

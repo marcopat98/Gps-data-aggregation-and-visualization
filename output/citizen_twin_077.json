@@ -1,0 +1,127 @@
+{
+  "user_id": "077",
+  "total_gps_points": 3144,
+  "active_days": 2,
+  "date_range": [
+    "2009-09-19 13:32:34",
+    "2009-09-20 23:52:49"
+  ],
+  "total_stay_points": 11,
+  "unique_locations": 10,
+  "top_pois": {
+    "❓ Sconosciuto": 7,
+    "🅿️ Parcheggio": 1,
+    "🏪 Minimarket": 1,
+    "🚏 Fermata": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97861064285714,
+      "lon": 116.33158992857143,
+      "visits": 1,
+      "total_hours": 13.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.950988688888884,
+      "lon": 116.34949433333334,
+      "visits": 1,
+      "total_hours": 4.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93761625373135,
+      "lon": 116.38939688059702,
+      "visits": 1,
+      "total_hours": 2.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.991233525,
+      "lon": 116.32959185,
+      "visits": 1,
+      "total_hours": 2.7,
+      "poi": "🏪 Minimarket",
+      "name": "华润万家"
+    },
+    {
+      "lat": 39.99171460465116,
+      "lon": 116.33306198837208,
+      "visits": 1,
+      "total_hours": 1.7,
+      "poi": "🚏 Fermata",
+      "name": "地铁五道口站"
+    },
+    {
+      "lat": 39.88256958333333,
+      "lon": 116.41386479166665,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.981657,
+      "lon": 116.3338385,
+      "visits": 1,
+      "total_hours": 1.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97978941666667,
+      "lon": 116.30839375000001,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.891287999999996,
+      "lon": 116.41137100000002,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.937467999999996,
+      "lon": 116.375593,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 5,
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌅 Mattina (6-12)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 5,
+      "Sunday": 5
+    },
+    "hour_distribution": {
+      "21": 1,
+      "16": 1,
+      "20": 2,
+      "15": 1,
+      "18": 1,
+      "13": 1,
+      "14": 1,
+      "11": 1,
+      "22": 1
+    },
+    "total_visits": 10
+  }
+}

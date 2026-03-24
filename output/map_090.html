@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_51fbc3414144da2f4bfc1c3bd2577a6a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+    <div id="info-panel" style="
+      position:fixed; bottom:20px; right:10px; z-index:9999;
+      background:white; border-radius:10px; padding:14px;
+      box-shadow:0 2px 12px rgba(0,0,0,0.25);
+      width:260px; font-family:Arial; font-size:12px;
+      max-height:85vh; overflow-y:auto;">
+      <h3 style="margin:0 0 8px;color:#2c3e50;font-size:14px;">
+        👤 Citizen Twin — Utente 090
+      </h3>
+      <table style="width:100%;border-collapse:collapse;font-size:11px;">
+        <tr><td>📍 GPS points</td><td style="text-align:right"><b>320</b></td></tr>
+        <tr><td>📅 Giorni attivi</td><td style="text-align:right"><b>6</b></td></tr>
+        <tr><td>🛑 Stay points</td><td style="text-align:right"><b>13</b></td></tr>
+        <tr><td>📌 Location uniche</td><td style="text-align:right"><b>8</b></td></tr>
+      </table>
+      <hr style="margin:8px 0;border:1px solid #eee;">
+      <b style="font-size:11px;">🏆 POI più frequentati:</b>
+      <table style="width:100%;font-size:11px;margin-top:4px;"><tr><td>❓ Sconosciuto</td><td style='text-align:right'><b>6</b></td></tr><tr><td>🎓 Università</td><td style='text-align:right'><b>4</b></td></tr><tr><td>🚉 Banchina</td><td style='text-align:right'><b>1</b></td></tr><tr><td>🍽️ Ristorante</td><td style='text-align:right'><b>1</b></td></tr><tr><td>🌺 Giardino</td><td style='text-align:right'><b>1</b></td></tr></table>
+      <hr style="margin:8px 0;border:1px solid #eee;">
+      <b style="font-size:11px;">🕐 Pattern temporale:</b>
+      <div style="margin-top:4px;">
+            <div style="margin:3px 0;">
+              <span style="font-size:11px">🌙 Notte (0-6)</span>
+              <div style="background:#eee;border-radius:4px;height:10px;margin-top:2px;">
+                <div style="width:54%;background:#3498db;height:10px;border-radius:4px;"></div>
+              </div>
+              <span style="font-size:10px;color:#888">54% (7 visite)</span>
+            </div>
+            <div style="margin:3px 0;">
+              <span style="font-size:11px">🌅 Mattina (6-12)</span>
+              <div style="background:#eee;border-radius:4px;height:10px;margin-top:2px;">
+                <div style="width:23%;background:#3498db;height:10px;border-radius:4px;"></div>
+              </div>
+              <span style="font-size:10px;color:#888">23% (3 visite)</span>
+            </div>
+            <div style="margin:3px 0;">
+              <span style="font-size:11px">☀️ Pomeriggio (12-18)</span>
+              <div style="background:#eee;border-radius:4px;height:10px;margin-top:2px;">
+                <div style="width:23%;background:#3498db;height:10px;border-radius:4px;"></div>
+              </div>
+              <span style="font-size:10px;color:#888">23% (3 visite)</span>
+            </div></div>
+      <hr style="margin:8px 0;border:1px solid #eee;">
+      <span style="font-size:10px;color:#aaa;">
+        Dal 2007-07-22<br>
+        al  2007-07-29
+      </span>
+    </div>
+    
+    
+            <div class="folium-map" id="map_51fbc3414144da2f4bfc1c3bd2577a6a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_51fbc3414144da2f4bfc1c3bd2577a6a = L.map(
+                "map_51fbc3414144da2f4bfc1c3bd2577a6a",
+                {
+                    center: [39.969814988425924, 116.35540271990732],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_51fbc3414144da2f4bfc1c3bd2577a6a);
+
+            
+
+        
+    
+            var tile_layer_1f158f83a0a8c57212f3acfc1d4b892c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 20, "maxZoom": 20, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abcd", "tms": false}
+            );
+        
+    
+            tile_layer_1f158f83a0a8c57212f3acfc1d4b892c.addTo(map_51fbc3414144da2f4bfc1c3bd2577a6a);
+        
+    
+            var heat_map_8f62ecfb82916dabb1eadbc323201153 = L.heatLayer(
+                [[39.98615, 116.347133333333], [39.9654666666667, 116.34745], [39.96425, 116.3469], [39.9592666666667, 116.347183333333], [39.9568333333333, 116.348316666667], [39.9555, 116.348633333333], [39.9513333333333, 116.34885], [39.9500666666667, 116.34915], [39.9476666666667, 116.34985], [39.9464666666667, 116.349833333333], [39.9422666666667, 116.349866666667], [39.9383166666667, 116.349233333333], [39.93375, 116.349383333333], [39.9316833333333, 116.349333333333], [39.9285166666667, 116.349383333333], [39.91955, 116.349983333333], [39.9173666666667, 116.34995], [39.9156833333333, 116.35005], [39.9130666666667, 116.350283333333], [39.9111166666667, 116.350266666667], [39.90865, 116.350066666667], [39.9074833333333, 116.349716666667], [39.90475, 116.350216666667], [39.9028166666667, 116.350116666667], [39.9002833333333, 116.3501], [39.8998, 116.34365], [39.8988666666667, 116.342233333333], [39.8981166666667, 116.342116666667], [39.8961333333333, 116.34235], [39.8905666666667, 116.3421], [39.8888333333333, 116.341683333333], [39.8879833333333, 116.34185], [39.8878666666667, 116.344316666667], [39.8878833333333, 116.349433333333], [39.8878333333333, 116.356733333333], [39.8879166666667, 116.375933333333], [39.8879333333333, 116.37805], [39.8849, 116.37855], [39.8850166666667, 116.387], [39.8848666666667, 116.388316666667], [39.8850166666667, 116.391883333333], [39.8866166666667, 116.399616666667], [39.8868833333333, 116.4098], [39.8856166666667, 116.413066666667], [39.8831666666667, 116.41425], [39.8825333333333, 116.419133333333], [39.8830666666667, 116.453016666667], [39.8830166666667, 116.455983333333], [39.8831166666667, 116.456833333333], [39.8831, 116.463366666667], [39.8830333333333, 116.46835], [39.88295, 116.475883333333], [39.88295, 116.48055], [39.8802833333333, 116.4867], [39.8772666666667, 116.491533333333], [39.8760666666667, 116.490533333333], [39.87455, 116.4902], [39.8739166666667, 116.4932], [39.8736333333333, 116.494616666667], [39.87505, 116.495983333333], [39.8723333333333, 116.501983333333], [39.8726166666667, 116.5013], [39.87285, 116.500816666667], [39.873, 116.50035], [39.8725166666667, 116.501316666667], [39.8729666666667, 116.5016], [39.8739666666667, 116.501966666667], [39.8741, 116.5025], [39.87535, 116.502033333333], [39.8761666666667, 116.501766666667], [39.8766166666667, 116.501916666667], [39.8772333333333, 116.501833333333], [39.8778333333333, 116.501866666667], [39.8784333333333, 116.50165], [39.87925, 116.5018], [39.8797, 116.5021], [39.88, 116.503633333333], [39.8797833333333, 116.504966666667], [39.88, 116.50675], [39.8802, 116.509333333333], [39.88015, 116.50875], [39.8801666666667, 116.509783333333], [39.8811666666667, 116.414783333333], [39.8850333333333, 116.41375], [39.8866666666667, 116.411183333333], [39.8867333333333, 116.41035], [39.8868, 116.407816666667], [39.8867666666667, 116.4069], [39.88755, 116.406583333333], [39.8869166666667, 116.401133333333], [39.8869333333333, 116.399683333333], [39.8853333333333, 116.393], [39.8852833333333, 116.391166666667], [39.8851166666667, 116.3903], [39.8850666666667, 116.388416666667], [39.88515, 116.38725], [39.88515, 116.383833333333], [39.8851166666667, 116.382333333333], [39.8849, 116.38005], [39.8850333333333, 116.378816666667], [39.88725, 116.378533333333], [39.8878666666667, 116.378433333333], [39.88795, 116.372866666667], [39.8880666666667, 116.37185], [39.8881, 116.3696], [39.8881333333333, 116.360966666667], [39.888, 116.358166666667], [39.8881166666667, 116.356883333333], [39.88815, 116.356133333333], [39.8881, 116.350716666667], [39.8883666666667, 116.3488], [39.88825, 116.347666666667], [39.888, 116.347333333333], [39.8884833333333, 116.3445], [39.8917833333333, 116.344166666667], [39.8949833333333, 116.3439], [39.8967166666667, 116.349833333333], [39.9013333333333, 116.350966666667], [39.9034666666667, 116.350916666667], [39.9044333333333, 116.350833333333], [39.9070333333333, 116.35055], [39.90925, 116.350683333333], [39.9115833333333, 116.350783333333], [39.9122, 116.350766666667], [39.9166166666667, 116.350516666667], [39.9183166666667, 116.350533333333], [39.9271, 116.35005], [39.9292333333333, 116.350116666667], [39.9305, 116.349983333333], [39.93495, 116.350033333333], [39.93685, 116.349516666667], [39.93865, 116.34945], [39.98255, 116.33455], [39.97935, 116.33485], [39.97785, 116.335066666667], [39.9764, 116.335683333333], [39.97555, 116.336816666667], [39.9752833333333, 116.33115], [39.9757166666667, 116.33075], [39.9754, 116.330016666667], [39.9754, 116.328016666667], [39.97615, 116.327566666667], [39.9779, 116.32735], [39.9791166666667, 116.327266666667], [39.9806833333333, 116.327416666667], [39.9819166666667, 116.327066666667], [39.98345, 116.327883333333], [39.9841833333333, 116.32815], [39.98495, 116.3276], [39.9866166666667, 116.327416666667], [39.9902, 116.327016666667], [39.99125, 116.327016666667], [39.9915, 116.33], [39.9915333333333, 116.331466666667], [39.9916, 116.334366666667], [39.9917, 116.33705], [39.9914, 116.338516666667], [39.9908833333333, 116.339316666667], [39.9917166666667, 116.334533333333], [39.9909666666667, 116.33445], [39.9895166666667, 116.3344], [39.9881833333333, 116.334466666667], [39.9876, 116.334216666667], [39.9861833333333, 116.334333333333], [39.9848833333333, 116.334466666667], [39.9827666666667, 116.334533333333], [39.9811, 116.334616666667], [39.9790833333333, 116.334916666667], [39.9774833333333, 116.335216666667], [39.9761166666667, 116.336], [39.9754333333333, 116.337016666667], [39.9753, 116.33095], [39.9758333333333, 116.33075], [39.9753833333333, 116.327966666667], [39.9777666666667, 116.327583333333], [39.9765, 116.327716666667], [39.9754333333333, 116.3278], [39.9754, 116.329016666667], [39.97525, 116.3301], [39.9752833333333, 116.3308], [39.9754, 116.327883333333], [39.9768833333333, 116.327666666667], [39.9778333333333, 116.3275], [39.9797, 116.3274], [39.9814166666667, 116.327366666667], [39.9829833333333, 116.327283333333], [39.98495, 116.327266666667], [39.9861, 116.32715], [39.9906333333333, 116.32695], [39.9912166666667, 116.32705], [39.9912833333333, 116.327983333333], [39.9913833333333, 116.32955], [39.9913333333333, 116.328866666667], [39.99155, 116.328033333333], [39.9912166666667, 116.327166666667], [39.99135, 116.328083333333], [39.99145, 116.329516666667], [39.9915, 116.3309], [39.9915666666667, 116.332716666667], [39.9915166666667, 116.335633333333], [39.9915166666667, 116.336433333333], [39.9910333333333, 116.33605], [39.9912, 116.335066666667], [39.9870166666667, 116.334233333333], [39.9855666666667, 116.334316666667], [39.9833, 116.334466666667], [39.9815833333333, 116.33455], [39.9774666666667, 116.3352], [39.9761, 116.33595], [39.9753833333333, 116.337033333333], [39.97525, 116.334266666667], [39.9753166666667, 116.3311], [39.9811166666667, 116.309333333333], [39.9858166666667, 116.334366666667], [39.9843, 116.334533333333], [39.9822, 116.334616666667], [39.9795666666667, 116.334816666667], [39.9777166666667, 116.335133333333], [39.9765833333333, 116.335566666667], [39.9754166666667, 116.33705], [39.97535, 116.331083333333], [39.9945833333333, 116.3242], [39.9938, 116.326766666667], [39.9951, 116.3268], [39.99615, 116.326616666667], [39.9972833333333, 116.326333333333], [39.99915, 116.326216666667], [39.99985, 116.325666666667], [39.99985, 116.32475], [40.0010833333333, 116.324566666667], [40.0028166666667, 116.324433333333], [40.0043, 116.324316666667], [40.0051833333333, 116.32415], [40.0051666666667, 116.322333333333], [40.0045666666667, 116.322333333333], [40.0034833333333, 116.32195], [40.0029666666667, 116.32065], [40.0027666666667, 116.3194], [40.0022333333333, 116.318833333333], [40.00145, 116.318933333333], [40.0008333333333, 116.31845], [40.0002166666667, 116.318316666667], [39.9996333333333, 116.318216666667], [39.99855, 116.318316666667], [39.9966833333333, 116.317883333333], [39.9951666666667, 116.318183333333], [39.9941, 116.318733333333], [39.9944666666667, 116.318416666667], [39.9942166666667, 116.316266666667], [39.9940166666667, 116.315433333333], [39.9925333333333, 116.315516666667], [39.9915333333333, 116.315683333333], [39.9910833333333, 116.312466666667], [39.9923333333333, 116.312166666667], [39.99245, 116.31085], [39.9928333333333, 116.3106], [39.9926166666667, 116.311083333333], [39.9925666666667, 116.312183333333], [39.99145, 116.312266666667], [39.9911, 116.31415], [39.9912833333333, 116.31545], [39.9914, 116.317566666667], [39.9910166666667, 116.318316666667], [39.9911333333333, 116.319483333333], [39.9916333333333, 116.3201], [39.99155, 116.321216666667], [39.9917, 116.320683333333], [39.9922333333333, 116.320533333333], [39.99235, 116.31995], [39.99215, 116.32055], [39.9917166666667, 116.320583333333], [39.99105, 116.320866666667], [39.9910833333333, 116.32215], [39.9907333333333, 116.322916666667], [39.9907833333333, 116.323833333333], [39.9908666666667, 116.325183333333], [39.9910666666667, 116.326], [39.9911666666667, 116.32675], [39.9912, 116.327716666667], [39.99125, 116.328916666667], [39.9914333333333, 116.33105], [39.9913333333333, 116.332366666667], [39.9914166666667, 116.333983333333], [39.99145, 116.33545], [39.9915333333333, 116.336666666667], [39.9911333333333, 116.336083333333], [39.99105, 116.3353], [39.9908, 116.335166666667], [39.9905833333333, 116.334783333333], [39.9907166666667, 116.33515], [39.9904833333333, 116.33485], [39.99065, 116.3352], [39.99095, 116.334383333333], [39.9907833333333, 116.334816666667], [39.9889833333333, 116.334433333333], [39.9881333333333, 116.334516666667], [39.9875, 116.33425], [39.9855666666667, 116.334383333333], [39.9849166666667, 116.327383333333], [39.9860333333333, 116.327216666667], [39.98705, 116.327], [39.9893833333333, 116.326983333333], [39.99045, 116.326983333333], [39.9911166666667, 116.326866666667], [39.9913333333333, 116.32945], [39.9915833333333, 116.3341], [39.9917, 116.336966666667], [39.99125, 116.3363], [39.9913, 116.335566666667], [39.9892166666667, 116.334316666667], [39.9879833333333, 116.334333333333], [39.9868666666667, 116.334083333333], [39.9848333333333, 116.334416666667], [39.9819, 116.33455], [39.9788666666667, 116.334916666667], [39.9774, 116.335183333333], [39.9762833333333, 116.335733333333], [39.9753833333333, 116.337016666667], [39.9753, 116.3311], [39.9757666666667, 116.331016666667]],
+                {"blur": 12, "gradient": {"0.2": "blue", "0.4": "lime", "0.6": "yellow", "0.8": "orange", "1.0": "red"}, "maxZoom": 16, "minOpacity": 0.3, "radius": 10}
+            );
+        
+    
+            heat_map_8f62ecfb82916dabb1eadbc323201153.addTo(map_51fbc3414144da2f4bfc1c3bd2577a6a);
+        
+    
+            var feature_group_36ba6a1e758391e6ad151baac0d1d6a8 = L.featureGroup(
+                {}
+            );
+        
+    
+            var marker_0bf40ee5993a4c858a66ab43fbf1aeb3 = L.marker(
+                [39.975408333333334, 116.3309666666665],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_e462c933bb0e1bb1fe155d13cb81a9d5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "lightgray", "prefix": "glyphicon"}
+            );
+            marker_0bf40ee5993a4c858a66ab43fbf1aeb3.setIcon(icon_e462c933bb0e1bb1fe155d13cb81a9d5);
+        
+    
+        var popup_1217623d2f3987e115a67444b569fc38 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_f2886a96761a1ffa2a4893b3a61ad743 = $(`<div id="html_f2886a96761a1ffa2a4893b3a61ad743" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">❓ Sconosciuto</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 —</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>4</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>66.5 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>997.0 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-23 01:12</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-26 10:46</b></td></tr>             <tr><td>🌍 Coord</td><td><b>39.97541, 116.33097</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_1217623d2f3987e115a67444b569fc38.setContent(html_f2886a96761a1ffa2a4893b3a61ad743);
+            
+        
+
+        marker_0bf40ee5993a4c858a66ab43fbf1aeb3.bindPopup(popup_1217623d2f3987e115a67444b569fc38)
+        ;
+
+        
+    
+    
+            marker_0bf40ee5993a4c858a66ab43fbf1aeb3.bindTooltip(
+                `<div>
+                     #1 ❓ Sconosciuto (4 visite, 66.5h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8698aa3f76e07153c1877bcd3b616207 = L.marker(
+                [39.99131666666667, 116.33579583333325],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_d6f8985c638a28836c8f479a873c6e0f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "graduation-cap", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8698aa3f76e07153c1877bcd3b616207.setIcon(icon_d6f8985c638a28836c8f479a873c6e0f);
+        
+    
+        var popup_e23256d49e56e6a915514438f2d2b5b7 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_206040488c4ef253b78e7e16af6fb3fc = $(`<div id="html_206040488c4ef253b78e7e16af6fb3fc" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">🎓 Università</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 中国地质大学（北京）</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>3</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>62.6 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>1251.6 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-23 13:57</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-29 04:55</b></td></tr>             <tr><td>🌍 Coord</td><td><b>39.99132, 116.33580</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_e23256d49e56e6a915514438f2d2b5b7.setContent(html_206040488c4ef253b78e7e16af6fb3fc);
+            
+        
+
+        marker_8698aa3f76e07153c1877bcd3b616207.bindPopup(popup_e23256d49e56e6a915514438f2d2b5b7)
+        ;
+
+        
+    
+    
+            marker_8698aa3f76e07153c1877bcd3b616207.bindTooltip(
+                `<div>
+                     #2 🎓 Università (3 visite, 62.6h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_523a103474275f45aae16db04c268711 = L.marker(
+                [39.93865, 116.34945],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_a8d91b27c25d5f0317b1c59e8243d923 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "lightgray", "prefix": "glyphicon"}
+            );
+            marker_523a103474275f45aae16db04c268711.setIcon(icon_a8d91b27c25d5f0317b1c59e8243d923);
+        
+    
+        var popup_2a9504e3277323c55946285c6ec40710 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_51869ddf23284b14bd4731599489bdd9 = $(`<div id="html_51869ddf23284b14bd4731599489bdd9" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">🚉 Banchina</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 —</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>1</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>20.1 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>1203.3 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-22 05:03</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-23 01:07</b></td></tr>             <tr><td>🌍 Coord</td><td><b>39.93865, 116.34945</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_2a9504e3277323c55946285c6ec40710.setContent(html_51869ddf23284b14bd4731599489bdd9);
+            
+        
+
+        marker_523a103474275f45aae16db04c268711.bindPopup(popup_2a9504e3277323c55946285c6ec40710)
+        ;
+
+        
+    
+    
+            marker_523a103474275f45aae16db04c268711.bindTooltip(
+                `<div>
+                     #3 🚉 Banchina (1 visite, 20.1h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e75d50e4a26d5aa0b3ce0907be9c0e21 = L.marker(
+                [39.9855666666667, 116.334383333333],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_6c8620fc05e46b9ad41cfcf2c784c90f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "graduation-cap", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e75d50e4a26d5aa0b3ce0907be9c0e21.setIcon(icon_6c8620fc05e46b9ad41cfcf2c784c90f);
+        
+    
+        var popup_dfb76124f5e246054ceb7eab9f267e32 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_411892b8497f23e4eca8431efcefad16 = $(`<div id="html_411892b8497f23e4eca8431efcefad16" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">🎓 Università</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 中国地质大学（北京）</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>1</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>12.6 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>757.0 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-27 02:03</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-27 14:40</b></td></tr>             <tr><td>🌍 Coord</td><td><b>39.98557, 116.33438</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_dfb76124f5e246054ceb7eab9f267e32.setContent(html_411892b8497f23e4eca8431efcefad16);
+            
+        
+
+        marker_e75d50e4a26d5aa0b3ce0907be9c0e21.bindPopup(popup_dfb76124f5e246054ceb7eab9f267e32)
+        ;
+
+        
+    
+    
+            marker_e75d50e4a26d5aa0b3ce0907be9c0e21.bindTooltip(
+                `<div>
+                     #4 🎓 Università (1 visite, 12.6h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0651518b4d63f69bfa3b5fabb3cd1743 = L.marker(
+                [39.9908833333333, 116.339316666667],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_c36d7780fa65c91cf21d7b1c0761fac5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cutlery", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_0651518b4d63f69bfa3b5fabb3cd1743.setIcon(icon_c36d7780fa65c91cf21d7b1c0761fac5);
+        
+    
+        var popup_03dfd0b4a6930a9f5106e9e43e7b0fa6 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_adb05dc946e1550a0902336f45f0fb16 = $(`<div id="html_adb05dc946e1550a0902336f45f0fb16" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">🍽️ Ristorante</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 餐饮中心</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>1</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>2.8 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>168.2 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-23 03:27</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-23 06:16</b></td></tr>             <tr><td>🌍 Coord</td><td><b>39.99088, 116.33932</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_03dfd0b4a6930a9f5106e9e43e7b0fa6.setContent(html_adb05dc946e1550a0902336f45f0fb16);
+            
+        
+
+        marker_0651518b4d63f69bfa3b5fabb3cd1743.bindPopup(popup_03dfd0b4a6930a9f5106e9e43e7b0fa6)
+        ;
+
+        
+    
+    
+            marker_0651518b4d63f69bfa3b5fabb3cd1743.bindTooltip(
+                `<div>
+                     #5 🍽️ Ristorante (1 visite, 2.8h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3ca58e4703abffccbb1a10cdc6612e7d = L.marker(
+                [39.880172222222235, 116.50928888888866],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_85f28021643a291a3007d48bda8d8ea6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "lightgray", "prefix": "glyphicon"}
+            );
+            marker_3ca58e4703abffccbb1a10cdc6612e7d.setIcon(icon_85f28021643a291a3007d48bda8d8ea6);
+        
+    
+        var popup_ccf6711c4942157167ed13cc2f68f965 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_bb2ad921ee2568325f01c4de9a7ab211 = $(`<div id="html_bb2ad921ee2568325f01c4de9a7ab211" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">❓ Sconosciuto</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 —</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>1</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>2.3 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>137.0 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-22 01:58</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-22 04:15</b></td></tr>             <tr><td>🌍 Coord</td><td><b>39.88017, 116.50929</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_ccf6711c4942157167ed13cc2f68f965.setContent(html_bb2ad921ee2568325f01c4de9a7ab211);
+            
+        
+
+        marker_3ca58e4703abffccbb1a10cdc6612e7d.bindPopup(popup_ccf6711c4942157167ed13cc2f68f965)
+        ;
+
+        
+    
+    
+            marker_3ca58e4703abffccbb1a10cdc6612e7d.bindTooltip(
+                `<div>
+                     #6 ❓ Sconosciuto (1 visite, 2.3h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_922a77a7e21210b094cecd945c77a8e1 = L.marker(
+                [39.99171851851851, 116.320737037037],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_e3887e83508e0018da41fd054baec225 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "lightgray", "prefix": "glyphicon"}
+            );
+            marker_922a77a7e21210b094cecd945c77a8e1.setIcon(icon_e3887e83508e0018da41fd054baec225);
+        
+    
+        var popup_3aed18f28677e60637e67a707f777523 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_882fe4d01d398180855f2175c91e9339 = $(`<div id="html_882fe4d01d398180855f2175c91e9339" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">❓ Sconosciuto</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 —</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>1</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>0.5 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>28.7 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-26 11:59</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-26 12:28</b></td></tr>             <tr><td>🌍 Coord</td><td><b>39.99172, 116.32074</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_3aed18f28677e60637e67a707f777523.setContent(html_882fe4d01d398180855f2175c91e9339);
+            
+        
+
+        marker_922a77a7e21210b094cecd945c77a8e1.bindPopup(popup_3aed18f28677e60637e67a707f777523)
+        ;
+
+        
+    
+    
+            marker_922a77a7e21210b094cecd945c77a8e1.bindTooltip(
+                `<div>
+                     #7 ❓ Sconosciuto (1 visite, 0.5h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_13c8b692b058e48bdf004deee7e7057e = L.marker(
+                [40.00480416666667, 116.32328333333325],
+                {}
+            ).addTo(feature_group_36ba6a1e758391e6ad151baac0d1d6a8);
+        
+    
+            var icon_a42b12fcaa8f26eb8bf20b9e96420575 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "lightgray", "prefix": "glyphicon"}
+            );
+            marker_13c8b692b058e48bdf004deee7e7057e.setIcon(icon_a42b12fcaa8f26eb8bf20b9e96420575);
+        
+    
+        var popup_e89ff583f5a72da2d0c7186b1a69e164 = L.popup({"maxWidth": 280});
+
+        
+            
+                var html_710a52b3a9f085d53d1075ece1fd962f = $(`<div id="html_710a52b3a9f085d53d1075ece1fd962f" style="width: 100.0%; height: 100.0%;">         <div style="font-family:Arial;min-width:220px;">           <h4 style="margin:0;color:#2c3e50;">🌺 Giardino</h4>           <p style="margin:2px 0;color:#7f8c8d;font-size:12px;">📛 —</p>           <hr style="margin:6px 0;border:1px solid #eee;">           <table style="width:100%;font-size:12px;">             <tr><td>🔁 Visite</td><td><b>1</b></td></tr>             <tr><td>⏱️ Durata totale</td><td><b>0.5 h</b></td></tr>             <tr><td>⏱️ Media per visita</td><td><b>27.6 min</b></td></tr>             <tr><td>📅 Prima visita</td><td><b>2007-07-26 10:52</b></td></tr>             <tr><td>📅 Ultima visita</td><td><b>2007-07-26 11:19</b></td></tr>             <tr><td>🌍 Coord</td><td><b>40.00480, 116.32328</b></td></tr>           </table>         </div>         </div>`)[0];
+                popup_e89ff583f5a72da2d0c7186b1a69e164.setContent(html_710a52b3a9f085d53d1075ece1fd962f);
+            
+        
+
+        marker_13c8b692b058e48bdf004deee7e7057e.bindPopup(popup_e89ff583f5a72da2d0c7186b1a69e164)
+        ;
+
+        
+    
+    
+            marker_13c8b692b058e48bdf004deee7e7057e.bindTooltip(
+                `<div>
+                     #8 🌺 Giardino (1 visite, 0.5h)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            feature_group_36ba6a1e758391e6ad151baac0d1d6a8.addTo(map_51fbc3414144da2f4bfc1c3bd2577a6a);
+        
+    
+            var feature_group_eebea971461ba8adfba416073b43b738 = L.featureGroup(
+                {}
+            );
+        
+    
+            var circle_marker_9c8c75bdc73ef740a2e89b44f62cb2f6 = L.circleMarker(
+                [39.975408333333334, 116.3309666666665],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 40, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_9c8c75bdc73ef740a2e89b44f62cb2f6.bindTooltip(
+                `<div>
+                     ❓ Sconosciuto — 66.5h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f701a59502ad3b8a3fe8c7c4ac8c3ba1 = L.circleMarker(
+                [39.99131666666667, 116.33579583333325],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 38.129636517894085, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_f701a59502ad3b8a3fe8c7c4ac8c3ba1.bindTooltip(
+                `<div>
+                     🎓 Università — 62.6h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3f248d6d7370e88bcce78b5b60be5456 = L.circleMarker(
+                [39.93865, 116.34945],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.656077469291883, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_3f248d6d7370e88bcce78b5b60be5456.bindTooltip(
+                `<div>
+                     🚉 Banchina — 20.1h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_aa8fb77eacda0ed0231793e057299e9a = L.circleMarker(
+                [39.9855666666667, 116.334383333333],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.07476940180299, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_aa8fb77eacda0ed0231793e057299e9a.bindTooltip(
+                `<div>
+                     🎓 Università — 12.6h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ae88964e13d83e03daee1fda05ff805e = L.circleMarker(
+                [39.9908833333333, 116.339316666667],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.34984473542331, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_ae88964e13d83e03daee1fda05ff805e.bindTooltip(
+                `<div>
+                     🍽️ Ristorante — 2.8h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_95036c45ed35869b5391dea246db6f5f = L.circleMarker(
+                [39.880172222222235, 116.50928888888866],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.099615913469776, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_95036c45ed35869b5391dea246db6f5f.bindTooltip(
+                `<div>
+                     ❓ Sconosciuto — 2.3h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_20b9e68ec49a79affca4b3f6a348de6a = L.circleMarker(
+                [39.99171851851851, 116.320737037037],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.230568941233507, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_20b9e68ec49a79affca4b3f6a348de6a.bindTooltip(
+                `<div>
+                     ❓ Sconosciuto — 0.5h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f8bee2e82e3e98ec2abc92a4368406ba = L.circleMarker(
+                [40.00480416666667, 116.32328333333325],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.221608315327101, "stroke": true, "weight": 2}
+            ).addTo(feature_group_eebea971461ba8adfba416073b43b738);
+        
+    
+            circle_marker_f8bee2e82e3e98ec2abc92a4368406ba.bindTooltip(
+                `<div>
+                     🌺 Giardino — 0.5h totale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var layer_control_69214d0fe5561caac8392034abce6571_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_1f158f83a0a8c57212f3acfc1d4b892c,
+                },
+                overlays :  {
+                    "\ud83c\udf21\ufe0f Densit\u00e0 GPS" : heat_map_8f62ecfb82916dabb1eadbc323201153,
+                    "\ud83d\udccd Points of Interest" : feature_group_36ba6a1e758391e6ad151baac0d1d6a8,
+                    "\u23f1\ufe0f Intensit\u00e0 sosta" : feature_group_eebea971461ba8adfba416073b43b738,
+                },
+            };
+            let layer_control_69214d0fe5561caac8392034abce6571 = L.control.layers(
+                layer_control_69214d0fe5561caac8392034abce6571_layers.base_layers,
+                layer_control_69214d0fe5561caac8392034abce6571_layers.overlays,
+                {"autoZIndex": true, "collapsed": false, "position": "topright"}
+            ).addTo(map_51fbc3414144da2f4bfc1c3bd2577a6a);
+
+        
+</script>
+</html>

@@ -1,0 +1,149 @@
+{
+  "user_id": "163",
+  "total_gps_points": 969100,
+  "active_days": 552,
+  "date_range": [
+    "2000-01-01 23:12:19",
+    "2012-07-27 08:31:20"
+  ],
+  "total_stay_points": 1571,
+  "unique_locations": 520,
+  "top_pois": {
+    "❓ Sconosciuto": 962,
+    "📍 Subway": 123,
+    "🅿️ Parcheggio": 50,
+    "🚉 Banchina": 40,
+    "🌺 Giardino": 33,
+    "🍔 Fast Food": 32,
+    "🏫 Scuola": 29,
+    "🍽️ Ristorante": 27,
+    "🏬 Centro Commerciale": 26,
+    "🏨 Hotel": 22
+  },
+  "top_locations": [
+    {
+      "lat": 39.99311068080646,
+      "lon": 116.32629701809677,
+      "visits": 3,
+      "total_hours": 63783.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.986642960181825,
+      "lon": 116.44896090433333,
+      "visits": 317,
+      "total_hours": 14525.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975430555555555,
+      "lon": 116.33051148995983,
+      "visits": 93,
+      "total_hours": 7392.9,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.92730424741663,
+      "lon": 116.47160648611114,
+      "visits": 40,
+      "total_hours": 6365.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.967379545454534,
+      "lon": 116.34483544102564,
+      "visits": 68,
+      "total_hours": 5104.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97957471808108,
+      "lon": 116.30346731563637,
+      "visits": 155,
+      "total_hours": 4097.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 43.774091,
+      "lon": 11.264419,
+      "visits": 1,
+      "total_hours": 2067.2,
+      "poi": "🏛️ Museo",
+      "name": "Sala del Perugino Nella Chiesa di Santa Maria Maddalena Dei Pazzi"
+    },
+    {
+      "lat": 47.62994799999999,
+      "lon": -122.13695440298507,
+      "visits": 5,
+      "total_hours": 1089.1,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 26.920615598936166,
+      "lon": 112.60737893650793,
+      "visits": 6,
+      "total_hours": 752.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.985238895833334,
+      "lon": 116.4736799375,
+      "visits": 1,
+      "total_hours": 308.9,
+      "poi": "☕ Caffè",
+      "name": "星巴克"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 326,
+      "🌙 Notte (0-6)": 322,
+      "☀️ Pomeriggio (12-18)": 402,
+      "🌅 Mattina (6-12)": 505
+    },
+    "day_of_week": {
+      "Monday": 207,
+      "Tuesday": 186,
+      "Wednesday": 180,
+      "Thursday": 179,
+      "Friday": 224,
+      "Saturday": 316,
+      "Sunday": 263
+    },
+    "hour_distribution": {
+      "23": 21,
+      "5": 52,
+      "17": 48,
+      "10": 112,
+      "2": 48,
+      "11": 66,
+      "9": 104,
+      "12": 65,
+      "4": 54,
+      "14": 87,
+      "13": 84,
+      "6": 52,
+      "8": 115,
+      "16": 57,
+      "15": 61,
+      "19": 42,
+      "21": 70,
+      "18": 56,
+      "22": 35,
+      "3": 49,
+      "7": 56,
+      "20": 102,
+      "1": 61,
+      "0": 58
+    },
+    "total_visits": 1555
+  }
+}

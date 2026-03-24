@@ -1,0 +1,142 @@
+{
+  "user_id": "016",
+  "total_gps_points": 89272,
+  "active_days": 38,
+  "date_range": [
+    "2008-10-25 04:41:59",
+    "2008-12-16 01:55:52"
+  ],
+  "total_stay_points": 116,
+  "unique_locations": 38,
+  "top_pois": {
+    "❓ Sconosciuto": 95,
+    "📍 Subway": 7,
+    "📍 Research Institute": 4,
+    "🛒 Supermercato": 2,
+    "🏛️ Ufficio Governativo": 2,
+    "🎓 Università": 2,
+    "🏥 Ospedale": 1,
+    "🍔 Fast Food": 1,
+    "📍 Conference Centre": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.973570441666666,
+      "lon": 116.33886089174358,
+      "visits": 18,
+      "total_hours": 299.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97393483524904,
+      "lon": 116.33348297630923,
+      "visits": 41,
+      "total_hours": 265.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98085017739521,
+      "lon": 116.32121221182634,
+      "visits": 2,
+      "total_hours": 181.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96764411741528,
+      "lon": 116.10119906816391,
+      "visits": 8,
+      "total_hours": 105.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.989691,
+      "lon": 116.33875,
+      "visits": 1,
+      "total_hours": 96.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.969163,
+      "lon": 116.288549,
+      "visits": 1,
+      "total_hours": 44.2,
+      "poi": "🏥 Ospedale",
+      "name": "美中宜和妇儿医院"
+    },
+    {
+      "lat": 39.97586153703704,
+      "lon": 116.33744844444445,
+      "visits": 2,
+      "total_hours": 23.3,
+      "poi": "🛒 Supermercato",
+      "name": "物美"
+    },
+    {
+      "lat": 40.032735769230776,
+      "lon": 116.35443746153848,
+      "visits": 1,
+      "total_hours": 21.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.08619428577075,
+      "lon": 116.33863971067194,
+      "visits": 2,
+      "total_hours": 20.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.963612,
+      "lon": 116.332896,
+      "visits": 1,
+      "total_hours": 20.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 20,
+      "🌅 Mattina (6-12)": 48,
+      "🌙 Notte (0-6)": 43,
+      "🌆 Sera (18-24)": 4
+    },
+    "day_of_week": {
+      "Monday": 17,
+      "Tuesday": 20,
+      "Wednesday": 20,
+      "Thursday": 11,
+      "Friday": 24,
+      "Saturday": 14,
+      "Sunday": 9
+    },
+    "hour_distribution": {
+      "13": 7,
+      "12": 10,
+      "14": 2,
+      "15": 1,
+      "9": 8,
+      "2": 5,
+      "7": 8,
+      "4": 7,
+      "0": 11,
+      "3": 6,
+      "23": 3,
+      "8": 6,
+      "6": 9,
+      "1": 9,
+      "5": 5,
+      "10": 7,
+      "11": 10,
+      "22": 1
+    },
+    "total_visits": 115
+  }
+}

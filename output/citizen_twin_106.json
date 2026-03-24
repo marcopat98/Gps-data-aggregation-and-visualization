@@ -1,0 +1,136 @@
+{
+  "user_id": "106",
+  "total_gps_points": 1985,
+  "active_days": 3,
+  "date_range": [
+    "2007-10-08 01:56:45",
+    "2007-10-10 13:24:01"
+  ],
+  "total_stay_points": 22,
+  "unique_locations": 13,
+  "top_pois": {
+    "❓ Sconosciuto": 14,
+    "📍 Parking Entrance": 3,
+    "📍 Pitch": 2,
+    "🌺 Giardino": 1,
+    "🍽️ Ristorante": 1,
+    "🍻 Pub": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.99821777777777,
+      "lon": 116.45534900793636,
+      "visits": 4,
+      "total_hours": 21.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.991668181818184,
+      "lon": 116.33075909090905,
+      "visits": 1,
+      "total_hours": 2.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97683357142858,
+      "lon": 116.41911738095226,
+      "visits": 2,
+      "total_hours": 2.4,
+      "poi": "📍 Pitch",
+      "name": "—"
+    },
+    {
+      "lat": 39.907939632183904,
+      "lon": 116.40693111111112,
+      "visits": 4,
+      "total_hours": 2.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.88770428240741,
+      "lon": 116.48251875,
+      "visits": 2,
+      "total_hours": 1.9,
+      "poi": "📍 Parking Entrance",
+      "name": "—"
+    },
+    {
+      "lat": 39.9869666666667,
+      "lon": 116.214933333333,
+      "visits": 1,
+      "total_hours": 1.7,
+      "poi": "🌺 Giardino",
+      "name": "国家植物园（南园）"
+    },
+    {
+      "lat": 39.909680952380945,
+      "lon": 116.21064761904756,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93906666666665,
+      "lon": 116.4309833333335,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "🍽️ Ristorante",
+      "name": "麻辣诱惑"
+    },
+    {
+      "lat": 39.91597777777776,
+      "lon": 116.44616666666667,
+      "visits": 1,
+      "total_hours": 1.3,
+      "poi": "🍻 Pub",
+      "name": "Take 5"
+    },
+    {
+      "lat": 39.97694999999998,
+      "lon": 116.4584305555555,
+      "visits": 1,
+      "total_hours": 1.2,
+      "poi": "📍 Parking Entrance",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 8,
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌙 Notte (0-6)": 9,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 6,
+      "Tuesday": 10,
+      "Wednesday": 6,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "9": 1,
+      "15": 1,
+      "14": 1,
+      "8": 1,
+      "6": 2,
+      "5": 2,
+      "10": 2,
+      "0": 2,
+      "11": 2,
+      "2": 2,
+      "3": 1,
+      "12": 1,
+      "13": 1,
+      "4": 2,
+      "23": 1
+    },
+    "total_visits": 22
+  }
+}

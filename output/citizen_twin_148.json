@@ -1,0 +1,115 @@
+{
+  "user_id": "148",
+  "total_gps_points": 41830,
+  "active_days": 3,
+  "date_range": [
+    "2011-05-14 11:15:37",
+    "2011-07-10 07:10:58"
+  ],
+  "total_stay_points": 9,
+  "unique_locations": 8,
+  "top_pois": {
+    "🏨 Hotel": 2,
+    "📍 Canteen": 1,
+    "🚉 Banchina": 1,
+    "🚌 Stazione Bus": 1,
+    "❓ Sconosciuto": 1,
+    "🎬 Cinema": 1,
+    "📍 Rail": 1,
+    "🅿️ Parcheggio": 1
+  },
+  "top_locations": [
+    {
+      "lat": 30.62063861111111,
+      "lon": 114.25058916666667,
+      "visits": 2,
+      "total_hours": 1166.8,
+      "poi": "🏨 Hotel",
+      "name": "江城大酒店"
+    },
+    {
+      "lat": 30.544055757575762,
+      "lon": 114.36404401154402,
+      "visits": 1,
+      "total_hours": 176.7,
+      "poi": "📍 Canteen",
+      "name": "湖滨食堂"
+    },
+    {
+      "lat": 39.894124466666675,
+      "lon": 116.31513173333332,
+      "visits": 1,
+      "total_hours": 1.6,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 30.62299327956989,
+      "lon": 114.24678215053761,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "🚌 Stazione Bus",
+      "name": "汉口站北广场枢纽站"
+    },
+    {
+      "lat": 40.059445,
+      "lon": 116.358068333333,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0577966666667,
+      "lon": 116.359451666667,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "🎬 Cinema",
+      "name": "金逸国际影城"
+    },
+    {
+      "lat": 31.7346433333333,
+      "lon": 114.037406666667,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "📍 Rail",
+      "name": "京广线"
+    },
+    {
+      "lat": 30.62103940366972,
+      "lon": 114.25279348623856,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 4,
+      "☀️ Pomeriggio (12-18)": 1,
+      "🌆 Sera (18-24)": 2,
+      "🌙 Notte (0-6)": 2
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 3,
+      "Sunday": 6
+    },
+    "hour_distribution": {
+      "10": 2,
+      "12": 1,
+      "23": 1,
+      "11": 1,
+      "3": 1,
+      "4": 1,
+      "21": 1,
+      "9": 1
+    },
+    "total_visits": 9
+  }
+}

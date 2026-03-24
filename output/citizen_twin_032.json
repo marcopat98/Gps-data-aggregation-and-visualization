@@ -1,0 +1,135 @@
+{
+  "user_id": "032",
+  "total_gps_points": 26468,
+  "active_days": 14,
+  "date_range": [
+    "2008-12-02 10:57:22",
+    "2009-01-22 06:13:19"
+  ],
+  "total_stay_points": 52,
+  "unique_locations": 10,
+  "top_pois": {
+    "📍 Subway": 32,
+    "❓ Sconosciuto": 14,
+    "📍 Research Institute": 2,
+    "🚌 Stazione Bus": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.97375056372822,
+      "lon": 116.33371368891486,
+      "visits": 32,
+      "total_hours": 1111.9,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 40.04930397727273,
+      "lon": 116.30353084615383,
+      "visits": 5,
+      "total_hours": 57.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98494635771277,
+      "lon": 116.31964202460105,
+      "visits": 2,
+      "total_hours": 11.9,
+      "poi": "📍 Research Institute",
+      "name": "中国科学院电子科学研究所"
+    },
+    {
+      "lat": 39.914837,
+      "lon": 116.44812666666667,
+      "visits": 1,
+      "total_hours": 2.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.991379071590906,
+      "lon": 116.32716189318182,
+      "visits": 2,
+      "total_hours": 2.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.988361,
+      "lon": 116.330037,
+      "visits": 1,
+      "total_hours": 1.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.854915616974395,
+      "lon": 116.40340273767191,
+      "visits": 2,
+      "total_hours": 1.1,
+      "poi": "🚌 Stazione Bus",
+      "name": "公联赵公口客运站"
+    },
+    {
+      "lat": 39.96961636311456,
+      "lon": 116.33249367856712,
+      "visits": 2,
+      "total_hours": 1.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.04883313648973,
+      "lon": 116.30734267385569,
+      "visits": 2,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.886632936,
+      "lon": 116.64088228799997,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 3,
+      "🌅 Mattina (6-12)": 18,
+      "🌙 Notte (0-6)": 23,
+      "☀️ Pomeriggio (12-18)": 6
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 8,
+      "Wednesday": 17,
+      "Thursday": 20,
+      "Friday": 1,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "23": 3,
+      "6": 3,
+      "7": 2,
+      "8": 2,
+      "9": 3,
+      "0": 4,
+      "2": 4,
+      "3": 7,
+      "5": 3,
+      "1": 2,
+      "4": 3,
+      "10": 3,
+      "11": 5,
+      "12": 2,
+      "13": 3,
+      "15": 1
+    },
+    "total_visits": 50
+  }
+}

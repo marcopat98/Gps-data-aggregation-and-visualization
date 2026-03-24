@@ -1,0 +1,144 @@
+{
+  "user_id": "007",
+  "total_gps_points": 87217,
+  "active_days": 41,
+  "date_range": [
+    "2008-10-25 14:22:00",
+    "2008-12-15 11:38:45"
+  ],
+  "total_stay_points": 202,
+  "unique_locations": 47,
+  "top_pois": {
+    "❓ Sconosciuto": 102,
+    "📍 Bench": 70,
+    "🌳 Parco": 5,
+    "🅿️ Parcheggio": 4,
+    "📍 Driver Training": 4,
+    "🎓 Università": 3,
+    "📍 Subway Entrance": 3,
+    "🌺 Giardino": 2,
+    "📍 Subway": 2,
+    "🔭 Punto Panoramico": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.980869999999996,
+      "lon": 116.34587509142857,
+      "visits": 69,
+      "total_hours": 679.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98020836408584,
+      "lon": 116.33914840196078,
+      "visits": 70,
+      "total_hours": 295.9,
+      "poi": "📍 Bench",
+      "name": "—"
+    },
+    {
+      "lat": 39.95828710526315,
+      "lon": 116.29757663157895,
+      "visits": 1,
+      "total_hours": 30.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97597,
+      "lon": 116.3465,
+      "visits": 1,
+      "total_hours": 27.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.6026248,
+      "lon": 116.72929819999999,
+      "visits": 1,
+      "total_hours": 15.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.988069,
+      "lon": 116.353305,
+      "visits": 1,
+      "total_hours": 11.7,
+      "poi": "📍 Pitch",
+      "name": "—"
+    },
+    {
+      "lat": 40.08850838412699,
+      "lon": 116.10454775944007,
+      "visits": 6,
+      "total_hours": 9.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.907047378723405,
+      "lon": 116.18637220851065,
+      "visits": 1,
+      "total_hours": 5.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.51664574285715,
+      "lon": 116.70657928809524,
+      "visits": 2,
+      "total_hours": 4.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.988100401709396,
+      "lon": 116.30414089743589,
+      "visits": 1,
+      "total_hours": 3.2,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 50,
+      "🌙 Notte (0-6)": 68,
+      "🌅 Mattina (6-12)": 83,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 29,
+      "Tuesday": 22,
+      "Wednesday": 30,
+      "Thursday": 32,
+      "Friday": 25,
+      "Saturday": 26,
+      "Sunday": 38
+    },
+    "hour_distribution": {
+      "14": 6,
+      "1": 13,
+      "6": 10,
+      "13": 9,
+      "8": 11,
+      "7": 12,
+      "10": 21,
+      "12": 15,
+      "5": 16,
+      "11": 21,
+      "4": 24,
+      "0": 6,
+      "15": 8,
+      "2": 5,
+      "9": 8,
+      "16": 8,
+      "22": 1,
+      "17": 4,
+      "3": 4
+    },
+    "total_visits": 202
+  }
+}

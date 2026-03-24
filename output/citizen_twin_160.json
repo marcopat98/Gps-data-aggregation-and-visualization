@@ -1,0 +1,134 @@
+{
+  "user_id": "160",
+  "total_gps_points": 28238,
+  "active_days": 3,
+  "date_range": [
+    "2010-12-26 16:00:34",
+    "2010-12-28 18:53:21"
+  ],
+  "total_stay_points": 19,
+  "unique_locations": 15,
+  "top_pois": {
+    "🏨 Hotel": 6,
+    "❓ Sconosciuto": 5,
+    "🎡 Attrazione": 3,
+    "🅿️ Parcheggio": 1,
+    "⛪ Luogo di culto": 1,
+    "🛒 Mercato": 1,
+    "🍽️ Ristorante": 1,
+    "📍 Artwork": 1
+  },
+  "top_locations": [
+    {
+      "lat": 13.367215129568107,
+      "lon": 103.85062906976744,
+      "visits": 5,
+      "total_hours": 16.1,
+      "poi": "🏨 Hotel",
+      "name": "Angkor Hotel"
+    },
+    {
+      "lat": 13.372823060975609,
+      "lon": 103.86190206504064,
+      "visits": 1,
+      "total_hours": 12.3,
+      "poi": "🏨 Hotel",
+      "name": "Regency Angkor Hotel"
+    },
+    {
+      "lat": 13.42423963196126,
+      "lon": 103.85978402905567,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 13.412411512534817,
+      "lon": 103.86123391364903,
+      "visits": 1,
+      "total_hours": 1.4,
+      "poi": "🎡 Attrazione",
+      "name": "អង្គរវត្ត"
+    },
+    {
+      "lat": 13.411204055999999,
+      "lon": 103.8581926864,
+      "visits": 1,
+      "total_hours": 1.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 13.412475399538106,
+      "lon": 103.86645100923786,
+      "visits": 1,
+      "total_hours": 1.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 13.41253695,
+      "lon": 103.86338218333331,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "⛪ Luogo di culto",
+      "name": "ប្រាសាទអង្គរវត្ត បណ្ណាល័យខាងជើង"
+    },
+    {
+      "lat": 13.444745437500002,
+      "lon": 103.95801823958332,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 13.361225953571429,
+      "lon": 103.86781674999999,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "🛒 Mercato",
+      "name": "Samaki Market"
+    },
+    {
+      "lat": 13.598730650746269,
+      "lon": 103.96365479104479,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "🎡 Attrazione",
+      "name": "ប្រាសាទបន្ទាយស្រី"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 4,
+      "☀️ Pomeriggio (12-18)": 8,
+      "🌅 Mattina (6-12)": 7
+    },
+    "day_of_week": {
+      "Monday": 7,
+      "Tuesday": 8,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 4
+    },
+    "hour_distribution": {
+      "21": 1,
+      "14": 1,
+      "8": 2,
+      "9": 2,
+      "18": 2,
+      "17": 1,
+      "10": 1,
+      "13": 3,
+      "16": 3,
+      "7": 1,
+      "19": 1,
+      "11": 1
+    },
+    "total_visits": 19
+  }
+}

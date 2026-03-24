@@ -1,0 +1,148 @@
+{
+  "user_id": "050",
+  "total_gps_points": 336859,
+  "active_days": 30,
+  "date_range": [
+    "2009-06-04 06:24:35",
+    "2009-08-26 00:10:00"
+  ],
+  "total_stay_points": 159,
+  "unique_locations": 57,
+  "top_pois": {
+    "❓ Sconosciuto": 46,
+    "🌳 Parco": 21,
+    "🍽️ Ristorante": 17,
+    "🏫 Scuola": 15,
+    "🚉 Banchina": 11,
+    "📍 Subway": 8,
+    "🅿️ Parcheggio": 7,
+    "🚏 Fermata": 5,
+    "📍 Subway Entrance": 4,
+    "📍 Watches": 4
+  },
+  "top_locations": [
+    {
+      "lat": 39.99348413765628,
+      "lon": 116.19897872356435,
+      "visits": 26,
+      "total_hours": 655.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96704973532367,
+      "lon": 116.36737387331893,
+      "visits": 1,
+      "total_hours": 552.2,
+      "poi": "📍 Subway",
+      "name": "北京地铁12号线"
+    },
+    {
+      "lat": 39.940637431372544,
+      "lon": 116.34703947058823,
+      "visits": 1,
+      "total_hours": 124.3,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.91043642857142,
+      "lon": 116.54323374285717,
+      "visits": 1,
+      "total_hours": 123.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96051279574112,
+      "lon": 116.36430104786815,
+      "visits": 1,
+      "total_hours": 93.9,
+      "poi": "🚏 Fermata",
+      "name": "铁狮子坟"
+    },
+    {
+      "lat": 39.95697995449634,
+      "lon": 116.27530186912023,
+      "visits": 13,
+      "total_hours": 39.3,
+      "poi": "🏫 Scuola",
+      "name": "北京市商业职业技能培训学校"
+    },
+    {
+      "lat": 39.877343025790395,
+      "lon": 116.36971262963334,
+      "visits": 6,
+      "total_hours": 32.9,
+      "poi": "🚉 Banchina",
+      "name": "自新路口东"
+    },
+    {
+      "lat": 39.99227797745058,
+      "lon": 116.22155085826076,
+      "visits": 1,
+      "total_hours": 28.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.875256187419254,
+      "lon": 116.30430117051282,
+      "visits": 9,
+      "total_hours": 25.9,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.973462711901114,
+      "lon": 116.3321009539765,
+      "visits": 2,
+      "total_hours": 23.2,
+      "poi": "🚏 Fermata",
+      "name": "白塔庵路东口"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 50,
+      "🌅 Mattina (6-12)": 56,
+      "🌆 Sera (18-24)": 20,
+      "🌙 Notte (0-6)": 31
+    },
+    "day_of_week": {
+      "Monday": 18,
+      "Tuesday": 35,
+      "Wednesday": 8,
+      "Thursday": 21,
+      "Friday": 22,
+      "Saturday": 34,
+      "Sunday": 19
+    },
+    "hour_distribution": {
+      "13": 9,
+      "14": 10,
+      "9": 14,
+      "15": 13,
+      "22": 4,
+      "21": 4,
+      "5": 5,
+      "12": 6,
+      "20": 3,
+      "17": 8,
+      "11": 10,
+      "1": 3,
+      "3": 10,
+      "10": 6,
+      "18": 3,
+      "2": 5,
+      "19": 6,
+      "6": 9,
+      "7": 13,
+      "0": 3,
+      "8": 4,
+      "16": 4,
+      "4": 5
+    },
+    "total_visits": 157
+  }
+}

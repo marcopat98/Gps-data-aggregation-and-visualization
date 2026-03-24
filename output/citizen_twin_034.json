@@ -1,0 +1,143 @@
+{
+  "user_id": "034",
+  "total_gps_points": 166670,
+  "active_days": 75,
+  "date_range": [
+    "2009-02-12 03:02:16",
+    "2009-07-27 00:14:49"
+  ],
+  "total_stay_points": 310,
+  "unique_locations": 126,
+  "top_pois": {
+    "❓ Sconosciuto": 239,
+    "📍 Subway": 26,
+    "🏫 Scuola": 11,
+    "🚉 Banchina": 10,
+    "📍 Subway Entrance": 3,
+    "🏬 Centro Commerciale": 2,
+    "🌳 Parco": 2,
+    "💈 Parrucchiere": 2,
+    "🍽️ Ristorante": 2,
+    "🍔 Fast Food": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.032649850000006,
+      "lon": 116.35568339333332,
+      "visits": 53,
+      "total_hours": 2399.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.92247675,
+      "lon": 116.30781245833333,
+      "visits": 5,
+      "total_hours": 220.8,
+      "poi": "🏫 Scuola",
+      "name": "海淀区实验小学（阜成路校区）"
+    },
+    {
+      "lat": 39.98210403,
+      "lon": 116.30857353658537,
+      "visits": 59,
+      "total_hours": 217.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.91528648571428,
+      "lon": 116.32891261333334,
+      "visits": 9,
+      "total_hours": 74.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.71447611000001,
+      "lon": 116.51029826999999,
+      "visits": 1,
+      "total_hours": 65.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97953034333333,
+      "lon": 116.299855775,
+      "visits": 17,
+      "total_hours": 57.0,
+      "poi": "📍 Subway",
+      "name": "北京地铁16号线"
+    },
+    {
+      "lat": 39.71801008893691,
+      "lon": 116.32262392118056,
+      "visits": 4,
+      "total_hours": 49.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.03303245,
+      "lon": 116.34761773333332,
+      "visits": 2,
+      "total_hours": 45.3,
+      "poi": "🏫 Scuola",
+      "name": "北京市第二十中学附属实验学校"
+    },
+    {
+      "lat": 39.9873683,
+      "lon": 116.3634716,
+      "visits": 3,
+      "total_hours": 41.9,
+      "poi": "🚉 Banchina",
+      "name": "志新桥北"
+    },
+    {
+      "lat": 40.01593194,
+      "lon": 116.25192294000001,
+      "visits": 1,
+      "total_hours": 39.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 149,
+      "🌙 Notte (0-6)": 140,
+      "☀️ Pomeriggio (12-18)": 16,
+      "🌆 Sera (18-24)": 2
+    },
+    "day_of_week": {
+      "Monday": 51,
+      "Tuesday": 33,
+      "Wednesday": 41,
+      "Thursday": 67,
+      "Friday": 58,
+      "Saturday": 35,
+      "Sunday": 22
+    },
+    "hour_distribution": {
+      "8": 28,
+      "1": 28,
+      "2": 24,
+      "10": 21,
+      "0": 15,
+      "3": 30,
+      "9": 16,
+      "11": 30,
+      "5": 18,
+      "7": 32,
+      "6": 22,
+      "13": 1,
+      "12": 13,
+      "4": 25,
+      "17": 1,
+      "21": 1,
+      "14": 1,
+      "23": 1
+    },
+    "total_visits": 307
+  }
+}

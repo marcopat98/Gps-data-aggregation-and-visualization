@@ -1,0 +1,140 @@
+{
+  "user_id": "011",
+  "total_gps_points": 90803,
+  "active_days": 55,
+  "date_range": [
+    "2008-09-26 10:44:08",
+    "2008-12-14 11:44:50"
+  ],
+  "total_stay_points": 185,
+  "unique_locations": 53,
+  "top_pois": {
+    "❓ Sconosciuto": 106,
+    "🅿️ Parcheggio": 44,
+    "📍 Subway": 8,
+    "🏫 Scuola": 6,
+    "🚏 Fermata": 4,
+    "🎓 Università": 3,
+    "☕ Caffè": 2,
+    "🌳 Parco": 2,
+    "💈 Parrucchiere": 1,
+    "🏨 Hotel": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.9790435955,
+      "lon": 116.3600627896743,
+      "visits": 44,
+      "total_hours": 895.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98477918305693,
+      "lon": 116.35337683566176,
+      "visits": 44,
+      "total_hours": 360.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.93658600303031,
+      "lon": 116.34844435999999,
+      "visits": 25,
+      "total_hours": 290.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.858900750000004,
+      "lon": 116.4071840609375,
+      "visits": 7,
+      "total_hours": 112.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.983295,
+      "lon": 116.3421849,
+      "visits": 1,
+      "total_hours": 18.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97322631666666,
+      "lon": 116.36373493333333,
+      "visits": 1,
+      "total_hours": 17.2,
+      "poi": "📍 Subway",
+      "name": "北京地铁19号线"
+    },
+    {
+      "lat": 39.91107084166667,
+      "lon": 116.34976555316457,
+      "visits": 3,
+      "total_hours": 13.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9985349,
+      "lon": 116.365945,
+      "visits": 1,
+      "total_hours": 12.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98021208318585,
+      "lon": 116.35626039411764,
+      "visits": 3,
+      "total_hours": 12.5,
+      "poi": "🏫 Scuola",
+      "name": "北京医学院附属中学"
+    },
+    {
+      "lat": 40.21590605555556,
+      "lon": 116.47354163333335,
+      "visits": 1,
+      "total_hours": 9.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 23,
+      "🌙 Notte (0-6)": 37,
+      "🌅 Mattina (6-12)": 96,
+      "🌆 Sera (18-24)": 26
+    },
+    "day_of_week": {
+      "Monday": 23,
+      "Tuesday": 17,
+      "Wednesday": 25,
+      "Thursday": 20,
+      "Friday": 33,
+      "Saturday": 30,
+      "Sunday": 34
+    },
+    "hour_distribution": {
+      "13": 8,
+      "3": 9,
+      "4": 9,
+      "10": 17,
+      "9": 23,
+      "11": 14,
+      "8": 20,
+      "6": 11,
+      "7": 11,
+      "12": 15,
+      "2": 5,
+      "5": 8,
+      "23": 26,
+      "0": 4,
+      "1": 2
+    },
+    "total_visits": 182
+  }
+}

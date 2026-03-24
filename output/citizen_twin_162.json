@@ -1,0 +1,129 @@
+{
+  "user_id": "162",
+  "total_gps_points": 339,
+  "active_days": 9,
+  "date_range": [
+    "2007-08-01 00:09:58",
+    "2007-08-10 01:56:05"
+  ],
+  "total_stay_points": 18,
+  "unique_locations": 11,
+  "top_pois": {
+    "❓ Sconosciuto": 8,
+    "📍 Subway": 7,
+    "📍 Laundry": 3
+  },
+  "top_locations": [
+    {
+      "lat": 39.97536666666669,
+      "lon": 116.33058611111102,
+      "visits": 6,
+      "total_hours": 70.8,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.961833333333324,
+      "lon": 116.35042916666676,
+      "visits": 3,
+      "total_hours": 70.1,
+      "poi": "📍 Laundry",
+      "name": "—"
+    },
+    {
+      "lat": 39.098266666666646,
+      "lon": 117.1906416666665,
+      "visits": 1,
+      "total_hours": 25.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.0903,
+      "lon": 117.179633333333,
+      "visits": 1,
+      "total_hours": 21.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.09849583333333,
+      "lon": 117.13239166666649,
+      "visits": 1,
+      "total_hours": 17.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9762166666667,
+      "lon": 116.333533333333,
+      "visits": 1,
+      "total_hours": 2.2,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.0919666666667,
+      "lon": 117.17965,
+      "visits": 1,
+      "total_hours": 1.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0,
+      "lon": 115.0,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.10309999999998,
+      "lon": 117.16579000000009,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.118594444444454,
+      "lon": 117.204911111111,
+      "visits": 1,
+      "total_hours": 0.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 5,
+      "🌅 Mattina (6-12)": 6,
+      "☀️ Pomeriggio (12-18)": 7
+    },
+    "day_of_week": {
+      "Monday": 2,
+      "Tuesday": 3,
+      "Wednesday": 1,
+      "Thursday": 4,
+      "Friday": 4,
+      "Saturday": 1,
+      "Sunday": 3
+    },
+    "hour_distribution": {
+      "0": 1,
+      "2": 2,
+      "11": 1,
+      "1": 2,
+      "13": 1,
+      "12": 2,
+      "14": 2,
+      "10": 3,
+      "16": 1,
+      "7": 1,
+      "15": 1,
+      "9": 1
+    },
+    "total_visits": 18
+  }
+}

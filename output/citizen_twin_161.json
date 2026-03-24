@@ -1,0 +1,110 @@
+{
+  "user_id": "161",
+  "total_gps_points": 799,
+  "active_days": 11,
+  "date_range": [
+    "2007-04-12 10:18:53",
+    "2007-04-28 13:50:26"
+  ],
+  "total_stay_points": 16,
+  "unique_locations": 8,
+  "top_pois": {
+    "❓ Sconosciuto": 8,
+    "🏪 Minimarket": 6,
+    "🅿️ Parcheggio": 1,
+    "📍 Subway": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.92712833333333,
+      "lon": 116.31569000000002,
+      "visits": 6,
+      "total_hours": 118.2,
+      "poi": "🏪 Minimarket",
+      "name": "7-Eleven"
+    },
+    {
+      "lat": 39.9342833333333,
+      "lon": 116.319866666667,
+      "visits": 1,
+      "total_hours": 97.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.936325,
+      "lon": 116.31967499999999,
+      "visits": 1,
+      "total_hours": 58.3,
+      "poi": "📍 Subway",
+      "name": "北京地铁9号线"
+    },
+    {
+      "lat": 39.975635714285715,
+      "lon": 116.33009880952389,
+      "visits": 4,
+      "total_hours": 47.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0413166666667,
+      "lon": 116.339433333333,
+      "visits": 1,
+      "total_hours": 47.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.964458333333354,
+      "lon": 116.31665000000001,
+      "visits": 1,
+      "total_hours": 11.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97041666666665,
+      "lon": 116.33260462962971,
+      "visits": 1,
+      "total_hours": 1.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97411666666666,
+      "lon": 116.3281166666666,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 8,
+      "🌙 Notte (0-6)": 6,
+      "🌅 Mattina (6-12)": 2
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 6,
+      "Wednesday": 1,
+      "Thursday": 3,
+      "Friday": 4,
+      "Saturday": 1,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "15": 2,
+      "13": 5,
+      "14": 1,
+      "2": 4,
+      "10": 1,
+      "6": 1,
+      "1": 1,
+      "4": 1
+    },
+    "total_visits": 16
+  }
+}

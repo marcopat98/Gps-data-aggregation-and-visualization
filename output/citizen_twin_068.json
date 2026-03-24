@@ -1,0 +1,149 @@
+{
+  "user_id": "068",
+  "total_gps_points": 937876,
+  "active_days": 297,
+  "date_range": [
+    "2008-09-14 13:03:08",
+    "2009-09-13 12:51:15"
+  ],
+  "total_stay_points": 1032,
+  "unique_locations": 159,
+  "top_pois": {
+    "🌳 Parco": 357,
+    "👶 Asilo": 285,
+    "❓ Sconosciuto": 227,
+    "🏥 Ospedale": 44,
+    "📍 Subway": 33,
+    "🚏 Fermata": 19,
+    "🏦 Banca": 14,
+    "🚉 Banchina": 8,
+    "🅿️ Parcheggio": 6,
+    "🏟️ Stadio": 4
+  },
+  "top_locations": [
+    {
+      "lat": 39.96944920143885,
+      "lon": 116.41969187999999,
+      "visits": 351,
+      "total_hours": 3730.6,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.99594459582309,
+      "lon": 116.41766607339449,
+      "visits": 285,
+      "total_hours": 3210.9,
+      "poi": "👶 Asilo",
+      "name": "—"
+    },
+    {
+      "lat": 39.93550172560976,
+      "lon": 116.42004430487806,
+      "visits": 41,
+      "total_hours": 137.6,
+      "poi": "🏥 Ospedale",
+      "name": "东直门医院"
+    },
+    {
+      "lat": 40.03450571153845,
+      "lon": 116.30137011636363,
+      "visits": 13,
+      "total_hours": 136.0,
+      "poi": "🏦 Banca",
+      "name": "中国农业银行"
+    },
+    {
+      "lat": 40.18212192537313,
+      "lon": 116.38576213953492,
+      "visits": 7,
+      "total_hours": 91.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.950387088235296,
+      "lon": 116.4192458736842,
+      "visits": 51,
+      "total_hours": 74.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98022189917582,
+      "lon": 116.41413870214218,
+      "visits": 24,
+      "total_hours": 48.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.989654122590835,
+      "lon": 116.41930049451712,
+      "visits": 10,
+      "total_hours": 45.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.526219322580648,
+      "lon": 114.29227866129033,
+      "visits": 5,
+      "total_hours": 45.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.89834860273972,
+      "lon": 116.34194292187499,
+      "visits": 7,
+      "total_hours": 44.4,
+      "poi": "🚏 Fermata",
+      "name": "天宁寺桥北"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 215,
+      "🌙 Notte (0-6)": 340,
+      "🌅 Mattina (6-12)": 429,
+      "🌆 Sera (18-24)": 42
+    },
+    "day_of_week": {
+      "Monday": 138,
+      "Tuesday": 142,
+      "Wednesday": 132,
+      "Thursday": 155,
+      "Friday": 185,
+      "Saturday": 129,
+      "Sunday": 145
+    },
+    "hour_distribution": {
+      "13": 58,
+      "3": 60,
+      "6": 51,
+      "12": 52,
+      "4": 47,
+      "7": 57,
+      "5": 49,
+      "8": 79,
+      "11": 73,
+      "14": 76,
+      "9": 85,
+      "1": 34,
+      "15": 20,
+      "16": 5,
+      "17": 4,
+      "19": 7,
+      "10": 84,
+      "0": 108,
+      "2": 42,
+      "23": 15,
+      "22": 8,
+      "20": 3,
+      "21": 6,
+      "18": 3
+    },
+    "total_visits": 1026
+  }
+}

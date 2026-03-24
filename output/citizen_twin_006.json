@@ -1,0 +1,140 @@
+{
+  "user_id": "006",
+  "total_gps_points": 31830,
+  "active_days": 25,
+  "date_range": [
+    "2008-10-23 06:59:39",
+    "2008-12-11 08:22:35"
+  ],
+  "total_stay_points": 66,
+  "unique_locations": 23,
+  "top_pois": {
+    "❓ Sconosciuto": 44,
+    "📍 Subway": 8,
+    "🌳 Parco": 5,
+    "🚉 Banchina": 4,
+    "📍 Razed": 1,
+    "🏛️ Ufficio Governativo": 1,
+    "📍 Post Box": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98122614285715,
+      "lon": 116.33955404347827,
+      "visits": 23,
+      "total_hours": 703.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.106378916666664,
+      "lon": 117.14313884615386,
+      "visits": 3,
+      "total_hours": 165.2,
+      "poi": "📍 Subway",
+      "name": "天津地铁6号线"
+    },
+    {
+      "lat": 39.982538312307696,
+      "lon": 116.34390133384615,
+      "visits": 2,
+      "total_hours": 84.7,
+      "poi": "🌳 Parco",
+      "name": "晨读园"
+    },
+    {
+      "lat": 39.979714124999994,
+      "lon": 116.34496533333333,
+      "visits": 7,
+      "total_hours": 84.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.983477500000006,
+      "lon": 116.34563466666665,
+      "visits": 9,
+      "total_hours": 41.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.999613,
+      "lon": 116.340057,
+      "visits": 1,
+      "total_hours": 16.1,
+      "poi": "🌳 Parco",
+      "name": "王庄公园（东区）"
+    },
+    {
+      "lat": 39.104158769230764,
+      "lon": 117.14280197435896,
+      "visits": 1,
+      "total_hours": 12.6,
+      "poi": "📍 Subway",
+      "name": "天津地铁6号线"
+    },
+    {
+      "lat": 40.221519862068966,
+      "lon": 116.23888262068967,
+      "visits": 1,
+      "total_hours": 6.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97589190845071,
+      "lon": 116.32754474647886,
+      "visits": 1,
+      "total_hours": 5.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.0906232,
+      "lon": 117.1435716,
+      "visits": 1,
+      "total_hours": 3.0,
+      "poi": "📍 Subway",
+      "name": "天津地铁6号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 34,
+      "☀️ Pomeriggio (12-18)": 16,
+      "🌙 Notte (0-6)": 11,
+      "🌆 Sera (18-24)": 3
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 2,
+      "Wednesday": 18,
+      "Thursday": 14,
+      "Friday": 5,
+      "Saturday": 9,
+      "Sunday": 12
+    },
+    "hour_distribution": {
+      "7": 9,
+      "12": 8,
+      "11": 9,
+      "1": 2,
+      "6": 4,
+      "9": 2,
+      "16": 3,
+      "22": 2,
+      "15": 2,
+      "10": 6,
+      "13": 2,
+      "18": 1,
+      "4": 5,
+      "8": 4,
+      "5": 1,
+      "0": 2,
+      "14": 1,
+      "3": 1
+    },
+    "total_visits": 64
+  }
+}

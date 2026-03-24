@@ -1,0 +1,129 @@
+{
+  "user_id": "121",
+  "total_gps_points": 5367,
+  "active_days": 5,
+  "date_range": [
+    "2009-10-04 09:51:25",
+    "2009-10-11 21:58:17"
+  ],
+  "total_stay_points": 12,
+  "unique_locations": 12,
+  "top_pois": {
+    "❓ Sconosciuto": 6,
+    "🥖 Panetteria": 1,
+    "📖 Libreria": 1,
+    "📍 Rail": 1,
+    "🔭 Punto Panoramico": 1,
+    "🅿️ Parcheggio": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.18109722222223,
+      "lon": 117.14407866666667,
+      "visits": 1,
+      "total_hours": 75.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97581552941176,
+      "lon": 116.36427599999999,
+      "visits": 1,
+      "total_hours": 38.9,
+      "poi": "🥖 Panetteria",
+      "name": "味多美"
+    },
+    {
+      "lat": 39.980855749999996,
+      "lon": 116.32964603125,
+      "visits": 1,
+      "total_hours": 26.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.19081256896553,
+      "lon": 117.10921418965518,
+      "visits": 1,
+      "total_hours": 22.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.906426384615386,
+      "lon": 116.37088007692306,
+      "visits": 1,
+      "total_hours": 5.0,
+      "poi": "📖 Libreria",
+      "name": "北京图书大厦"
+    },
+    {
+      "lat": 39.234857,
+      "lon": 117.150957,
+      "visits": 1,
+      "total_hours": 1.4,
+      "poi": "📍 Rail",
+      "name": "京津城际线"
+    },
+    {
+      "lat": 39.15325058129176,
+      "lon": 117.18047924498886,
+      "visits": 1,
+      "total_hours": 1.0,
+      "poi": "🔭 Punto Panoramico",
+      "name": "天津之眼"
+    },
+    {
+      "lat": 39.9052116596306,
+      "lon": 116.39149164643798,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.19889807954546,
+      "lon": 117.11632776136362,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.13617136329588,
+      "lon": 117.20383723595506,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 5,
+      "🌆 Sera (18-24)": 2,
+      "☀️ Pomeriggio (12-18)": 5
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 3,
+      "Friday": 1,
+      "Saturday": 0,
+      "Sunday": 5
+    },
+    "hour_distribution": {
+      "11": 3,
+      "21": 1,
+      "18": 1,
+      "16": 2,
+      "17": 1,
+      "10": 2,
+      "14": 1,
+      "12": 1
+    },
+    "total_visits": 12
+  }
+}

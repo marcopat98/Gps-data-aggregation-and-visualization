@@ -1,0 +1,115 @@
+{
+  "user_id": "152",
+  "total_gps_points": 9784,
+  "active_days": 2,
+  "date_range": [
+    "2008-08-22 00:52:05",
+    "2008-08-23 14:00:04"
+  ],
+  "total_stay_points": 13,
+  "unique_locations": 8,
+  "top_pois": {
+    "📍 Photo": 5,
+    "📍 Pitch": 1,
+    "🚏 Fermata": 1,
+    "🌳 Parco": 1,
+    "❓ Sconosciuto": 1,
+    "📚 Libreria": 1,
+    "📍 Repair": 1,
+    "🍽️ Ristorante": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.0087925576923,
+      "lon": 116.32048321276596,
+      "visits": 5,
+      "total_hours": 17.8,
+      "poi": "📍 Photo",
+      "name": "嘉艺摄影工作室"
+    },
+    {
+      "lat": 40.049425240000005,
+      "lon": 116.28087491000002,
+      "visits": 1,
+      "total_hours": 9.1,
+      "poi": "📍 Pitch",
+      "name": "—"
+    },
+    {
+      "lat": 39.94034036702127,
+      "lon": 116.3473208829787,
+      "visits": 1,
+      "total_hours": 1.5,
+      "poi": "🚏 Fermata",
+      "name": "西直门"
+    },
+    {
+      "lat": 40.002396526315785,
+      "lon": 116.31613315789474,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.981672325925935,
+      "lon": 116.30852378148148,
+      "visits": 1,
+      "total_hours": 0.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00327191059603,
+      "lon": 116.31843053973509,
+      "visits": 1,
+      "total_hours": 0.6,
+      "poi": "📚 Libreria",
+      "name": "清华大学图书馆"
+    },
+    {
+      "lat": 40.00659896875,
+      "lon": 116.31886361607143,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "📍 Repair",
+      "name": "小桥修车店"
+    },
+    {
+      "lat": 40.005502101167316,
+      "lon": 116.31663064202334,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🍽️ Ristorante",
+      "name": "观畴园餐厅（万人大食堂）"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 2,
+      "🌙 Notte (0-6)": 4,
+      "🌅 Mattina (6-12)": 6
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 3,
+      "Saturday": 9,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "13": 1,
+      "3": 2,
+      "5": 1,
+      "7": 2,
+      "9": 1,
+      "1": 1,
+      "12": 1,
+      "11": 1,
+      "10": 2
+    },
+    "total_visits": 12
+  }
+}

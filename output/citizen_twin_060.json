@@ -1,0 +1,42 @@
+{
+  "user_id": "060",
+  "total_gps_points": 17,
+  "active_days": 2,
+  "date_range": [
+    "2007-08-18 04:26:05",
+    "2007-08-20 01:59:13"
+  ],
+  "total_stay_points": 1,
+  "unique_locations": 1,
+  "top_pois": {
+    "🎓 Università": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98172037037037,
+      "lon": 116.328698148148,
+      "visits": 1,
+      "total_hours": 45.4,
+      "poi": "🎓 Università",
+      "name": "中国科学院大学（中关村校区）"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 1,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "4": 1
+    },
+    "total_visits": 1
+  }
+}

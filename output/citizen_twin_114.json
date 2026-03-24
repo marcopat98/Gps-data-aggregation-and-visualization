@@ -1,0 +1,71 @@
+{
+  "user_id": "114",
+  "total_gps_points": 12332,
+  "active_days": 16,
+  "date_range": [
+    "2007-10-19 05:24:29",
+    "2010-06-09 01:42:08"
+  ],
+  "total_stay_points": 24,
+  "unique_locations": 3,
+  "top_pois": {
+    "❓ Sconosciuto": 12,
+    "🚉 Banchina": 12
+  },
+  "top_locations": [
+    {
+      "lat": 39.98448333333335,
+      "lon": 116.182066666667,
+      "visits": 1,
+      "total_hours": 22422.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97564799999999,
+      "lon": 116.33094159999999,
+      "visits": 11,
+      "total_hours": 435.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9426134375,
+      "lon": 116.19632924015471,
+      "visits": 12,
+      "total_hours": 260.2,
+      "poi": "🚉 Banchina",
+      "name": "西下庄东"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 4,
+      "🌙 Notte (0-6)": 10,
+      "☀️ Pomeriggio (12-18)": 10
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 5,
+      "Wednesday": 3,
+      "Thursday": 3,
+      "Friday": 5,
+      "Saturday": 4,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "7": 1,
+      "2": 5,
+      "1": 4,
+      "5": 1,
+      "6": 1,
+      "13": 4,
+      "12": 3,
+      "15": 1,
+      "10": 1,
+      "14": 2,
+      "11": 1
+    },
+    "total_visits": 24
+  }
+}

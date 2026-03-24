@@ -1,0 +1,91 @@
+{
+  "user_id": "109",
+  "total_gps_points": 595,
+  "active_days": 3,
+  "date_range": [
+    "2007-11-30 14:36:17",
+    "2007-12-03 16:38:30"
+  ],
+  "total_stay_points": 6,
+  "unique_locations": 6,
+  "top_pois": {
+    "❓ Sconosciuto": 3,
+    "🚏 Fermata": 1,
+    "🏥 Ospedale": 1,
+    "🅿️ Parcheggio": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.10644329285714,
+      "lon": 116.54252016428573,
+      "visits": 1,
+      "total_hours": 46.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9866366,
+      "lon": 116.3765449,
+      "visits": 1,
+      "total_hours": 11.1,
+      "poi": "🚏 Fermata",
+      "name": "健翔桥东"
+    },
+    {
+      "lat": 39.9359397375,
+      "lon": 116.34900723749999,
+      "visits": 1,
+      "total_hours": 8.6,
+      "poi": "🏥 Ospedale",
+      "name": "北京大学人民医院"
+    },
+    {
+      "lat": 39.97762575,
+      "lon": 116.32975325,
+      "visits": 1,
+      "total_hours": 2.9,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.9778833,
+      "lon": 116.4815866,
+      "visits": 1,
+      "total_hours": 0.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975691033333334,
+      "lon": 116.33115826666669,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 3,
+      "🌅 Mattina (6-12)": 1,
+      "☀️ Pomeriggio (12-18)": 2
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 4,
+      "Saturday": 0,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "20": 2,
+      "7": 1,
+      "14": 1,
+      "19": 1,
+      "17": 1
+    },
+    "total_visits": 6
+  }
+}

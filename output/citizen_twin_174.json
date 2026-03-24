@@ -1,0 +1,143 @@
+{
+  "user_id": "174",
+  "total_gps_points": 7305,
+  "active_days": 67,
+  "date_range": [
+    "2007-11-29 09:39:27",
+    "2008-08-15 13:32:28"
+  ],
+  "total_stay_points": 165,
+  "unique_locations": 63,
+  "top_pois": {
+    "❓ Sconosciuto": 86,
+    "🅿️ Parcheggio": 38,
+    "🌳 Parco": 13,
+    "📍 Subway": 7,
+    "🌺 Giardino": 6,
+    "🍽️ Ristorante": 3,
+    "🏫 Scuola": 3,
+    "🚉 Banchina": 1,
+    "📍 Research Institute": 1,
+    "🏨 Hotel": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97029090909091,
+      "lon": 116.30334027777785,
+      "visits": 37,
+      "total_hours": 1725.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.96781666666665,
+      "lon": 116.30945208333347,
+      "visits": 10,
+      "total_hours": 979.8,
+      "poi": "🌳 Parco",
+      "name": "教二草坪"
+    },
+    {
+      "lat": 39.9835858173077,
+      "lon": 116.30674230769242,
+      "visits": 4,
+      "total_hours": 597.2,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.907575,
+      "lon": 116.30253958333326,
+      "visits": 1,
+      "total_hours": 498.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97012333333335,
+      "lon": 116.3079233333334,
+      "visits": 1,
+      "total_hours": 377.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97264285714283,
+      "lon": 116.3,
+      "visits": 3,
+      "total_hours": 229.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 32.92392777777777,
+      "lon": 117.38738725490212,
+      "visits": 7,
+      "total_hours": 212.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975467424242424,
+      "lon": 116.32919015151514,
+      "visits": 3,
+      "total_hours": 194.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.974687499999995,
+      "lon": 116.30541041666675,
+      "visits": 3,
+      "total_hours": 178.7,
+      "poi": "🍽️ Ristorante",
+      "name": "紫光园"
+    },
+    {
+      "lat": 39.98091666666665,
+      "lon": 116.3102166666665,
+      "visits": 1,
+      "total_hours": 140.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 75,
+      "🌙 Notte (0-6)": 52,
+      "☀️ Pomeriggio (12-18)": 31,
+      "🌆 Sera (18-24)": 4
+    },
+    "day_of_week": {
+      "Monday": 18,
+      "Tuesday": 7,
+      "Wednesday": 24,
+      "Thursday": 18,
+      "Friday": 27,
+      "Saturday": 45,
+      "Sunday": 23
+    },
+    "hour_distribution": {
+      "6": 12,
+      "3": 8,
+      "2": 4,
+      "10": 16,
+      "14": 5,
+      "5": 17,
+      "13": 12,
+      "12": 10,
+      "7": 10,
+      "8": 12,
+      "9": 13,
+      "0": 9,
+      "15": 4,
+      "11": 12,
+      "4": 10,
+      "1": 4,
+      "23": 3,
+      "22": 1
+    },
+    "total_visits": 162
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "user_id": "170",
+  "total_gps_points": 4377,
+  "active_days": 5,
+  "date_range": [
+    "2008-04-28 11:27:04",
+    "2008-05-21 02:02:01"
+  ],
+  "total_stay_points": 4,
+  "unique_locations": 3,
+  "top_pois": {
+    "❓ Sconosciuto": 3,
+    "🏨 Hotel": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.975842593849414,
+      "lon": 116.33111631124072,
+      "visits": 2,
+      "total_hours": 359.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97490152380953,
+      "lon": 116.33290945238095,
+      "visits": 1,
+      "total_hours": 167.3,
+      "poi": "🏨 Hotel",
+      "name": "厦门商务会馆"
+    },
+    {
+      "lat": 40.07173135789473,
+      "lon": 116.31329253684211,
+      "visits": 1,
+      "total_hours": 13.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 3,
+      "🌅 Mattina (6-12)": 1
+    },
+    "day_of_week": {
+      "Monday": 2,
+      "Tuesday": 1,
+      "Wednesday": 1,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "2": 2,
+      "1": 1,
+      "11": 1
+    },
+    "total_visits": 4
+  }
+}

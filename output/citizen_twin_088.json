@@ -1,0 +1,138 @@
+{
+  "user_id": "088",
+  "total_gps_points": 27030,
+  "active_days": 17,
+  "date_range": [
+    "2008-09-26 10:44:08",
+    "2008-10-12 08:11:36"
+  ],
+  "total_stay_points": 52,
+  "unique_locations": 20,
+  "top_pois": {
+    "❓ Sconosciuto": 32,
+    "🏥 Ospedale": 6,
+    "📍 Subway": 5,
+    "🚏 Fermata": 2,
+    "🏫 Scuola": 1,
+    "💪 Fitness": 1,
+    "🌳 Parco": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.858900750000004,
+      "lon": 116.4071840609375,
+      "visits": 7,
+      "total_hours": 112.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97834568916667,
+      "lon": 116.36000446047011,
+      "visits": 8,
+      "total_hours": 68.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.984650385535716,
+      "lon": 116.3533946905261,
+      "visits": 10,
+      "total_hours": 64.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93624074545454,
+      "lon": 116.34834495849006,
+      "visits": 6,
+      "total_hours": 58.2,
+      "poi": "🏥 Ospedale",
+      "name": "北京大学人民医院"
+    },
+    {
+      "lat": 39.983295,
+      "lon": 116.3421849,
+      "visits": 1,
+      "total_hours": 18.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98005362058823,
+      "lon": 116.35626039411764,
+      "visits": 1,
+      "total_hours": 11.5,
+      "poi": "🏫 Scuola",
+      "name": "北京医学院附属中学"
+    },
+    {
+      "lat": 40.064403713419914,
+      "lon": 116.40703206190476,
+      "visits": 1,
+      "total_hours": 8.4,
+      "poi": "🚏 Fermata",
+      "name": "地铁天通苑南站"
+    },
+    {
+      "lat": 39.93406373108109,
+      "lon": 116.34983383152287,
+      "visits": 2,
+      "total_hours": 6.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90832461852273,
+      "lon": 116.36758974715909,
+      "visits": 2,
+      "total_hours": 3.2,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.86432174796749,
+      "lon": 116.41525132764225,
+      "visits": 1,
+      "total_hours": 1.8,
+      "poi": "📍 Subway",
+      "name": "北京地铁14号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 11,
+      "🌙 Notte (0-6)": 11,
+      "🌅 Mattina (6-12)": 21,
+      "🌆 Sera (18-24)": 6
+    },
+    "day_of_week": {
+      "Monday": 7,
+      "Tuesday": 3,
+      "Wednesday": 9,
+      "Thursday": 2,
+      "Friday": 8,
+      "Saturday": 10,
+      "Sunday": 10
+    },
+    "hour_distribution": {
+      "12": 6,
+      "13": 5,
+      "4": 3,
+      "11": 5,
+      "3": 1,
+      "10": 6,
+      "9": 5,
+      "2": 4,
+      "8": 3,
+      "23": 6,
+      "0": 1,
+      "5": 1,
+      "1": 1,
+      "7": 1,
+      "6": 1
+    },
+    "total_visits": 49
+  }
+}

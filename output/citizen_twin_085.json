@@ -1,0 +1,149 @@
+{
+  "user_id": "085",
+  "total_gps_points": 601871,
+  "active_days": 294,
+  "date_range": [
+    "2008-02-13 13:56:47",
+    "2009-09-28 14:28:04"
+  ],
+  "total_stay_points": 737,
+  "unique_locations": 161,
+  "top_pois": {
+    "❓ Sconosciuto": 540,
+    "📚 Libreria": 51,
+    "🏥 Ospedale": 38,
+    "📍 Subway": 21,
+    "🚉 Banchina": 16,
+    "🚏 Fermata": 12,
+    "🌳 Parco": 11,
+    "🏬 Centro Commerciale": 7,
+    "🎡 Attrazione": 5,
+    "🎓 Università": 5
+  },
+  "top_locations": [
+    {
+      "lat": 39.9806266,
+      "lon": 116.32913056,
+      "visits": 259,
+      "total_hours": 7346.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97819174999999,
+      "lon": 116.30969484126985,
+      "visits": 3,
+      "total_hours": 1106.1,
+      "poi": "🎡 Attrazione",
+      "name": "黄庄双关帝庙"
+    },
+    {
+      "lat": 39.899387225,
+      "lon": 116.3405287624226,
+      "visits": 70,
+      "total_hours": 841.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.065766703869045,
+      "lon": 116.40549945454545,
+      "visits": 64,
+      "total_hours": 718.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90427356875,
+      "lon": 116.33436868928572,
+      "visits": 36,
+      "total_hours": 556.6,
+      "poi": "🏥 Ospedale",
+      "name": "首都医科大学附属复兴医院"
+    },
+    {
+      "lat": 39.97538216666666,
+      "lon": 116.33656994444443,
+      "visits": 1,
+      "total_hours": 544.0,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.86460984210527,
+      "lon": 116.34677931707317,
+      "visits": 51,
+      "total_hours": 474.2,
+      "poi": "📚 Libreria",
+      "name": "—"
+    },
+    {
+      "lat": 39.939960821581195,
+      "lon": 116.3005685945378,
+      "visits": 22,
+      "total_hours": 461.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0978816,
+      "lon": 115.2802783,
+      "visits": 1,
+      "total_hours": 166.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.94855346999999,
+      "lon": 116.30313412000001,
+      "visits": 1,
+      "total_hours": 119.6,
+      "poi": "📍 Subway",
+      "name": "北京地铁16号线"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 274,
+      "🌆 Sera (18-24)": 93,
+      "☀️ Pomeriggio (12-18)": 105,
+      "🌙 Notte (0-6)": 261
+    },
+    "day_of_week": {
+      "Monday": 97,
+      "Tuesday": 95,
+      "Wednesday": 131,
+      "Thursday": 109,
+      "Friday": 105,
+      "Saturday": 114,
+      "Sunday": 82
+    },
+    "hour_distribution": {
+      "6": 25,
+      "7": 39,
+      "22": 7,
+      "14": 23,
+      "21": 6,
+      "0": 44,
+      "3": 44,
+      "5": 40,
+      "13": 26,
+      "1": 49,
+      "10": 65,
+      "11": 55,
+      "4": 41,
+      "8": 33,
+      "12": 35,
+      "9": 57,
+      "15": 14,
+      "17": 6,
+      "18": 3,
+      "20": 2,
+      "23": 73,
+      "2": 43,
+      "16": 1,
+      "19": 2
+    },
+    "total_visits": 733
+  }
+}

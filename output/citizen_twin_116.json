@@ -1,0 +1,51 @@
+{
+  "user_id": "116",
+  "total_gps_points": 2514,
+  "active_days": 3,
+  "date_range": [
+    "2011-08-02 09:20:37",
+    "2011-08-05 09:41:50"
+  ],
+  "total_stay_points": 2,
+  "unique_locations": 2,
+  "top_pois": {
+    "❓ Sconosciuto": 1,
+    "📍 Courthouse": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97901145364286,
+      "lon": 116.30457679653063,
+      "visits": 1,
+      "total_hours": 47.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97755130223529,
+      "lon": 116.3051993356667,
+      "visits": 1,
+      "total_hours": 23.7,
+      "poi": "📍 Courthouse",
+      "name": "北京市海淀区人民法院"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 2
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 1,
+      "Wednesday": 1,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "9": 2
+    },
+    "total_visits": 2
+  }
+}

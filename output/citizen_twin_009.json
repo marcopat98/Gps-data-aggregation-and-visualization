@@ -1,0 +1,138 @@
+{
+  "user_id": "009",
+  "total_gps_points": 84616,
+  "active_days": 38,
+  "date_range": [
+    "2008-10-24 10:15:35",
+    "2008-12-14 11:18:09"
+  ],
+  "total_stay_points": 133,
+  "unique_locations": 16,
+  "top_pois": {
+    "❓ Sconosciuto": 62,
+    "🚉 Banchina": 53,
+    "🌺 Giardino": 7,
+    "🚏 Fermata": 6,
+    "🅿️ Parcheggio": 2,
+    "🌳 Parco": 1,
+    "📍 Razed": 1,
+    "📍 Subway Entrance": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.00279713362069,
+      "lon": 116.3437597878788,
+      "visits": 59,
+      "total_hours": 920.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99556295265151,
+      "lon": 116.32846740802798,
+      "visits": 52,
+      "total_hours": 227.6,
+      "poi": "🚉 Banchina",
+      "name": "西王庄小区"
+    },
+    {
+      "lat": 40.005211,
+      "lon": 116.34403075,
+      "visits": 1,
+      "total_hours": 9.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9915590860215,
+      "lon": 116.33268067796611,
+      "visits": 5,
+      "total_hours": 5.9,
+      "poi": "🚏 Fermata",
+      "name": "地铁五道口站"
+    },
+    {
+      "lat": 39.99916833333334,
+      "lon": 116.33689155555557,
+      "visits": 1,
+      "total_hours": 5.8,
+      "poi": "🌳 Parco",
+      "name": "王庄公园（西区）"
+    },
+    {
+      "lat": 39.9600338030303,
+      "lon": 116.35896667455623,
+      "visits": 5,
+      "total_hours": 4.4,
+      "poi": "🌺 Giardino",
+      "name": "五四纪念广场"
+    },
+    {
+      "lat": 39.995761,
+      "lon": 116.332474,
+      "visits": 1,
+      "total_hours": 3.5,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 40.00052742857143,
+      "lon": 116.33130357142856,
+      "visits": 1,
+      "total_hours": 3.4,
+      "poi": "📍 Razed",
+      "name": "京包线"
+    },
+    {
+      "lat": 40.00494192105264,
+      "lon": 116.3409825,
+      "visits": 1,
+      "total_hours": 2.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9852746923077,
+      "lon": 116.32126958974361,
+      "visits": 1,
+      "total_hours": 1.6,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 63,
+      "🌙 Notte (0-6)": 58,
+      "☀️ Pomeriggio (12-18)": 12
+    },
+    "day_of_week": {
+      "Monday": 17,
+      "Tuesday": 15,
+      "Wednesday": 20,
+      "Thursday": 16,
+      "Friday": 16,
+      "Saturday": 28,
+      "Sunday": 21
+    },
+    "hour_distribution": {
+      "11": 26,
+      "5": 10,
+      "10": 19,
+      "12": 5,
+      "2": 2,
+      "9": 2,
+      "6": 7,
+      "13": 4,
+      "15": 1,
+      "14": 2,
+      "7": 4,
+      "8": 5,
+      "0": 21,
+      "4": 21,
+      "3": 2,
+      "1": 2
+    },
+    "total_visits": 133
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "user_id": "079",
+  "total_gps_points": 11243,
+  "active_days": 17,
+  "date_range": [
+    "2010-05-24 12:27:28",
+    "2010-06-16 11:13:16"
+  ],
+  "total_stay_points": 24,
+  "unique_locations": 9,
+  "top_pois": {
+    "📍 Subway": 10,
+    "🏨 Hotel": 7,
+    "❓ Sconosciuto": 4,
+    "🅿️ Parcheggio": 1,
+    "🌳 Parco": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.879964,
+      "lon": 116.3909144285714,
+      "visits": 7,
+      "total_hours": 187.8,
+      "poi": "🏨 Hotel",
+      "name": "瑞洁宾舍酒店"
+    },
+    {
+      "lat": 39.975460873529414,
+      "lon": 116.33088956249999,
+      "visits": 8,
+      "total_hours": 187.3,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.98864247368421,
+      "lon": 116.35838573684211,
+      "visits": 3,
+      "total_hours": 64.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90968158333333,
+      "lon": 116.3521475,
+      "visits": 1,
+      "total_hours": 39.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.90529561538462,
+      "lon": 116.38174892307691,
+      "visits": 1,
+      "total_hours": 22.2,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.878894142857135,
+      "lon": 116.392903,
+      "visits": 1,
+      "total_hours": 13.1,
+      "poi": "📍 Subway",
+      "name": "北京地铁8号线"
+    },
+    {
+      "lat": 39.903697909090916,
+      "lon": 116.45399563636362,
+      "visits": 1,
+      "total_hours": 10.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.89856566666666,
+      "lon": 116.63443816666667,
+      "visits": 1,
+      "total_hours": 9.1,
+      "poi": "📍 Subway",
+      "name": "北京地铁八通线"
+    },
+    {
+      "lat": 39.9066025,
+      "lon": 116.46843099999998,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "🚉 Banchina",
+      "name": "八王坟西"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 6,
+      "🌅 Mattina (6-12)": 6,
+      "🌙 Notte (0-6)": 12
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 4,
+      "Wednesday": 2,
+      "Thursday": 5,
+      "Friday": 2,
+      "Saturday": 4,
+      "Sunday": 3
+    },
+    "hour_distribution": {
+      "13": 4,
+      "11": 3,
+      "9": 1,
+      "2": 5,
+      "1": 2,
+      "4": 3,
+      "3": 1,
+      "8": 2,
+      "14": 1,
+      "12": 1,
+      "5": 1
+    },
+    "total_visits": 24
+  }
+}

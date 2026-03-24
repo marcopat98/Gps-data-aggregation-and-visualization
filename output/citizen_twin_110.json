@@ -1,0 +1,141 @@
+{
+  "user_id": "110",
+  "total_gps_points": 5520,
+  "active_days": 19,
+  "date_range": [
+    "2007-11-30 14:37:34",
+    "2008-03-20 10:27:22"
+  ],
+  "total_stay_points": 51,
+  "unique_locations": 32,
+  "top_pois": {
+    "❓ Sconosciuto": 12,
+    "🌺 Giardino": 10,
+    "🚏 Fermata": 4,
+    "🏦 Banca": 3,
+    "☕ Caffè": 3,
+    "⛽ Distributore": 3,
+    "🏛️ Ufficio Governativo": 3,
+    "🏥 Ospedale": 2,
+    "🍽️ Ristorante": 2,
+    "📍 Subway": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.98903904583333,
+      "lon": 116.30928754062501,
+      "visits": 9,
+      "total_hours": 956.5,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.98585132727272,
+      "lon": 116.29988405333332,
+      "visits": 3,
+      "total_hours": 431.2,
+      "poi": "🏦 Banca",
+      "name": "中国银行"
+    },
+    {
+      "lat": 39.989067000000006,
+      "lon": 116.30597364444445,
+      "visits": 1,
+      "total_hours": 405.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9383116,
+      "lon": 116.4066733,
+      "visits": 1,
+      "total_hours": 199.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975952535000005,
+      "lon": 116.31047412,
+      "visits": 2,
+      "total_hours": 161.3,
+      "poi": "🏥 Ospedale",
+      "name": "海淀医院"
+    },
+    {
+      "lat": 39.98673494516129,
+      "lon": 116.30182316935485,
+      "visits": 1,
+      "total_hours": 159.0,
+      "poi": "☕ Caffè",
+      "name": "泊星地咖啡馆"
+    },
+    {
+      "lat": 39.991559949999996,
+      "lon": 116.29947665,
+      "visits": 1,
+      "total_hours": 73.2,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.9569483,
+      "lon": 116.1821349,
+      "visits": 1,
+      "total_hours": 66.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9759719,
+      "lon": 116.32987378,
+      "visits": 3,
+      "total_hours": 65.4,
+      "poi": "⛽ Distributore",
+      "name": "—"
+    },
+    {
+      "lat": 39.926261600000004,
+      "lon": 116.4112166,
+      "visits": 1,
+      "total_hours": 41.6,
+      "poi": "🏛️ Ufficio Governativo",
+      "name": "东四社会治理支持中心"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 20,
+      "☀️ Pomeriggio (12-18)": 23,
+      "🌙 Notte (0-6)": 2,
+      "🌅 Mattina (6-12)": 5
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 4,
+      "Wednesday": 6,
+      "Thursday": 1,
+      "Friday": 12,
+      "Saturday": 25,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "18": 8,
+      "14": 5,
+      "15": 5,
+      "17": 3,
+      "19": 4,
+      "4": 1,
+      "16": 5,
+      "21": 5,
+      "10": 2,
+      "11": 1,
+      "13": 2,
+      "20": 3,
+      "0": 1,
+      "8": 1,
+      "12": 3,
+      "9": 1
+    },
+    "total_visits": 50
+  }
+}

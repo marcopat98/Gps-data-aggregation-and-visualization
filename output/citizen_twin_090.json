@@ -1,0 +1,113 @@
+{
+  "user_id": "090",
+  "total_gps_points": 320,
+  "active_days": 6,
+  "date_range": [
+    "2007-07-22 00:03:41",
+    "2007-07-29 05:05:46"
+  ],
+  "total_stay_points": 13,
+  "unique_locations": 8,
+  "top_pois": {
+    "❓ Sconosciuto": 6,
+    "🎓 Università": 4,
+    "🚉 Banchina": 1,
+    "🍽️ Ristorante": 1,
+    "🌺 Giardino": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.975408333333334,
+      "lon": 116.3309666666665,
+      "visits": 4,
+      "total_hours": 66.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99131666666667,
+      "lon": 116.33579583333325,
+      "visits": 3,
+      "total_hours": 62.6,
+      "poi": "🎓 Università",
+      "name": "中国地质大学（北京）"
+    },
+    {
+      "lat": 39.93865,
+      "lon": 116.34945,
+      "visits": 1,
+      "total_hours": 20.1,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.9855666666667,
+      "lon": 116.334383333333,
+      "visits": 1,
+      "total_hours": 12.6,
+      "poi": "🎓 Università",
+      "name": "中国地质大学（北京）"
+    },
+    {
+      "lat": 39.9908833333333,
+      "lon": 116.339316666667,
+      "visits": 1,
+      "total_hours": 2.8,
+      "poi": "🍽️ Ristorante",
+      "name": "餐饮中心"
+    },
+    {
+      "lat": 39.880172222222235,
+      "lon": 116.50928888888866,
+      "visits": 1,
+      "total_hours": 2.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99171851851851,
+      "lon": 116.320737037037,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00480416666667,
+      "lon": 116.32328333333325,
+      "visits": 1,
+      "total_hours": 0.5,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 7,
+      "🌅 Mattina (6-12)": 3,
+      "☀️ Pomeriggio (12-18)": 3
+    },
+    "day_of_week": {
+      "Monday": 4,
+      "Tuesday": 1,
+      "Wednesday": 0,
+      "Thursday": 4,
+      "Friday": 2,
+      "Saturday": 0,
+      "Sunday": 2
+    },
+    "hour_distribution": {
+      "1": 3,
+      "6": 1,
+      "5": 2,
+      "13": 1,
+      "12": 1,
+      "14": 1,
+      "2": 1,
+      "3": 1,
+      "11": 1,
+      "10": 1
+    },
+    "total_visits": 13
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "user_id": "107",
+  "total_gps_points": 199,
+  "active_days": 3,
+  "date_range": [
+    "2007-10-02 07:33:29",
+    "2007-10-07 01:28:16"
+  ],
+  "total_stay_points": 4,
+  "unique_locations": 2,
+  "top_pois": {
+    "❓ Sconosciuto": 3,
+    "🌳 Parco": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.97360714285714,
+      "lon": 116.33867424242418,
+      "visits": 3,
+      "total_hours": 109.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98270444444445,
+      "lon": 116.34406333333327,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🌳 Parco",
+      "name": "晨读园"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 3,
+      "☀️ Pomeriggio (12-18)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 2,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 2,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "9": 1,
+      "8": 2,
+      "12": 1
+    },
+    "total_visits": 4
+  }
+}

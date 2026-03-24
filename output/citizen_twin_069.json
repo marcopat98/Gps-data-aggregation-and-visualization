@@ -1,0 +1,139 @@
+{
+  "user_id": "069",
+  "total_gps_points": 16469,
+  "active_days": 9,
+  "date_range": [
+    "2008-04-30 07:10:22",
+    "2008-06-27 06:00:35"
+  ],
+  "total_stay_points": 34,
+  "unique_locations": 26,
+  "top_pois": {
+    "❓ Sconosciuto": 20,
+    "🎡 Attrazione": 3,
+    "🌳 Parco": 2,
+    "🏧 ATM": 1,
+    "🏫 Scuola": 1,
+    "☕ Caffè": 1,
+    "📍 Computer": 1,
+    "📍 Subway Entrance": 1,
+    "🍽️ Ristorante": 1,
+    "🚏 Fermata": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.0060266764706,
+      "lon": 116.32077222222233,
+      "visits": 5,
+      "total_hours": 821.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99312666666666,
+      "lon": 116.20915,
+      "visits": 1,
+      "total_hours": 405.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00948750000003,
+      "lon": 116.32217083333349,
+      "visits": 1,
+      "total_hours": 36.9,
+      "poi": "🏧 ATM",
+      "name": "北京银行"
+    },
+    {
+      "lat": 39.9072333333333,
+      "lon": 116.471416666667,
+      "visits": 1,
+      "total_hours": 36.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.993275,
+      "lon": 116.32130000000001,
+      "visits": 1,
+      "total_hours": 24.1,
+      "poi": "🏫 Scuola",
+      "name": "中关村中学"
+    },
+    {
+      "lat": 39.930566666666685,
+      "lon": 119.59804666666659,
+      "visits": 1,
+      "total_hours": 22.6,
+      "poi": "☕ Caffè",
+      "name": "星巴克"
+    },
+    {
+      "lat": 39.98273,
+      "lon": 116.30860333333321,
+      "visits": 1,
+      "total_hours": 4.2,
+      "poi": "📍 Computer",
+      "name": "海龙大厦"
+    },
+    {
+      "lat": 39.91806143904857,
+      "lon": 116.30011488888888,
+      "visits": 3,
+      "total_hours": 4.2,
+      "poi": "🎡 Attrazione",
+      "name": "中央电视塔"
+    },
+    {
+      "lat": 39.90322999999999,
+      "lon": 116.4199233333334,
+      "visits": 1,
+      "total_hours": 4.1,
+      "poi": "📍 Subway Entrance",
+      "name": "D"
+    },
+    {
+      "lat": 39.98619893313953,
+      "lon": 116.4182311860465,
+      "visits": 1,
+      "total_hours": 3.6,
+      "poi": "🍽️ Ristorante",
+      "name": "又一湘"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 16,
+      "🌙 Notte (0-6)": 10,
+      "☀️ Pomeriggio (12-18)": 7,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 2,
+      "Tuesday": 8,
+      "Wednesday": 3,
+      "Thursday": 1,
+      "Friday": 10,
+      "Saturday": 10,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "7": 3,
+      "8": 3,
+      "3": 3,
+      "10": 6,
+      "15": 2,
+      "5": 4,
+      "12": 3,
+      "13": 1,
+      "23": 1,
+      "2": 2,
+      "4": 1,
+      "9": 3,
+      "14": 1,
+      "6": 1
+    },
+    "total_visits": 34
+  }
+}

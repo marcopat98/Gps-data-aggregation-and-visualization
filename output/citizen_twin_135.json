@@ -1,0 +1,140 @@
+{
+  "user_id": "135",
+  "total_gps_points": 84424,
+  "active_days": 14,
+  "date_range": [
+    "2008-12-24 14:42:07",
+    "2009-01-27 04:50:32"
+  ],
+  "total_stay_points": 27,
+  "unique_locations": 15,
+  "top_pois": {
+    "🌳 Parco": 9,
+    "🚉 Banchina": 5,
+    "❓ Sconosciuto": 4,
+    "🎓 Università": 2,
+    "📍 Toilets": 2,
+    "🍽️ Ristorante": 1,
+    "☕ Caffè": 1,
+    "🏫 Scuola": 1,
+    "🅿️ Parcheggio": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.96825411129707,
+      "lon": 116.39967039665271,
+      "visits": 9,
+      "total_hours": 407.9,
+      "poi": "🌳 Parco",
+      "name": "安贞涌溪公园"
+    },
+    {
+      "lat": 39.98593976923077,
+      "lon": 116.41824323076922,
+      "visits": 1,
+      "total_hours": 234.4,
+      "poi": "🍽️ Ristorante",
+      "name": "肥福排档"
+    },
+    {
+      "lat": 39.97544172222222,
+      "lon": 116.33179205555558,
+      "visits": 1,
+      "total_hours": 58.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 26.389091906536347,
+      "lon": 111.62037056414171,
+      "visits": 1,
+      "total_hours": 46.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96616166666666,
+      "lon": 116.39573068,
+      "visits": 1,
+      "total_hours": 20.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93596552295918,
+      "lon": 116.33554304024943,
+      "visits": 2,
+      "total_hours": 2.8,
+      "poi": "🎓 Università",
+      "name": "北京建筑大学（西城校区）"
+    },
+    {
+      "lat": 39.93938196488946,
+      "lon": 116.39766519635891,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "☕ Caffè",
+      "name": "Cat Coffee Restaurant"
+    },
+    {
+      "lat": 39.89285715268987,
+      "lon": 116.31419346894776,
+      "visits": 2,
+      "total_hours": 1.7,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.936333393940686,
+      "lon": 116.38887161255275,
+      "visits": 2,
+      "total_hours": 1.0,
+      "poi": "📍 Toilets",
+      "name": "—"
+    },
+    {
+      "lat": 39.97529757142857,
+      "lon": 116.33368027272724,
+      "visits": 1,
+      "total_hours": 1.0,
+      "poi": "🚉 Banchina",
+      "name": "地铁知春路站"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 7,
+      "🌅 Mattina (6-12)": 8,
+      "🌙 Notte (0-6)": 10,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 1,
+      "Wednesday": 2,
+      "Thursday": 3,
+      "Friday": 5,
+      "Saturday": 10,
+      "Sunday": 4
+    },
+    "hour_distribution": {
+      "15": 1,
+      "12": 2,
+      "11": 2,
+      "6": 2,
+      "2": 4,
+      "14": 1,
+      "16": 1,
+      "17": 1,
+      "4": 2,
+      "3": 3,
+      "9": 1,
+      "7": 1,
+      "8": 2,
+      "13": 1,
+      "1": 1,
+      "19": 1
+    },
+    "total_visits": 26
+  }
+}

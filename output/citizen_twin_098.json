@@ -1,0 +1,129 @@
+{
+  "user_id": "098",
+  "total_gps_points": 813,
+  "active_days": 6,
+  "date_range": [
+    "2007-05-26 10:21:44",
+    "2007-06-04 14:49:34"
+  ],
+  "total_stay_points": 15,
+  "unique_locations": 11,
+  "top_pois": {
+    "❓ Sconosciuto": 10,
+    "🅿️ Parcheggio": 1,
+    "🍽️ Ristorante": 1,
+    "🌳 Parco": 1,
+    "📍 Department Store": 1,
+    "🌺 Giardino": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98465555555556,
+      "lon": 116.3066333333332,
+      "visits": 3,
+      "total_hours": 71.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93480740740741,
+      "lon": 116.46885925925932,
+      "visits": 1,
+      "total_hours": 46.4,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.909575,
+      "lon": 116.36953333333332,
+      "visits": 1,
+      "total_hours": 45.9,
+      "poi": "🍽️ Ristorante",
+      "name": "比格比萨(西单店)"
+    },
+    {
+      "lat": 39.98425,
+      "lon": 116.32705,
+      "visits": 1,
+      "total_hours": 34.4,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.99126666666667,
+      "lon": 116.33097777777789,
+      "visits": 3,
+      "total_hours": 5.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.94314696969696,
+      "lon": 116.3339909090908,
+      "visits": 1,
+      "total_hours": 3.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98026333333334,
+      "lon": 116.30997333333332,
+      "visits": 1,
+      "total_hours": 2.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.89782222222222,
+      "lon": 116.4003933333333,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96726666666665,
+      "lon": 116.31847727272738,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90818333333333,
+      "lon": 116.36994166666675,
+      "visits": 1,
+      "total_hours": 0.6,
+      "poi": "📍 Department Store",
+      "name": "汉光百货"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌅 Mattina (6-12)": 8,
+      "🌙 Notte (0-6)": 3
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 1,
+      "Wednesday": 0,
+      "Thursday": 3,
+      "Friday": 0,
+      "Saturday": 8,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "14": 1,
+      "11": 3,
+      "4": 2,
+      "12": 1,
+      "15": 1,
+      "13": 1,
+      "10": 4,
+      "9": 1,
+      "2": 1
+    },
+    "total_visits": 15
+  }
+}

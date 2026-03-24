@@ -1,0 +1,149 @@
+{
+  "user_id": "052",
+  "total_gps_points": 373045,
+  "active_days": 103,
+  "date_range": [
+    "2008-01-16 07:36:13",
+    "2008-10-30 07:37:25"
+  ],
+  "total_stay_points": 348,
+  "unique_locations": 99,
+  "top_pois": {
+    "🅿️ Parcheggio": 79,
+    "❓ Sconosciuto": 70,
+    "🏦 Banca": 49,
+    "🌳 Parco": 27,
+    "🌺 Giardino": 18,
+    "🚉 Banchina": 17,
+    "📍 Pitch": 17,
+    "🍔 Fast Food": 14,
+    "🍽️ Ristorante": 7,
+    "🚏 Fermata": 7
+  },
+  "top_locations": [
+    {
+      "lat": 39.97539166666668,
+      "lon": 116.32999583333324,
+      "visits": 1,
+      "total_hours": 1490.0,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 39.98496593548387,
+      "lon": 116.35264315112539,
+      "visits": 77,
+      "total_hours": 1027.6,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.99068095238098,
+      "lon": 116.32941190476186,
+      "visits": 1,
+      "total_hours": 836.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.936722411764705,
+      "lon": 116.30369676470589,
+      "visits": 1,
+      "total_hours": 708.7,
+      "poi": "⛽ Distributore",
+      "name": "—"
+    },
+    {
+      "lat": 39.971082890410955,
+      "lon": 116.30427055555553,
+      "visits": 13,
+      "total_hours": 653.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00000814532243,
+      "lon": 116.37932577207394,
+      "visits": 35,
+      "total_hours": 319.0,
+      "poi": "🏦 Banca",
+      "name": "中国农业银行"
+    },
+    {
+      "lat": 34.403646,
+      "lon": 106.946555,
+      "visits": 1,
+      "total_hours": 260.5,
+      "poi": "📍 Rail",
+      "name": "陇海线"
+    },
+    {
+      "lat": 39.990074541666665,
+      "lon": 116.36033618260869,
+      "visits": 9,
+      "total_hours": 205.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98049476117104,
+      "lon": 116.35559848484856,
+      "visits": 3,
+      "total_hours": 162.7,
+      "poi": "🏥 Ospedale",
+      "name": "北京大学第三医院"
+    },
+    {
+      "lat": 39.90750966161497,
+      "lon": 116.24494390096854,
+      "visits": 16,
+      "total_hours": 160.8,
+      "poi": "📍 Pitch",
+      "name": "中国科学院大学5人制足球场"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 135,
+      "🌙 Notte (0-6)": 93,
+      "☀️ Pomeriggio (12-18)": 95,
+      "🌆 Sera (18-24)": 24
+    },
+    "day_of_week": {
+      "Monday": 39,
+      "Tuesday": 44,
+      "Wednesday": 53,
+      "Thursday": 60,
+      "Friday": 55,
+      "Saturday": 36,
+      "Sunday": 60
+    },
+    "hour_distribution": {
+      "7": 29,
+      "9": 26,
+      "8": 19,
+      "3": 10,
+      "14": 17,
+      "5": 21,
+      "13": 30,
+      "6": 12,
+      "17": 7,
+      "18": 4,
+      "11": 19,
+      "12": 27,
+      "4": 24,
+      "15": 7,
+      "16": 7,
+      "19": 3,
+      "22": 6,
+      "10": 30,
+      "20": 4,
+      "21": 2,
+      "0": 13,
+      "1": 12,
+      "23": 5,
+      "2": 13
+    },
+    "total_visits": 347
+  }
+}

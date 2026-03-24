@@ -1,0 +1,135 @@
+{
+  "user_id": "141",
+  "total_gps_points": 314134,
+  "active_days": 26,
+  "date_range": [
+    "2011-08-29 10:12:57",
+    "2011-10-23 04:37:57"
+  ],
+  "total_stay_points": 47,
+  "unique_locations": 20,
+  "top_pois": {
+    "❓ Sconosciuto": 21,
+    "🏪 Minimarket": 13,
+    "🏦 Banca": 3,
+    "🅿️ Parcheggio": 2,
+    "🏥 Ospedale": 2,
+    "📍 Subway": 2,
+    "🎓 Università": 2,
+    "🏬 Centro Commerciale": 1,
+    "🌺 Giardino": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.978423646789,
+      "lon": 116.30468755606528,
+      "visits": 11,
+      "total_hours": 607.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97738959849798,
+      "lon": 116.3314728172255,
+      "visits": 13,
+      "total_hours": 393.8,
+      "poi": "🏪 Minimarket",
+      "name": "7-Eleven"
+    },
+    {
+      "lat": 39.99160678022879,
+      "lon": 116.3312782601637,
+      "visits": 2,
+      "total_hours": 143.4,
+      "poi": "🅿️ Parcheggio",
+      "name": "东源停车场"
+    },
+    {
+      "lat": 39.979474444444435,
+      "lon": 116.33673999999966,
+      "visits": 1,
+      "total_hours": 41.3,
+      "poi": "🏥 Ospedale",
+      "name": "北航校医院"
+    },
+    {
+      "lat": 39.991314726471956,
+      "lon": 116.32861563050533,
+      "visits": 1,
+      "total_hours": 21.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97509944486788,
+      "lon": 116.33956886178863,
+      "visits": 1,
+      "total_hours": 14.8,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.97181527045301,
+      "lon": 116.28873835699794,
+      "visits": 1,
+      "total_hours": 14.1,
+      "poi": "🏬 Centro Commerciale",
+      "name": "北京华联万柳购物中心"
+    },
+    {
+      "lat": 39.97808,
+      "lon": 116.328566666667,
+      "visits": 1,
+      "total_hours": 12.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97534956432748,
+      "lon": 116.33726900995757,
+      "visits": 3,
+      "total_hours": 12.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9764975,
+      "lon": 116.30805833333349,
+      "visits": 1,
+      "total_hours": 10.4,
+      "poi": "🏥 Ospedale",
+      "name": "海淀医院"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 18,
+      "🌅 Mattina (6-12)": 22,
+      "☀️ Pomeriggio (12-18)": 7
+    },
+    "day_of_week": {
+      "Monday": 9,
+      "Tuesday": 4,
+      "Wednesday": 2,
+      "Thursday": 2,
+      "Friday": 8,
+      "Saturday": 14,
+      "Sunday": 8
+    },
+    "hour_distribution": {
+      "1": 4,
+      "0": 7,
+      "10": 7,
+      "12": 6,
+      "9": 4,
+      "6": 2,
+      "11": 8,
+      "5": 4,
+      "14": 1,
+      "7": 1,
+      "2": 1,
+      "4": 2
+    },
+    "total_visits": 47
+  }
+}

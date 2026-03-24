@@ -1,0 +1,79 @@
+{
+  "user_id": "146",
+  "total_gps_points": 272,
+  "active_days": 9,
+  "date_range": [
+    "2007-07-31 13:50:53",
+    "2007-08-09 01:50:08"
+  ],
+  "total_stay_points": 14,
+  "unique_locations": 4,
+  "top_pois": {
+    "🎓 Università": 8,
+    "❓ Sconosciuto": 5,
+    "🍽️ Ristorante": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.95229444444446,
+      "lon": 116.34152291666649,
+      "visits": 8,
+      "total_hours": 96.8,
+      "poi": "🎓 Università",
+      "name": "北京交通大学主校区"
+    },
+    {
+      "lat": 39.97671944444444,
+      "lon": 116.3311541666665,
+      "visits": 4,
+      "total_hours": 89.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9618333333333,
+      "lon": 116.336066666667,
+      "visits": 1,
+      "total_hours": 13.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.951550000000005,
+      "lon": 116.33773888888898,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🍽️ Ristorante",
+      "name": "学生一食堂"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 5,
+      "🌆 Sera (18-24)": 2,
+      "🌙 Notte (0-6)": 6,
+      "🌅 Mattina (6-12)": 1
+    },
+    "day_of_week": {
+      "Monday": 2,
+      "Tuesday": 5,
+      "Wednesday": 4,
+      "Thursday": 1,
+      "Friday": 0,
+      "Saturday": 2,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "13": 2,
+      "16": 1,
+      "21": 1,
+      "14": 2,
+      "23": 1,
+      "2": 1,
+      "9": 1,
+      "1": 4,
+      "0": 1
+    },
+    "total_visits": 14
+  }
+}

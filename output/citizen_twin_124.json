@@ -1,0 +1,139 @@
+{
+  "user_id": "124",
+  "total_gps_points": 120113,
+  "active_days": 7,
+  "date_range": [
+    "2008-09-30 20:32:47",
+    "2008-10-07 12:12:20"
+  ],
+  "total_stay_points": 28,
+  "unique_locations": 24,
+  "top_pois": {
+    "❓ Sconosciuto": 13,
+    "📍 Rail": 4,
+    "📍 Subway": 3,
+    "🅿️ Parcheggio": 2,
+    "🚉 Stazione": 2,
+    "🍽️ Ristorante": 1,
+    "🍺 Bar": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.13659337288136,
+      "lon": 117.21502755932204,
+      "visits": 1,
+      "total_hours": 48.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.136207,
+      "lon": 117.21827144444443,
+      "visits": 1,
+      "total_hours": 10.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 29.652899516129033,
+      "lon": 91.1036811935484,
+      "visits": 1,
+      "total_hours": 10.4,
+      "poi": "🍽️ Ristorante",
+      "name": "Jiumen Restaurant"
+    },
+    {
+      "lat": 39.991802051546394,
+      "lon": 116.32661874226805,
+      "visits": 1,
+      "total_hours": 9.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99126839682539,
+      "lon": 116.32868323015872,
+      "visits": 1,
+      "total_hours": 9.3,
+      "poi": "🍺 Bar",
+      "name": "5DS啤酒吧"
+    },
+    {
+      "lat": 39.95295166666667,
+      "lon": 116.42742833333334,
+      "visits": 2,
+      "total_hours": 5.3,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 36.52343929375,
+      "lon": 102.05768123425926,
+      "visits": 2,
+      "total_hours": 4.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 37.125844666666666,
+      "lon": 98.86393116666666,
+      "visits": 1,
+      "total_hours": 2.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 36.525053348571426,
+      "lon": 102.03768817142858,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 36.6120639652174,
+      "lon": 101.81566712173912,
+      "visits": 1,
+      "total_hours": 1.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 7,
+      "☀️ Pomeriggio (12-18)": 5,
+      "🌙 Notte (0-6)": 9,
+      "🌅 Mattina (6-12)": 6
+    },
+    "day_of_week": {
+      "Monday": 5,
+      "Tuesday": 2,
+      "Wednesday": 4,
+      "Thursday": 4,
+      "Friday": 11,
+      "Saturday": 0,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "22": 2,
+      "13": 3,
+      "12": 1,
+      "1": 3,
+      "11": 3,
+      "19": 2,
+      "7": 2,
+      "15": 1,
+      "20": 1,
+      "5": 1,
+      "10": 1,
+      "23": 1,
+      "0": 3,
+      "4": 1,
+      "18": 1,
+      "3": 1
+    },
+    "total_visits": 27
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "user_id": "112",
+  "total_gps_points": 90565,
+  "active_days": 108,
+  "date_range": [
+    "2008-01-24 05:16:21",
+    "2008-07-18 01:47:57"
+  ],
+  "total_stay_points": 298,
+  "unique_locations": 78,
+  "top_pois": {
+    "🚉 Banchina": 120,
+    "❓ Sconosciuto": 111,
+    "🍽️ Ristorante": 14,
+    "📍 Subway": 10,
+    "📍 Research Institute": 7,
+    "📍 Veterinary": 5,
+    "🅿️ Parcheggio": 5,
+    "🌳 Parco": 4,
+    "📍 Rail": 3,
+    "🏫 Scuola": 3
+  },
+  "top_locations": [
+    {
+      "lat": 39.97543986698335,
+      "lon": 116.33016490252095,
+      "visits": 112,
+      "total_hours": 2503.2,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 39.97219163783784,
+      "lon": 116.32529234684685,
+      "visits": 77,
+      "total_hours": 841.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.513604400000002,
+      "lon": 114.41637681111112,
+      "visits": 1,
+      "total_hours": 288.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.988137324793954,
+      "lon": 116.3954343849588,
+      "visits": 2,
+      "total_hours": 73.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.966715175000004,
+      "lon": 116.32662951875,
+      "visits": 5,
+      "total_hours": 36.4,
+      "poi": "📍 Veterinary",
+      "name": "爱牧家动物医院"
+    },
+    {
+      "lat": 39.97078710384615,
+      "lon": 116.32821129423075,
+      "visits": 2,
+      "total_hours": 35.2,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵南"
+    },
+    {
+      "lat": 39.97015712564103,
+      "lon": 116.30860813205128,
+      "visits": 1,
+      "total_hours": 27.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9520108638298,
+      "lon": 116.31797554468083,
+      "visits": 1,
+      "total_hours": 24.2,
+      "poi": "🚏 Fermata",
+      "name": "魏公村"
+    },
+    {
+      "lat": 40.00402664084683,
+      "lon": 116.3972163809091,
+      "visits": 4,
+      "total_hours": 21.4,
+      "poi": "🍽️ Ristorante",
+      "name": "北平三兄弟"
+    },
+    {
+      "lat": 39.907169100000004,
+      "lon": 116.4052183,
+      "visits": 1,
+      "total_hours": 20.5,
+      "poi": "🚏 Fermata",
+      "name": "王府井"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 78,
+      "🌅 Mattina (6-12)": 57,
+      "🌆 Sera (18-24)": 43,
+      "☀️ Pomeriggio (12-18)": 118
+    },
+    "day_of_week": {
+      "Monday": 47,
+      "Tuesday": 43,
+      "Wednesday": 39,
+      "Thursday": 34,
+      "Friday": 43,
+      "Saturday": 47,
+      "Sunday": 43
+    },
+    "hour_distribution": {
+      "5": 8,
+      "7": 7,
+      "4": 4,
+      "11": 14,
+      "1": 36,
+      "23": 10,
+      "13": 20,
+      "19": 11,
+      "21": 5,
+      "16": 29,
+      "18": 12,
+      "12": 21,
+      "14": 13,
+      "20": 5,
+      "15": 15,
+      "8": 9,
+      "9": 12,
+      "17": 20,
+      "10": 11,
+      "2": 20,
+      "3": 4,
+      "6": 4,
+      "0": 6
+    },
+    "total_visits": 296
+  }
+}

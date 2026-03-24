@@ -1,0 +1,58 @@
+{
+  "user_id": "087",
+  "total_gps_points": 152,
+  "active_days": 6,
+  "date_range": [
+    "2007-08-15 00:37:06",
+    "2007-08-20 00:54:01"
+  ],
+  "total_stay_points": 7,
+  "unique_locations": 2,
+  "top_pois": {
+    "🍽️ Ristorante": 4,
+    "🎓 Università": 3
+  },
+  "top_locations": [
+    {
+      "lat": 39.977299537037034,
+      "lon": 116.32970081018517,
+      "visits": 4,
+      "total_hours": 76.8,
+      "poi": "🍽️ Ristorante",
+      "name": "中国兰州牛肉拉面"
+    },
+    {
+      "lat": 39.98116458333333,
+      "lon": 116.32893645833326,
+      "visits": 3,
+      "total_hours": 42.3,
+      "poi": "🎓 Università",
+      "name": "中国科学院大学（中关村校区）"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 4,
+      "🌅 Mattina (6-12)": 2,
+      "☀️ Pomeriggio (12-18)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 2,
+      "Thursday": 1,
+      "Friday": 1,
+      "Saturday": 2,
+      "Sunday": 1
+    },
+    "hour_distribution": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "11": 1,
+      "15": 1,
+      "9": 1
+    },
+    "total_visits": 7
+  }
+}

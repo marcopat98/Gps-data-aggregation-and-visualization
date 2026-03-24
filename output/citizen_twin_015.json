@@ -1,0 +1,144 @@
+{
+  "user_id": "015",
+  "total_gps_points": 87736,
+  "active_days": 48,
+  "date_range": [
+    "2008-10-20 09:07:11",
+    "2009-03-04 10:28:43"
+  ],
+  "total_stay_points": 164,
+  "unique_locations": 36,
+  "top_pois": {
+    "❓ Sconosciuto": 57,
+    "🌳 Parco": 36,
+    "🅿️ Parcheggio": 28,
+    "📍 Bicycle Parking": 17,
+    "🏫 Scuola": 9,
+    "🍽️ Ristorante": 5,
+    "🚉 Banchina": 3,
+    "📍 Sports Hall": 2,
+    "📍 College": 2,
+    "📍 Subway": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98497612006579,
+      "lon": 116.3200240969697,
+      "visits": 28,
+      "total_hours": 2208.8,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 40.04942966069849,
+      "lon": 116.30364889181287,
+      "visits": 36,
+      "total_hours": 373.9,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.97365864118872,
+      "lon": 116.33327759208694,
+      "visits": 30,
+      "total_hours": 365.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.99999512068966,
+      "lon": 116.32698783809523,
+      "visits": 17,
+      "total_hours": 57.4,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 40.00960215871212,
+      "lon": 116.3156173244501,
+      "visits": 8,
+      "total_hours": 35.5,
+      "poi": "🏫 Scuola",
+      "name": "清华大学附属中学"
+    },
+    {
+      "lat": 39.97929428361344,
+      "lon": 116.30988426920769,
+      "visits": 2,
+      "total_hours": 24.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.039684466666664,
+      "lon": 116.32214556666666,
+      "visits": 1,
+      "total_hours": 13.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.03919871811594,
+      "lon": 116.32708121980676,
+      "visits": 4,
+      "total_hours": 12.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.056497500000006,
+      "lon": 116.3022925,
+      "visits": 1,
+      "total_hours": 12.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9519253773585,
+      "lon": 116.80135888679246,
+      "visits": 1,
+      "total_hours": 10.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 61,
+      "🌆 Sera (18-24)": 5,
+      "🌅 Mattina (6-12)": 74,
+      "☀️ Pomeriggio (12-18)": 23
+    },
+    "day_of_week": {
+      "Monday": 25,
+      "Tuesday": 18,
+      "Wednesday": 30,
+      "Thursday": 32,
+      "Friday": 20,
+      "Saturday": 22,
+      "Sunday": 16
+    },
+    "hour_distribution": {
+      "2": 5,
+      "0": 22,
+      "3": 7,
+      "5": 9,
+      "23": 5,
+      "1": 9,
+      "4": 9,
+      "8": 5,
+      "10": 18,
+      "11": 16,
+      "13": 4,
+      "14": 3,
+      "12": 7,
+      "15": 5,
+      "9": 19,
+      "6": 7,
+      "7": 9,
+      "16": 2,
+      "17": 2
+    },
+    "total_visits": 163
+  }
+}

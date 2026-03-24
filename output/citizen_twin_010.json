@@ -1,0 +1,149 @@
+{
+  "user_id": "010",
+  "total_gps_points": 935576,
+  "active_days": 125,
+  "date_range": [
+    "2007-08-04 03:30:32",
+    "2009-03-21 05:34:53"
+  ],
+  "total_stay_points": 337,
+  "unique_locations": 176,
+  "top_pois": {
+    "❓ Sconosciuto": 87,
+    "📍 Subway": 56,
+    "🚉 Banchina": 50,
+    "📍 Rail": 41,
+    "☕ Caffè": 40,
+    "🏪 Minimarket": 12,
+    "🚉 Stazione": 8,
+    "🏬 Centro Commerciale": 7,
+    "🅿️ Parcheggio": 6,
+    "🍽️ Ristorante": 4
+  },
+  "top_locations": [
+    {
+      "lat": 39.99163324,
+      "lon": 116.32840941007197,
+      "visits": 39,
+      "total_hours": 2494.5,
+      "poi": "☕ Caffè",
+      "name": "CoCo都可"
+    },
+    {
+      "lat": 30.2459188,
+      "lon": 120.1761258,
+      "visits": 1,
+      "total_hours": 2109.6,
+      "poi": "🏨 Hotel",
+      "name": "西湖饭店"
+    },
+    {
+      "lat": 39.136310092307696,
+      "lon": 117.21773295000003,
+      "visits": 33,
+      "total_hours": 1773.8,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 34.78478744444445,
+      "lon": 113.065363,
+      "visits": 1,
+      "total_hours": 1087.3,
+      "poi": "📍 Rail",
+      "name": "陇海线"
+    },
+    {
+      "lat": 39.92158561538463,
+      "lon": 116.47154653846152,
+      "visits": 1,
+      "total_hours": 1005.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 31.20451372222222,
+      "lon": 121.55490833333332,
+      "visits": 1,
+      "total_hours": 648.8,
+      "poi": "📍 Monorail",
+      "name": "上海磁浮示范运营线"
+    },
+    {
+      "lat": 30.761322888888888,
+      "lon": 120.72865908333334,
+      "visits": 1,
+      "total_hours": 613.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 44.180203,
+      "lon": 125.49309,
+      "visits": 1,
+      "total_hours": 552.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.126577,
+      "lon": 117.348765,
+      "visits": 1,
+      "total_hours": 500.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 34.279618559659085,
+      "lon": 108.95660628835228,
+      "visits": 2,
+      "total_hours": 464.3,
+      "poi": "🚉 Banchina",
+      "name": "4-5站台"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 95,
+      "☀️ Pomeriggio (12-18)": 93,
+      "🌅 Mattina (6-12)": 90,
+      "🌆 Sera (18-24)": 54
+    },
+    "day_of_week": {
+      "Monday": 48,
+      "Tuesday": 41,
+      "Wednesday": 40,
+      "Thursday": 36,
+      "Friday": 71,
+      "Saturday": 56,
+      "Sunday": 40
+    },
+    "hour_distribution": {
+      "1": 22,
+      "0": 34,
+      "14": 16,
+      "11": 27,
+      "12": 29,
+      "4": 11,
+      "16": 7,
+      "15": 11,
+      "6": 8,
+      "23": 12,
+      "10": 18,
+      "17": 5,
+      "20": 4,
+      "13": 25,
+      "22": 11,
+      "18": 10,
+      "9": 7,
+      "7": 15,
+      "19": 10,
+      "21": 7,
+      "8": 15,
+      "3": 9,
+      "5": 12,
+      "2": 7
+    },
+    "total_visits": 332
+  }
+}

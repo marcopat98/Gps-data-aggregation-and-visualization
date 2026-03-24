@@ -1,0 +1,140 @@
+{
+  "user_id": "064",
+  "total_gps_points": 58754,
+  "active_days": 15,
+  "date_range": [
+    "2008-08-15 07:47:15",
+    "2008-08-31 17:02:38"
+  ],
+  "total_stay_points": 55,
+  "unique_locations": 15,
+  "top_pois": {
+    "🌺 Giardino": 15,
+    "❓ Sconosciuto": 13,
+    "🅿️ Parcheggio": 10,
+    "🚉 Banchina": 7,
+    "🌳 Parco": 2,
+    "🏨 Hotel": 2,
+    "🎡 Attrazione": 2,
+    "🏛️ Museo": 1,
+    "🏥 Ospedale": 1,
+    "🏦 Banca": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98735397541217,
+      "lon": 116.30005742857142,
+      "visits": 15,
+      "total_hours": 179.6,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.98292615300784,
+      "lon": 116.30730650435919,
+      "visits": 10,
+      "total_hours": 82.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97546024193548,
+      "lon": 116.32988130555557,
+      "visits": 7,
+      "total_hours": 54.6,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 39.96316215833334,
+      "lon": 116.38813638888888,
+      "visits": 9,
+      "total_hours": 34.9,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.9051768491091,
+      "lon": 116.38424492216282,
+      "visits": 2,
+      "total_hours": 3.2,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.96760992857143,
+      "lon": 116.3872837142857,
+      "visits": 1,
+      "total_hours": 2.2,
+      "poi": "🏛️ Museo",
+      "name": "中国科学技术馆旧址"
+    },
+    {
+      "lat": 40.44335372868217,
+      "lon": 116.09438375581395,
+      "visits": 1,
+      "total_hours": 1.7,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.88197541973244,
+      "lon": 116.4286327061873,
+      "visits": 2,
+      "total_hours": 0.9,
+      "poi": "🏨 Hotel",
+      "name": "时光漫步怀旧主题酒店(北京国家体育总局天坛店)"
+    },
+    {
+      "lat": 39.97548442647059,
+      "lon": 116.31086686764706,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "🏥 Ospedale",
+      "name": "海淀医院"
+    },
+    {
+      "lat": 40.35595743528303,
+      "lon": 116.00398657100482,
+      "visits": 2,
+      "total_hours": 0.9,
+      "poi": "🎡 Attrazione",
+      "name": "八达岭长城"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 24,
+      "☀️ Pomeriggio (12-18)": 15,
+      "🌆 Sera (18-24)": 1,
+      "🌙 Notte (0-6)": 15
+    },
+    "day_of_week": {
+      "Monday": 6,
+      "Tuesday": 3,
+      "Wednesday": 9,
+      "Thursday": 5,
+      "Friday": 8,
+      "Saturday": 10,
+      "Sunday": 14
+    },
+    "hour_distribution": {
+      "8": 5,
+      "12": 6,
+      "13": 4,
+      "11": 5,
+      "10": 6,
+      "16": 2,
+      "23": 1,
+      "15": 1,
+      "6": 4,
+      "0": 8,
+      "14": 2,
+      "1": 6,
+      "9": 1,
+      "4": 1,
+      "7": 3
+    },
+    "total_visits": 55
+  }
+}

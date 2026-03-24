@@ -1,0 +1,140 @@
+{
+  "user_id": "028",
+  "total_gps_points": 123828,
+  "active_days": 60,
+  "date_range": [
+    "2009-01-23 04:49:04",
+    "2009-04-22 00:00:55"
+  ],
+  "total_stay_points": 114,
+  "unique_locations": 40,
+  "top_pois": {
+    "❓ Sconosciuto": 104,
+    "📍 Rail": 2,
+    "🌳 Parco": 2,
+    "📍 Police": 1,
+    "🚉 Banchina": 1,
+    "⛳ Golf": 1,
+    "💻 Elettronica": 1,
+    "🅿️ Parcheggio": 1,
+    "⛽ Distributore": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.974308825,
+      "lon": 116.33202943333332,
+      "visits": 29,
+      "total_hours": 818.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96756000952381,
+      "lon": 116.10105981750701,
+      "visits": 34,
+      "total_hours": 677.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 41.786431069816345,
+      "lon": 117.88646926655775,
+      "visits": 4,
+      "total_hours": 136.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.977264271428574,
+      "lon": 116.3274315357143,
+      "visits": 1,
+      "total_hours": 73.6,
+      "poi": "📍 Police",
+      "name": "海淀交通支队中关村大队"
+    },
+    {
+      "lat": 39.9521675,
+      "lon": 116.12198425,
+      "visits": 1,
+      "total_hours": 64.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.95515978125,
+      "lon": 116.34864687499999,
+      "visits": 1,
+      "total_hours": 51.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 41.77157408,
+      "lon": 117.8958914,
+      "visits": 1,
+      "total_hours": 46.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93898072353896,
+      "lon": 116.30020802489176,
+      "visits": 2,
+      "total_hours": 41.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.004162062015496,
+      "lon": 116.45329840310077,
+      "visits": 1,
+      "total_hours": 13.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9605622,
+      "lon": 116.10439495555553,
+      "visits": 1,
+      "total_hours": 12.3,
+      "poi": "🚉 Banchina",
+      "name": "三家店"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌙 Notte (0-6)": 38,
+      "🌆 Sera (18-24)": 11,
+      "🌅 Mattina (6-12)": 60,
+      "☀️ Pomeriggio (12-18)": 5
+    },
+    "day_of_week": {
+      "Monday": 17,
+      "Tuesday": 24,
+      "Wednesday": 18,
+      "Thursday": 19,
+      "Friday": 22,
+      "Saturday": 12,
+      "Sunday": 2
+    },
+    "hour_distribution": {
+      "0": 14,
+      "23": 10,
+      "1": 9,
+      "2": 8,
+      "3": 4,
+      "7": 4,
+      "8": 3,
+      "10": 16,
+      "9": 10,
+      "11": 20,
+      "6": 7,
+      "13": 2,
+      "12": 3,
+      "5": 2,
+      "4": 1,
+      "22": 1
+    },
+    "total_visits": 114
+  }
+}

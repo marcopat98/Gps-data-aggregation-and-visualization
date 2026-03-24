@@ -1,0 +1,149 @@
+{
+  "user_id": "092",
+  "total_gps_points": 55660,
+  "active_days": 111,
+  "date_range": [
+    "2007-11-30 14:36:00",
+    "2008-08-18 08:37:01"
+  ],
+  "total_stay_points": 342,
+  "unique_locations": 118,
+  "top_pois": {
+    "❓ Sconosciuto": 196,
+    "🍺 Bar": 51,
+    "📍 Subway": 28,
+    "🌳 Parco": 23,
+    "🚉 Banchina": 8,
+    "🅿️ Parcheggio": 7,
+    "🚏 Fermata": 5,
+    "⛪ Luogo di culto": 3,
+    "📍 Research Institute": 2,
+    "🍽️ Ristorante": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.97100618333333,
+      "lon": 116.30414987857142,
+      "visits": 96,
+      "total_hours": 2885.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9956983,
+      "lon": 116.4332866,
+      "visits": 1,
+      "total_hours": 638.8,
+      "poi": "⛳ Golf",
+      "name": "北京北辰高尔夫球会"
+    },
+    {
+      "lat": 40.03043178088804,
+      "lon": 116.40892506565658,
+      "visits": 51,
+      "total_hours": 384.8,
+      "poi": "🍺 Bar",
+      "name": "Tee Mark台球俱乐部"
+    },
+    {
+      "lat": 39.97822,
+      "lon": 116.3206949,
+      "visits": 1,
+      "total_hours": 212.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96135995714286,
+      "lon": 116.439908975,
+      "visits": 13,
+      "total_hours": 174.5,
+      "poi": "📍 Subway",
+      "name": "北京地铁12号线"
+    },
+    {
+      "lat": 39.9740516,
+      "lon": 116.2968583,
+      "visits": 1,
+      "total_hours": 171.6,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.956451279999996,
+      "lon": 116.28266661333335,
+      "visits": 1,
+      "total_hours": 158.9,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    },
+    {
+      "lat": 39.97806802962963,
+      "lon": 116.31034561333333,
+      "visits": 7,
+      "total_hours": 142.8,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93673427884615,
+      "lon": 116.33145341755582,
+      "visits": 4,
+      "total_hours": 127.9,
+      "poi": "📍 Subway",
+      "name": "北京地铁4号线"
+    },
+    {
+      "lat": 39.96830883230769,
+      "lon": 116.3128407263158,
+      "visits": 17,
+      "total_hours": 116.2,
+      "poi": "🌳 Parco",
+      "name": "求是园"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 95,
+      "🌆 Sera (18-24)": 52,
+      "🌅 Mattina (6-12)": 136,
+      "🌙 Notte (0-6)": 56
+    },
+    "day_of_week": {
+      "Monday": 61,
+      "Tuesday": 44,
+      "Wednesday": 41,
+      "Thursday": 43,
+      "Friday": 58,
+      "Saturday": 54,
+      "Sunday": 38
+    },
+    "hour_distribution": {
+      "16": 17,
+      "19": 16,
+      "12": 13,
+      "17": 19,
+      "11": 17,
+      "15": 16,
+      "18": 18,
+      "10": 20,
+      "20": 11,
+      "23": 3,
+      "14": 18,
+      "7": 16,
+      "5": 8,
+      "8": 39,
+      "4": 5,
+      "9": 34,
+      "2": 6,
+      "1": 12,
+      "3": 8,
+      "13": 12,
+      "6": 10,
+      "22": 1,
+      "0": 17,
+      "21": 3
+    },
+    "total_visits": 339
+  }
+}

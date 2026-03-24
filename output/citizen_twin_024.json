@@ -1,0 +1,144 @@
+{
+  "user_id": "024",
+  "total_gps_points": 263482,
+  "active_days": 88,
+  "date_range": [
+    "2008-12-16 01:00:33",
+    "2009-05-26 10:51:12"
+  ],
+  "total_stay_points": 330,
+  "unique_locations": 108,
+  "top_pois": {
+    "❓ Sconosciuto": 288,
+    "📍 Research Institute": 11,
+    "🏟️ Stadio": 6,
+    "📍 Bicycle Parking": 5,
+    "🅿️ Parcheggio": 5,
+    "🏫 Scuola": 2,
+    "📍 Subway": 2,
+    "🚉 Banchina": 2,
+    "🛒 Mercato": 2,
+    "🌳 Parco": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98485953681886,
+      "lon": 116.31980623295985,
+      "visits": 10,
+      "total_hours": 1318.5,
+      "poi": "📍 Research Institute",
+      "name": "中国科学院电子科学研究所"
+    },
+    {
+      "lat": 40.03972372597403,
+      "lon": 116.32206353246752,
+      "visits": 82,
+      "total_hours": 1064.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98112381272727,
+      "lon": 116.34591279411765,
+      "visits": 12,
+      "total_hours": 518.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.3717771,
+      "lon": 115.9025234571912,
+      "visits": 14,
+      "total_hours": 142.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.37723513114755,
+      "lon": 115.89476315384617,
+      "visits": 13,
+      "total_hours": 65.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.44485700611247,
+      "lon": 115.78995415929202,
+      "visits": 3,
+      "total_hours": 51.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.06434860558464,
+      "lon": 116.56608295384615,
+      "visits": 27,
+      "total_hours": 48.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.0464664347826,
+      "lon": 116.58287217391303,
+      "visits": 1,
+      "total_hours": 38.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97703875714286,
+      "lon": 116.3392414402985,
+      "visits": 5,
+      "total_hours": 27.4,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 39.98344026169541,
+      "lon": 116.33895807474138,
+      "visits": 2,
+      "total_hours": 24.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 148,
+      "🌙 Notte (0-6)": 156,
+      "☀️ Pomeriggio (12-18)": 24,
+      "🌆 Sera (18-24)": 2
+    },
+    "day_of_week": {
+      "Monday": 47,
+      "Tuesday": 58,
+      "Wednesday": 50,
+      "Thursday": 51,
+      "Friday": 42,
+      "Saturday": 48,
+      "Sunday": 34
+    },
+    "hour_distribution": {
+      "8": 24,
+      "0": 20,
+      "9": 22,
+      "10": 42,
+      "7": 25,
+      "6": 22,
+      "12": 11,
+      "14": 4,
+      "15": 2,
+      "13": 5,
+      "11": 13,
+      "3": 26,
+      "4": 30,
+      "5": 26,
+      "1": 35,
+      "2": 19,
+      "17": 2,
+      "19": 1,
+      "20": 1
+    },
+    "total_visits": 330
+  }
+}

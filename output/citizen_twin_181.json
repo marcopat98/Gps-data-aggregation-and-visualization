@@ -1,0 +1,137 @@
+{
+  "user_id": "181",
+  "total_gps_points": 687,
+  "active_days": 15,
+  "date_range": [
+    "2007-12-07 10:06:05",
+    "2008-03-14 03:43:40"
+  ],
+  "total_stay_points": 42,
+  "unique_locations": 26,
+  "top_pois": {
+    "🌺 Giardino": 10,
+    "❓ Sconosciuto": 10,
+    "📖 Libreria": 5,
+    "🏦 Banca": 4,
+    "🚉 Banchina": 4,
+    "🎓 Università": 3,
+    "📍 Subway Entrance": 2,
+    "🍽️ Ristorante": 1,
+    "🅿️ Parcheggio": 1,
+    "🚏 Fermata": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.989823333333334,
+      "lon": 116.29850833333326,
+      "visits": 7,
+      "total_hours": 999.3,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.95495833333332,
+      "lon": 116.35617916666675,
+      "visits": 1,
+      "total_hours": 340.6,
+      "poi": "🎓 Università",
+      "name": "北京师范大学"
+    },
+    {
+      "lat": 39.99018333333333,
+      "lon": 116.31049999999999,
+      "visits": 3,
+      "total_hours": 320.3,
+      "poi": "🏦 Banca",
+      "name": "北京银行"
+    },
+    {
+      "lat": 28.126894444444464,
+      "lon": 113.012911111111,
+      "visits": 1,
+      "total_hours": 244.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.89445333333332,
+      "lon": 116.31583333333319,
+      "visits": 1,
+      "total_hours": 213.2,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.983655555555565,
+      "lon": 116.3001,
+      "visits": 5,
+      "total_hours": 128.2,
+      "poi": "📖 Libreria",
+      "name": "中国书店"
+    },
+    {
+      "lat": 39.8645666666667,
+      "lon": 116.41625,
+      "visits": 1,
+      "total_hours": 44.1,
+      "poi": "📍 Subway Entrance",
+      "name": "—"
+    },
+    {
+      "lat": 39.98065,
+      "lon": 116.30008333333332,
+      "visits": 1,
+      "total_hours": 16.1,
+      "poi": "🍽️ Ristorante",
+      "name": "山外餐厅"
+    },
+    {
+      "lat": 39.97225902777777,
+      "lon": 116.30864444444433,
+      "visits": 2,
+      "total_hours": 3.4,
+      "poi": "🎓 Università",
+      "name": "中国人民大学"
+    },
+    {
+      "lat": 39.99169444444443,
+      "lon": 116.33131111111099,
+      "visits": 1,
+      "total_hours": 3.3,
+      "poi": "🅿️ Parcheggio",
+      "name": "东源停车场"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌙 Notte (0-6)": 19,
+      "🌅 Mattina (6-12)": 19
+    },
+    "day_of_week": {
+      "Monday": 10,
+      "Tuesday": 12,
+      "Wednesday": 2,
+      "Thursday": 0,
+      "Friday": 3,
+      "Saturday": 9,
+      "Sunday": 6
+    },
+    "hour_distribution": {
+      "13": 3,
+      "2": 1,
+      "5": 6,
+      "7": 3,
+      "10": 6,
+      "8": 3,
+      "11": 1,
+      "12": 1,
+      "3": 5,
+      "4": 5,
+      "9": 2,
+      "1": 2,
+      "6": 4
+    },
+    "total_visits": 42
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "user_id": "143",
+  "total_gps_points": 3021,
+  "active_days": 1,
+  "date_range": [
+    "2009-09-12 12:55:30",
+    "2009-09-12 20:26:39"
+  ],
+  "total_stay_points": 7,
+  "unique_locations": 6,
+  "top_pois": {
+    "🍽️ Ristorante": 3,
+    "📍 Gallery": 2,
+    "🏫 Scuola": 1,
+    "🅿️ Parcheggio": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.98474537175926,
+      "lon": 116.48415893981482,
+      "visits": 2,
+      "total_hours": 2.3,
+      "poi": "🍽️ Ristorante",
+      "name": "—"
+    },
+    {
+      "lat": 39.98382515189873,
+      "lon": 116.48976135864979,
+      "visits": 1,
+      "total_hours": 1.1,
+      "poi": "📍 Gallery",
+      "name": "—"
+    },
+    {
+      "lat": 39.982329814229246,
+      "lon": 116.48984865810277,
+      "visits": 1,
+      "total_hours": 1.0,
+      "poi": "🍽️ Ristorante",
+      "name": "Tianxia Yan"
+    },
+    {
+      "lat": 39.98522613125,
+      "lon": 116.486699590625,
+      "visits": 1,
+      "total_hours": 0.8,
+      "poi": "📍 Gallery",
+      "name": "—"
+    },
+    {
+      "lat": 39.98509149999999,
+      "lon": 116.49374247619049,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🏫 Scuola",
+      "name": "北京电子信息技师学院"
+    },
+    {
+      "lat": 39.98568254017857,
+      "lon": 116.48899130357144,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🅿️ Parcheggio",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 6,
+      "🌆 Sera (18-24)": 1
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 7,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "13": 2,
+      "18": 1,
+      "16": 1,
+      "15": 2,
+      "14": 1
+    },
+    "total_visits": 7
+  }
+}

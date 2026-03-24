@@ -1,0 +1,101 @@
+{
+  "user_id": "027",
+  "total_gps_points": 15508,
+  "active_days": 6,
+  "date_range": [
+    "2009-01-13 10:00:22",
+    "2009-01-24 07:15:22"
+  ],
+  "total_stay_points": 10,
+  "unique_locations": 7,
+  "top_pois": {
+    "❓ Sconosciuto": 9,
+    "📍 Research Institute": 1
+  },
+  "top_locations": [
+    {
+      "lat": 39.90354984615385,
+      "lon": 116.26779753846154,
+      "visits": 1,
+      "total_hours": 182.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 33.312387224935975,
+      "lon": 116.29852191015524,
+      "visits": 4,
+      "total_hours": 33.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.9024878018868,
+      "lon": 116.2634313207547,
+      "visits": 1,
+      "total_hours": 12.2,
+      "poi": "📍 Research Institute",
+      "name": "军事科学院军事医学研究院"
+    },
+    {
+      "lat": 39.95064088235294,
+      "lon": 116.31788970588235,
+      "visits": 1,
+      "total_hours": 3.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 33.327722719827584,
+      "lon": 116.31567756249999,
+      "visits": 1,
+      "total_hours": 2.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97403434210526,
+      "lon": 116.33270847368424,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 33.32631093350384,
+      "lon": 116.31685809207161,
+      "visits": 1,
+      "total_hours": 0.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 4,
+      "🌆 Sera (18-24)": 1,
+      "🌙 Notte (0-6)": 5
+    },
+    "day_of_week": {
+      "Monday": 0,
+      "Tuesday": 1,
+      "Wednesday": 4,
+      "Thursday": 0,
+      "Friday": 5,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "6": 1,
+      "20": 1,
+      "2": 1,
+      "4": 2,
+      "9": 1,
+      "11": 1,
+      "0": 1,
+      "7": 1,
+      "1": 1
+    },
+    "total_visits": 10
+  }
+}

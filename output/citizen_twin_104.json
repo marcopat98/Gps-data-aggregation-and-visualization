@@ -1,0 +1,144 @@
+{
+  "user_id": "104",
+  "total_gps_points": 38572,
+  "active_days": 106,
+  "date_range": [
+    "2007-11-30 14:34:51",
+    "2008-10-12 19:48:44"
+  ],
+  "total_stay_points": 339,
+  "unique_locations": 124,
+  "top_pois": {
+    "❓ Sconosciuto": 119,
+    "🌺 Giardino": 112,
+    "🚉 Banchina": 26,
+    "📍 Subway": 21,
+    "🌳 Parco": 11,
+    "🎡 Attrazione": 10,
+    "🏫 Scuola": 6,
+    "📍 Pitch": 5,
+    "📍 Rail": 4,
+    "🏬 Centro Commerciale": 3
+  },
+  "top_locations": [
+    {
+      "lat": 39.99032511,
+      "lon": 116.29842455,
+      "visits": 109,
+      "total_hours": 2595.4,
+      "poi": "🌺 Giardino",
+      "name": "—"
+    },
+    {
+      "lat": 39.930325,
+      "lon": 116.29805976666665,
+      "visits": 31,
+      "total_hours": 1616.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96956067142857,
+      "lon": 116.31379778571429,
+      "visits": 1,
+      "total_hours": 677.5,
+      "poi": "📍 Subway",
+      "name": "北京地铁4号线"
+    },
+    {
+      "lat": 39.893533885714284,
+      "lon": 116.31402922857141,
+      "visits": 1,
+      "total_hours": 614.8,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.98499935833333,
+      "lon": 116.3437449125,
+      "visits": 2,
+      "total_hours": 279.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.1124216,
+      "lon": 115.8186416,
+      "visits": 1,
+      "total_hours": 235.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.984957560818714,
+      "lon": 116.32513159761905,
+      "visits": 12,
+      "total_hours": 137.4,
+      "poi": "🚉 Banchina",
+      "name": "保福寺桥西"
+    },
+    {
+      "lat": 39.7836066,
+      "lon": 116.3004133,
+      "visits": 1,
+      "total_hours": 136.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.93203,
+      "lon": 116.3888566,
+      "visits": 1,
+      "total_hours": 123.7,
+      "poi": "📍 Subway",
+      "name": "北京地铁6号线"
+    },
+    {
+      "lat": 39.97530032222222,
+      "lon": 116.2549856888889,
+      "visits": 1,
+      "total_hours": 69.0,
+      "poi": "🌳 Parco",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 131,
+      "☀️ Pomeriggio (12-18)": 136,
+      "🌅 Mattina (6-12)": 65,
+      "🌙 Notte (0-6)": 3
+    },
+    "day_of_week": {
+      "Monday": 35,
+      "Tuesday": 34,
+      "Wednesday": 65,
+      "Thursday": 55,
+      "Friday": 48,
+      "Saturday": 40,
+      "Sunday": 58
+    },
+    "hour_distribution": {
+      "19": 31,
+      "15": 22,
+      "16": 20,
+      "17": 31,
+      "21": 28,
+      "22": 16,
+      "18": 32,
+      "13": 23,
+      "20": 18,
+      "10": 19,
+      "2": 1,
+      "14": 16,
+      "9": 19,
+      "11": 16,
+      "12": 24,
+      "23": 6,
+      "7": 2,
+      "8": 9,
+      "0": 2
+    },
+    "total_visits": 335
+  }
+}

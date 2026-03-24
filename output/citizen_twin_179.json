@@ -1,0 +1,145 @@
+{
+  "user_id": "179",
+  "total_gps_points": 169396,
+  "active_days": 45,
+  "date_range": [
+    "2008-08-20 12:09:04",
+    "2008-11-29 08:16:00"
+  ],
+  "total_stay_points": 143,
+  "unique_locations": 39,
+  "top_pois": {
+    "❓ Sconosciuto": 100,
+    "📍 Bicycle Parking": 18,
+    "🚉 Banchina": 7,
+    "📍 Razed": 4,
+    "🌺 Giardino": 4,
+    "🍽️ Ristorante": 3,
+    "📍 Subway": 2,
+    "📍 Copyshop": 2,
+    "💊 Farmacia": 1,
+    "📍 Yes": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.08833493702326,
+      "lon": 116.30541568181818,
+      "visits": 44,
+      "total_hours": 1499.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.00781137861218,
+      "lon": 116.31943216070506,
+      "visits": 18,
+      "total_hours": 438.9,
+      "poi": "📍 Bicycle Parking",
+      "name": "—"
+    },
+    {
+      "lat": 39.99419021853659,
+      "lon": 116.32583951837475,
+      "visits": 16,
+      "total_hours": 138.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.08835762703963,
+      "lon": 116.29841619871794,
+      "visits": 4,
+      "total_hours": 52.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.010063236206115,
+      "lon": 116.3224837257182,
+      "visits": 4,
+      "total_hours": 19.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.07435456741573,
+      "lon": 116.33589639325841,
+      "visits": 1,
+      "total_hours": 18.7,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    },
+    {
+      "lat": 39.908483066666676,
+      "lon": 116.36798933333331,
+      "visits": 1,
+      "total_hours": 18.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975535655172415,
+      "lon": 116.33163298850576,
+      "visits": 3,
+      "total_hours": 17.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.06968082015663,
+      "lon": 116.3133505011532,
+      "visits": 4,
+      "total_hours": 15.4,
+      "poi": "🚉 Banchina",
+      "name": "龙泽"
+    },
+    {
+      "lat": 39.9061395,
+      "lon": 116.28767330769232,
+      "visits": 1,
+      "total_hours": 15.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 39,
+      "🌅 Mattina (6-12)": 48,
+      "🌙 Notte (0-6)": 52,
+      "🌆 Sera (18-24)": 3
+    },
+    "day_of_week": {
+      "Monday": 14,
+      "Tuesday": 9,
+      "Wednesday": 15,
+      "Thursday": 29,
+      "Friday": 13,
+      "Saturday": 30,
+      "Sunday": 32
+    },
+    "hour_distribution": {
+      "13": 12,
+      "15": 5,
+      "16": 4,
+      "12": 12,
+      "14": 5,
+      "10": 14,
+      "17": 1,
+      "4": 8,
+      "3": 16,
+      "11": 11,
+      "7": 8,
+      "5": 9,
+      "19": 1,
+      "21": 1,
+      "23": 1,
+      "6": 5,
+      "2": 15,
+      "1": 4,
+      "9": 7,
+      "8": 3
+    },
+    "total_visits": 142
+  }
+}

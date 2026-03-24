@@ -1,0 +1,141 @@
+{
+  "user_id": "130",
+  "total_gps_points": 42640,
+  "active_days": 19,
+  "date_range": [
+    "2009-07-06 19:11:32",
+    "2009-10-12 13:05:08"
+  ],
+  "total_stay_points": 59,
+  "unique_locations": 33,
+  "top_pois": {
+    "🎓 Università": 18,
+    "🏦 Banca": 9,
+    "❓ Sconosciuto": 7,
+    "📍 Subway": 4,
+    "🍽️ Ristorante": 3,
+    "🚏 Fermata": 3,
+    "🚉 Banchina": 2,
+    "🌳 Parco": 2,
+    "📖 Libreria": 2,
+    "📍 Photo": 2
+  },
+  "top_locations": [
+    {
+      "lat": 39.97377905128206,
+      "lon": 116.29773619999999,
+      "visits": 7,
+      "total_hours": 1371.9,
+      "poi": "🏦 Banca",
+      "name": "中国民生银行"
+    },
+    {
+      "lat": 40.005797793944524,
+      "lon": 116.34264127588483,
+      "visits": 16,
+      "total_hours": 749.2,
+      "poi": "🎓 Università",
+      "name": "北京林业大学"
+    },
+    {
+      "lat": 39.97913092948718,
+      "lon": 116.31914764102564,
+      "visits": 2,
+      "total_hours": 140.3,
+      "poi": "🏦 Banca",
+      "name": "北京银行"
+    },
+    {
+      "lat": 40.082076700696405,
+      "lon": 116.33113333893017,
+      "visits": 2,
+      "total_hours": 20.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.975525653846155,
+      "lon": 116.33031513461539,
+      "visits": 1,
+      "total_hours": 9.1,
+      "poi": "🚉 Banchina",
+      "name": "白塔庵东"
+    },
+    {
+      "lat": 40.007463,
+      "lon": 116.345241,
+      "visits": 1,
+      "total_hours": 4.2,
+      "poi": "🌳 Parco",
+      "name": "—"
+    },
+    {
+      "lat": 39.99178002,
+      "lon": 116.45580454,
+      "visits": 1,
+      "total_hours": 3.2,
+      "poi": "🛒 Supermercato",
+      "name": "菜鲜果美"
+    },
+    {
+      "lat": 39.95787959863946,
+      "lon": 116.4469456802721,
+      "visits": 1,
+      "total_hours": 3.2,
+      "poi": "📍 Subway",
+      "name": "北京地铁12号线"
+    },
+    {
+      "lat": 39.757300377415184,
+      "lon": 116.34966682629133,
+      "visits": 2,
+      "total_hours": 2.3,
+      "poi": "🎓 Università",
+      "name": "北京大学软件与微电子学院"
+    },
+    {
+      "lat": 39.98122268134415,
+      "lon": 116.30708163151796,
+      "visits": 1,
+      "total_hours": 2.2,
+      "poi": "☕ Caffè",
+      "name": "瑞幸咖啡"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 29,
+      "☀️ Pomeriggio (12-18)": 25,
+      "🌅 Mattina (6-12)": 3,
+      "🌙 Notte (0-6)": 2
+    },
+    "day_of_week": {
+      "Monday": 3,
+      "Tuesday": 2,
+      "Wednesday": 5,
+      "Thursday": 4,
+      "Friday": 10,
+      "Saturday": 19,
+      "Sunday": 16
+    },
+    "hour_distribution": {
+      "19": 7,
+      "20": 2,
+      "22": 8,
+      "18": 9,
+      "13": 4,
+      "21": 2,
+      "7": 2,
+      "23": 1,
+      "0": 1,
+      "15": 5,
+      "16": 6,
+      "10": 1,
+      "3": 1,
+      "14": 3,
+      "17": 5,
+      "12": 2
+    },
+    "total_visits": 59
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "user_id": "142",
+  "total_gps_points": 178267,
+  "active_days": 103,
+  "date_range": [
+    "2007-04-12 09:31:32",
+    "2011-01-31 14:35:01"
+  ],
+  "total_stay_points": 293,
+  "unique_locations": 119,
+  "top_pois": {
+    "❓ Sconosciuto": 189,
+    "🅿️ Parcheggio": 18,
+    "📍 Social Facility": 9,
+    "🚉 Stazione": 7,
+    "📍 Charging Station": 6,
+    "🚉 Banchina": 6,
+    "🍽️ Ristorante": 6,
+    "📍 Subway": 4,
+    "☕ Caffè": 4,
+    "📖 Libreria": 3
+  },
+  "top_locations": [
+    {
+      "lat": 39.949143439393936,
+      "lon": 116.26620263715282,
+      "visits": 62,
+      "total_hours": 15784.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.976106929026216,
+      "lon": 116.331366875,
+      "visits": 58,
+      "total_hours": 11066.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 1.3566271344827585,
+      "lon": 103.98608168620692,
+      "visits": 1,
+      "total_hours": 3381.4,
+      "poi": "🏧 ATM",
+      "name": "Citibank ATM"
+    },
+    {
+      "lat": 40.00873333333332,
+      "lon": 116.40656388888884,
+      "visits": 1,
+      "total_hours": 1121.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.96716553076923,
+      "lon": 116.35084590384615,
+      "visits": 1,
+      "total_hours": 336.4,
+      "poi": "📍 Guest House",
+      "name": "格林联盟酒店"
+    },
+    {
+      "lat": 39.987947,
+      "lon": 116.429165,
+      "visits": 1,
+      "total_hours": 268.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98760833333333,
+      "lon": 116.3949261428572,
+      "visits": 2,
+      "total_hours": 167.7,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 60.17138544055944,
+      "lon": 24.94758073717949,
+      "visits": 2,
+      "total_hours": 138.2,
+      "poi": "📖 Libreria",
+      "name": "Rosebud Sivullinen"
+    },
+    {
+      "lat": 39.97362,
+      "lon": 116.32754,
+      "visits": 1,
+      "total_hours": 137.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 47.62976632567568,
+      "lon": -122.13680396551723,
+      "visits": 9,
+      "total_hours": 118.8,
+      "poi": "📍 Social Facility",
+      "name": "Health Through Housing"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌅 Mattina (6-12)": 113,
+      "☀️ Pomeriggio (12-18)": 69,
+      "🌆 Sera (18-24)": 26,
+      "🌙 Notte (0-6)": 82
+    },
+    "day_of_week": {
+      "Monday": 33,
+      "Tuesday": 43,
+      "Wednesday": 49,
+      "Thursday": 37,
+      "Friday": 50,
+      "Saturday": 40,
+      "Sunday": 38
+    },
+    "hour_distribution": {
+      "11": 44,
+      "8": 16,
+      "16": 10,
+      "13": 15,
+      "14": 15,
+      "17": 8,
+      "10": 16,
+      "7": 20,
+      "15": 8,
+      "12": 13,
+      "18": 10,
+      "9": 8,
+      "2": 19,
+      "1": 30,
+      "6": 9,
+      "4": 10,
+      "0": 4,
+      "21": 3,
+      "20": 4,
+      "19": 4,
+      "5": 12,
+      "23": 4,
+      "3": 7,
+      "22": 1
+    },
+    "total_visits": 290
+  }
+}

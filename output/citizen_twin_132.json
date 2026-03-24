@@ -1,0 +1,110 @@
+{
+  "user_id": "132",
+  "total_gps_points": 22978,
+  "active_days": 6,
+  "date_range": [
+    "2010-02-13 21:26:31",
+    "2010-05-01 15:58:51"
+  ],
+  "total_stay_points": 12,
+  "unique_locations": 8,
+  "top_pois": {
+    "❓ Sconosciuto": 9,
+    "💻 Elettronica": 2,
+    "🏦 Banca": 1
+  },
+  "top_locations": [
+    {
+      "lat": 29.897306,
+      "lon": 121.60997606153846,
+      "visits": 3,
+      "total_hours": 1735.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.174811219999995,
+      "lon": 121.22437656,
+      "visits": 1,
+      "total_hours": 46.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.180845338983055,
+      "lon": 121.23040633898304,
+      "visits": 1,
+      "total_hours": 37.5,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 30.250478105263152,
+      "lon": 120.12827252631577,
+      "visits": 1,
+      "total_hours": 3.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 29.869884930905197,
+      "lon": 121.54872140867701,
+      "visits": 1,
+      "total_hours": 2.5,
+      "poi": "🏦 Banca",
+      "name": "中国银行"
+    },
+    {
+      "lat": 29.87325892495506,
+      "lon": 121.55045436986066,
+      "visits": 2,
+      "total_hours": 2.4,
+      "poi": "💻 Elettronica",
+      "name": "苏宁易购"
+    },
+    {
+      "lat": 29.861622783779048,
+      "lon": 121.57726782052696,
+      "visits": 2,
+      "total_hours": 1.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 29.69459528979592,
+      "lon": 121.59334568163266,
+      "visits": 1,
+      "total_hours": 1.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "🌆 Sera (18-24)": 3,
+      "☀️ Pomeriggio (12-18)": 5,
+      "🌙 Notte (0-6)": 1,
+      "🌅 Mattina (6-12)": 3
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 0,
+      "Wednesday": 6,
+      "Thursday": 0,
+      "Friday": 2,
+      "Saturday": 3,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "20": 1,
+      "14": 2,
+      "0": 1,
+      "12": 2,
+      "21": 1,
+      "11": 3,
+      "17": 1,
+      "19": 1
+    },
+    "total_visits": 12
+  }
+}

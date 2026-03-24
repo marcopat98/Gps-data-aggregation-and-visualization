@@ -1,0 +1,74 @@
+{
+  "user_id": "117",
+  "total_gps_points": 341,
+  "active_days": 6,
+  "date_range": [
+    "2007-06-21 12:21:40",
+    "2007-07-04 11:55:37"
+  ],
+  "total_stay_points": 8,
+  "unique_locations": 4,
+  "top_pois": {
+    "❓ Sconosciuto": 6,
+    "📍 Subway": 1,
+    "🚉 Banchina": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.07692380952382,
+      "lon": 116.3283884920634,
+      "visits": 4,
+      "total_hours": 230.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97572986111111,
+      "lon": 116.3316201388887,
+      "visits": 2,
+      "total_hours": 69.4,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.07084166666665,
+      "lon": 116.30130833333351,
+      "visits": 1,
+      "total_hours": 9.1,
+      "poi": "📍 Subway",
+      "name": "—"
+    },
+    {
+      "lat": 39.975494444444436,
+      "lon": 116.33388333333333,
+      "visits": 1,
+      "total_hours": 0.4,
+      "poi": "🚉 Banchina",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 4,
+      "🌅 Mattina (6-12)": 1,
+      "🌙 Notte (0-6)": 3
+    },
+    "day_of_week": {
+      "Monday": 1,
+      "Tuesday": 0,
+      "Wednesday": 2,
+      "Thursday": 1,
+      "Friday": 4,
+      "Saturday": 0,
+      "Sunday": 0
+    },
+    "hour_distribution": {
+      "12": 1,
+      "15": 3,
+      "11": 1,
+      "1": 1,
+      "2": 2
+    },
+    "total_visits": 8
+  }
+}

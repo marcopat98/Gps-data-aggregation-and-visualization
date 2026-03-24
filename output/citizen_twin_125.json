@@ -1,0 +1,145 @@
+{
+  "user_id": "125",
+  "total_gps_points": 96522,
+  "active_days": 50,
+  "date_range": [
+    "2008-05-09 08:12:31",
+    "2008-10-12 09:56:33"
+  ],
+  "total_stay_points": 122,
+  "unique_locations": 56,
+  "top_pois": {
+    "❓ Sconosciuto": 92,
+    "🏫 Scuola": 5,
+    "🚉 Stazione": 4,
+    "🅿️ Parcheggio": 3,
+    "📍 Recycling": 2,
+    "🍽️ Ristorante": 2,
+    "🍔 Fast Food": 2,
+    "📍 Research Institute": 2,
+    "🏢 Azienda": 1,
+    "📍 Bicycle Parking": 1
+  },
+  "top_locations": [
+    {
+      "lat": 40.0071415670597,
+      "lon": 116.32256942249414,
+      "visits": 22,
+      "total_hours": 1425.1,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.97633344565217,
+      "lon": 116.33096275675675,
+      "visits": 23,
+      "total_hours": 698.0,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.98023981297878,
+      "lon": 116.34312420061312,
+      "visits": 2,
+      "total_hours": 286.2,
+      "poi": "📍 Recycling",
+      "name": "—"
+    },
+    {
+      "lat": 39.98211767857143,
+      "lon": 116.32054519642857,
+      "visits": 2,
+      "total_hours": 249.2,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 39.90840985714285,
+      "lon": 116.44861399999999,
+      "visits": 1,
+      "total_hours": 128.9,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 25.737514599999997,
+      "lon": 112.7289574857143,
+      "visits": 1,
+      "total_hours": 114.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.007023218579235,
+      "lon": 116.31593659322036,
+      "visits": 5,
+      "total_hours": 99.4,
+      "poi": "🏫 Scuola",
+      "name": "清华大学附属中学"
+    },
+    {
+      "lat": 39.99145791226776,
+      "lon": 116.32784378428961,
+      "visits": 2,
+      "total_hours": 71.3,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    },
+    {
+      "lat": 40.002804999999995,
+      "lon": 116.307436,
+      "visits": 1,
+      "total_hours": 68.9,
+      "poi": "🏢 Azienda",
+      "name": "北京市海淀区汇苑农工商公司"
+    },
+    {
+      "lat": 39.992995652173924,
+      "lon": 116.38609401449277,
+      "visits": 1,
+      "total_hours": 62.6,
+      "poi": "❓ Sconosciuto",
+      "name": "—"
+    }
+  ],
+  "temporal_patterns": {
+    "time_slots": {
+      "☀️ Pomeriggio (12-18)": 31,
+      "🌙 Notte (0-6)": 44,
+      "🌅 Mattina (6-12)": 45,
+      "🌆 Sera (18-24)": 2
+    },
+    "day_of_week": {
+      "Monday": 11,
+      "Tuesday": 15,
+      "Wednesday": 26,
+      "Thursday": 11,
+      "Friday": 18,
+      "Saturday": 29,
+      "Sunday": 12
+    },
+    "hour_distribution": {
+      "14": 11,
+      "2": 6,
+      "5": 10,
+      "15": 6,
+      "13": 8,
+      "12": 3,
+      "11": 7,
+      "4": 10,
+      "16": 2,
+      "17": 1,
+      "8": 5,
+      "0": 6,
+      "7": 7,
+      "1": 4,
+      "6": 14,
+      "9": 5,
+      "3": 8,
+      "10": 7,
+      "23": 1,
+      "19": 1
+    },
+    "total_visits": 122
+  }
+}
